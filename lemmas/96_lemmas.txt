@@ -1,0 +1,306 @@
+account account
+action actions
+acyclic acyclic
+add add
+additional additional
+advanced advanced
+agree agree
+algorithm algorithm algorithms
+allow allowed
+also also
+appearance appearance
+application application
+apply apply
+april april
+arbitrary arbitrary
+article article articles
+artificial artificial
+asymptotically asymptotically
+attribution attribution
+available available
+bad worst
+bahasa bahasa
+base base
+best best
+bidirectional bidirectional
+bosanski bosanski
+bound bounded
+calculates calculates
+case case cases
+category categories category
+change changes
+cite cite
+city cities city
+class class
+code code
+combinatorial combinatorial
+common common commons
+commonly commonly
+community community
+comparison comparison
+complexity complexity
+compute computing
+computer computer
+conceive conceived
+conduct conduct
+confuse confused
+connect connected
+consideration considerations
+contact contact contacts
+content content contents
+contraction contraction
+contribute contribute
+cookie cookie
+cost cost costs
+create create
+creative creative
+current current
+cymraeg cymraeg
+dansk dansk
+data data
+date dates
+december december
+decrease decreasing
+description description
+destination destination
+determine determining
+deutsch deutsch
+developer developers
+different different
+dijkstra dijkstra
+direct direct directed
+disclaimer disclaimers
+discover discovered
+displaystyle displaystyle
+distance distance distances
+dmy dmy
+do done
+donate donate
+download download
+dutch dutch
+dyke dyke
+dykstra dykstra
+dynamic dynamic
+edge edge edges
+edit edit edited
+edsger edsger
+eesti eesti
+employ employed
+encyclopedia encyclopedia
+english english
+etc etc
+euskara euskara
+event events
+every every
+example example
+export export
+external external
+far far
+fast fastest
+faster faster
+fibonacci fibonacci
+field fields
+file file
+find find finding finds
+first first
+formulate formulated
+foundation foundation
+fredman fredman
+free free
+general general
+generalize generalized
+get get
+give given
+graph graph graphs
+greedy greedy
+heap heap
+help help
+hidden hidden
+hide hide
+hierarchy hierarchies
+history history
+however however
+hrvatski hrvatski
+http https
+idea idea
+improve improved
+inc inc
+index index
+indonesia indonesia
+induction induction
+infinite infinite
+information information
+instance instance
+integer integer integers
+intelligence intelligence
+intermediate intermediate
+invention inventions
+italiano italiano
+item item
+johnson johnson
+jump jump
+know known
+label label labels
+language languages
+last last
+later later
+learn learn
+legal legal
+license license
+link link links
+log log
+lombard lombard
+low lowest
+magnitude magnitude
+magyar magyar
+main main
+many many
+mark mark
+may may
+menu menu
+min min
+mobile mobile
+monotonically monotonically
+move move
+navigation navigation
+nederland nederlands
+negative negative
+neighbor neighbor neighbors
+network network
+node node nodes
+non non
+norsk norsk
+notably notably
+note notes
+number number numbers
+offer offers
+oldid oldid
+one one
+open open
+optimality optimality
+optimization optimization optimizations
+optimize optimize
+order ordered orders
+org org
+organization organization
+original original
+ospf ospf
+page page pages
+pair pairs
+partially partially
+particularly particularly
+path path paths
+pdf pdf
+performance performance
+permanent permanent
+personal personal
+perspective perspective
+php php
+pick picks
+policy policy
+polski polski
+portal portal
+positive positive
+practical practical
+preprocessing preprocessing
+print print
+printable printable
+priority priority
+privacy privacy
+problem problems
+produce produced
+profit profit
+program programming
+project projects
+projection projection
+proof proof
+propose proposed
+protocol protocols
+provide provided
+pseudocode pseudocode
+publish published
+queue queue
+ran ran
+random random
+read read
+real real
+recent recent
+red red
+redirect redirected
+reference references
+register registered
+related related
+represent represent
+retrieve retrieved
+road road
+rout routing
+route route
+run running
+safety safety
+scientist scientist
+search search
+see see
+select selecting
+set set
+seven seven
+sharealike sharealike
+short short
+shorten shortened
+shortest shortest
+sidebar sidebar
+simple simple
+single single
+site site
+small smaller
+sort sorting
+source source
+special special
+specialized specialized
+specific specific
+srpski srpski
+srpskohrvatski srpskohrvatski
+statement statement
+statistic statistics
+structure structure structures
+subroutine subroutine
+subsection subsection
+subsequent subsequent
+suomi suomi
+svenska svenska
+system system
+table table
+talk talk
+tarjan tarjan
+term terms
+terminate terminating
+text text
+theta theta
+three three
+time time
+title title
+toggle toggle
+tool tools
+top top
+topic topic
+trademark trademark
+traverse traversing
+unbounded unbounded
+uniform uniform
+unvisited unvisited
+update updates
+upload upload
+url url
+us uses
+use use used using
+usually usually
+utc utc
+variant variant variants
+version version
+vertex vertex
+view view
+visit visited
+weight weighted weights
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+year years

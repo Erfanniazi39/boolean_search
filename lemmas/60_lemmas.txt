@@ -1,0 +1,175 @@
+account account
+action actions
+add add adds
+additional additional
+agree agree
+algorithm algorithm algorithms
+also also
+another another
+appear appeared appears
+appearance appearance
+apply apply
+article article articles
+attribution attribution
+available available
+best best
+call called
+category categories
+change changes
+check check
+choice choice
+choose choosing
+cite cite
+code code
+common commons
+community community
+conduct conduct
+confuse confused
+connect connected
+contact contact contacts
+contains contains
+content content contents
+contribute contribute
+cookie cookie
+correctness correctness
+create create
+creative creative
+current current
+decrease decreasing
+delete delete deleting
+deletes deletes
+deletion deletion
+description description
+developer developers
+disclaimer disclaimers
+disconnect disconnect disconnected
+disconnection disconnection
+donate donate
+download download
+edge edge edges
+edit edit edited
+empty empty
+encyclopedia encyclopedia
+english english
+event events
+every every
+example example
+export export
+file file
+find find
+first first
+follow follows
+forest forest
+foundation foundation
+free free
+general general
+get get
+give given
+graph graph
+greedily greedily
+greedy greedy
+help help
+hidden hidden
+hide hide
+history history
+http https
+inc inc
+index index
+information information
+item item
+july july
+jump jump
+kruskal kruskal
+language languages
+last last
+lead lead
+learn learn
+legal legal
+license license
+link link links
+list list
+log log
+main main
+match matches
+may may
+menu menu
+minimality minimality
+minimum minimum
+mobile mobile
+move move
+navigation navigation
+non non
+obtain obtain
+oldid oldid
+order order
+org org
+organization organization
+original original
+page page pages
+paper paper
+part part
+pdf pdf
+perform perform
+permanent permanent
+personal personal
+php php
+policy policy
+portal portal
+print print
+printable printable
+privacy privacy
+profit profit
+project projects
+proof proof
+pseudocode pseudocode
+random random
+read read
+recent recent
+reference references
+register registered
+related related
+retrieve retrieved
+reverse reverse
+run running
+safety safety
+search search
+see see
+set set
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+site site
+situation situation
+span spanning
+special special
+srpski srpski
+start start starts
+statement statement
+statistic statistics
+subsection subsection
+table table
+talk talk
+term terms
+text text
+theory theory
+time time
+title title
+toggle toggle
+tool tools
+top top
+topic topic
+trademark trademark
+tree tree trees
+upload upload
+url url
+use use used using
+utc utc
+version version
+vertex vertex
+view view
+weight weighted weights
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+work works

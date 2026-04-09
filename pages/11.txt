@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled wp25eastereggs-enable-clientpref-1 vector-toc-available skin-theme-clientpref-thumb-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Stable matching problem - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled wp25eastereggs-enable-clientpref-1 vector-toc-available skin-theme-clientpref-thumb-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"16dbf141-01b1-48f4-9a81-92a6e85ff1fe","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Stable_matching_problem","wgTitle":"Stable matching problem","wgCurRevisionId":1338160636,"wgRevisionId":1338160636,"wgArticleId":681409,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description is different from Wikidata","Webarchive template wayback links","Commons category link is locally defined","Combinatorics","Game theory game classes","Cooperative games","Mathematical problems","Stable matching","Lloyd Shapley"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Stable_matching_problem","wgRelevantArticleId":681409,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditHCaptchaVisualEditorOnLoadIntegrationEnabled":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":20000,"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgWikibaseItemId":"Q620702","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"GEHomepageSuggestedEditsEnableTopics":true,"wgGESuggestedEditsTaskTypes":{"taskTypes":["copyedit","link-recommendation"],"unavailableTaskTypes":[]},"wgGETopicsMatchModeEnabled":false,"wgGELevelingUpEnabledForUser":false,"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]}};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.styles":"ready","ext.math.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","jquery.makeCollapsible.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready","ext.wp25EasterEggs.styles":"ready"};RLPAGEMODULES=["ext.parsermigration.survey","ext.cite.ux-enhancements","ext.math.polyfills","mediawiki.page.media","site","mediawiki.page.ready","jquery.makeCollapsible","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init","ext.growthExperiments.SuggestedEditSession","ext.testKitchen","ext.wp25EasterEggs"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.styles%7Cext.math.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cext.wp25EasterEggs.styles%7Cjquery.makeCollapsible.styles%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.46.0-wmf.22">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Stable matching problem - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Stable_matching_problem&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Stable_matching_problem">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Stable_matching_problem rootpage-Stable_matching_problem skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"  >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"  >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Stable+matching+problem" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Stable+matching+problem" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out user-links-collapsible-item"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"  >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-ellipsis mw-ui-icon-wikimedia-ellipsis"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal user-links-collapsible-item"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-sitesupport" class="user-links-collapsible-item mw-list-item"><a href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en"><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart"></span> <span>Donate</span></a></li><li id="pt-createaccount" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:CreateAccount&amp;returnto=Stable+matching+problem" title="You are encouraged to create an account and log in; however, it is not mandatory"><span class="vector-icon mw-ui-icon-userAdd mw-ui-icon-wikimedia-userAdd"></span> <span>Create account</span></a></li><li id="pt-login" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Stable+matching+problem" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o"><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn"></span> <span>Log in</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --><div class="wp25eastereggs-sitenotice"><div class="wp25eastereggs-sitenotice-landmark"></div></div></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Applications"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Applications">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Applications</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Applications-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Different_stable_matchings"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Different_stable_matchings">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Different stable matchings</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Different_stable_matchings-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Algorithmic_solution"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Algorithmic_solution">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Algorithmic solution</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Algorithmic_solution-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Rural_hospitals_theorem"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Rural_hospitals_theorem">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Rural hospitals theorem</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Rural_hospitals_theorem-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Related_problems"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Related_problems">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Related problems</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Related_problems-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-References"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#References">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>References</span>
+			</div>
+		</a>
+		
+		<ul id="toc-References-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Further_reading"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Further_reading">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>Further reading</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Further_reading-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">9</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"  >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Stable matching problem</span></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector" aria-label="Go to an article in another language. Available in 19 languages"   >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-19" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive"></span>
+
+<span class="vector-dropdown-label-text">19 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-ar mw-list-item"><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B4%D9%83%D9%84%D8%A9_%D8%A7%D9%84%D8%A5%D9%82%D8%B1%D8%A7%D9%86_%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%A7%D9%81%D8%A6" title="مشكلة الإقران المتكافئ – Arabic" lang="ar" hreflang="ar" data-title="مشكلة الإقران المتكافئ" data-language-autonym="العربية" data-language-local-name="Arabic" class="interlanguage-link-target"><span>العربية</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Stable_Marriage_Problem" title="Stable Marriage Problem – German" lang="de" hreflang="de" data-title="Stable Marriage Problem" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikipedia.org/wiki/Problema_del_matrimonio_estable" title="Problema del matrimonio estable – Spanish" lang="es" hreflang="es" data-title="Problema del matrimonio estable" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-et mw-list-item"><a href="https://et.wikipedia.org/wiki/Stabiilse_sobitamise_probleem" title="Stabiilse sobitamise probleem – Estonian" lang="et" hreflang="et" data-title="Stabiilse sobitamise probleem" data-language-autonym="Eesti" data-language-local-name="Estonian" class="interlanguage-link-target"><span>Eesti</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%D9%85%D8%B3%D8%A6%D9%84%D9%87_%D8%A7%D8%B2%D8%AF%D9%88%D8%A7%D8%AC_%D9%BE%D8%A7%DB%8C%D8%AF%D8%A7%D8%B1" title="مسئله ازدواج پایدار – Persian" lang="fa" hreflang="fa" data-title="مسئله ازدواج پایدار" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Probl%C3%A8me_des_mariages_stables" title="Problème des mariages stables – French" lang="fr" hreflang="fr" data-title="Problème des mariages stables" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-he mw-list-item"><a href="https://he.wikipedia.org/wiki/%D7%A9%D7%99%D7%93%D7%95%D7%9A_%D7%99%D7%A6%D7%99%D7%91" title="שידוך יציב – Hebrew" lang="he" hreflang="he" data-title="שידוך יציב" data-language-autonym="עברית" data-language-local-name="Hebrew" class="interlanguage-link-target"><span>עברית</span></a></li><li class="interlanguage-link interwiki-hy mw-list-item"><a href="https://hy.wikipedia.org/wiki/%D4%BF%D5%A1%D5%B5%D5%B8%D6%82%D5%B6_%D5%A1%D5%B4%D5%B8%D6%82%D5%BD%D5%B6%D5%B8%D6%82%D5%A9%D5%B5%D5%A1%D5%B6_%D5%AD%D5%B6%D5%A4%D5%AB%D6%80" title="Կայուն ամուսնության խնդիր – Armenian" lang="hy" hreflang="hy" data-title="Կայուն ամուսնության խնդիր" data-language-autonym="Հայերեն" data-language-local-name="Armenian" class="interlanguage-link-target"><span>Հայերեն</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/Problema_del_matrimonio_stabile" title="Problema del matrimonio stabile – Italian" lang="it" hreflang="it" data-title="Problema del matrimonio stabile" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ja mw-list-item"><a href="https://ja.wikipedia.org/wiki/%E5%AE%89%E5%AE%9A%E7%B5%90%E5%A9%9A%E5%95%8F%E9%A1%8C" title="安定結婚問題 – Japanese" lang="ja" hreflang="ja" data-title="安定結婚問題" data-language-autonym="日本語" data-language-local-name="Japanese" class="interlanguage-link-target"><span>日本語</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikipedia.org/wiki/%EC%95%88%EC%A0%95_%EB%A7%A4%EC%B9%AD_%EB%AC%B8%EC%A0%9C" title="안정 매칭 문제 – Korean" lang="ko" hreflang="ko" data-title="안정 매칭 문제" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-pl mw-list-item"><a href="https://pl.wikipedia.org/wiki/Problem_trwa%C5%82ego_ma%C5%82%C5%BCe%C5%84stwa" title="Problem trwałego małżeństwa – Polish" lang="pl" hreflang="pl" data-title="Problem trwałego małżeństwa" data-language-autonym="Polski" data-language-local-name="Polish" class="interlanguage-link-target"><span>Polski</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikipedia.org/wiki/Problema_do_emparelhamento_est%C3%A1vel" title="Problema do emparelhamento estável – Portuguese" lang="pt" hreflang="pt" data-title="Problema do emparelhamento estável" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BE_%D0%BC%D0%B0%D1%80%D1%8C%D1%8F%D0%B6%D0%B5" title="Задача о марьяже – Russian" lang="ru" hreflang="ru" data-title="Задача о марьяже" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-th mw-list-item"><a href="https://th.wikipedia.org/wiki/%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B9%80%E0%B8%AA%E0%B8%96%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%A0%E0%B8%B2%E0%B8%9E" title="ปัญหาการแต่งงานที่มีเสถียรภาพ – Thai" lang="th" hreflang="th" data-title="ปัญหาการแต่งงานที่มีเสถียรภาพ" data-language-autonym="ไทย" data-language-local-name="Thai" class="interlanguage-link-target"><span>ไทย</span></a></li><li class="interlanguage-link interwiki-tr mw-list-item"><a href="https://tr.wikipedia.org/wiki/Kararl%C4%B1_Evlilik_Problemi" title="Kararlı Evlilik Problemi – Turkish" lang="tr" hreflang="tr" data-title="Kararlı Evlilik Problemi" data-language-autonym="Türkçe" data-language-local-name="Turkish" class="interlanguage-link-target"><span>Türkçe</span></a></li><li class="interlanguage-link interwiki-uk mw-list-item"><a href="https://uk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D1%81%D1%82%D0%B0%D0%B1%D1%96%D0%BB%D1%8C%D0%BD%D0%B8%D1%85_%D1%88%D0%BB%D1%8E%D0%B1%D1%96%D0%B2" title="Проблема стабільних шлюбів – Ukrainian" lang="uk" hreflang="uk" data-title="Проблема стабільних шлюбів" data-language-autonym="Українська" data-language-local-name="Ukrainian" class="interlanguage-link-target"><span>Українська</span></a></li><li class="interlanguage-link interwiki-vi mw-list-item"><a href="https://vi.wikipedia.org/wiki/B%C3%A0i_to%C3%A1n_h%C3%B4n_nh%C3%A2n_b%E1%BB%81n_v%E1%BB%AFng" title="Bài toán hôn nhân bền vững – Vietnamese" lang="vi" hreflang="vi" data-title="Bài toán hôn nhân bền vững" data-language-autonym="Tiếng Việt" data-language-local-name="Vietnamese" class="interlanguage-link-target"><span>Tiếng Việt</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikipedia.org/wiki/%E7%A9%A9%E5%AE%9A%E5%A9%9A%E5%A7%BB%E5%95%8F%E9%A1%8C" title="穩定婚姻問題 – Chinese" lang="zh" hreflang="zh" data-title="穩定婚姻問題" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q620702#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar vector-feature-custom-font-size-clientpref--excluded">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-nstab-main" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Stable_matching_problem" title="View the content page [c]" accesskey="c"><span>Article</span></a></li><li id="ca-talk" class="vector-tab-noicon mw-list-item"><a href="/wiki/Talk:Stable_matching_problem" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t"><span>Talk</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"   >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+								
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-view" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Stable_matching_problem"><span>Read</span></a></li><li id="ca-edit" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit" title="Edit this page [e]" accesskey="e"><span>Edit</span></a></li><li id="ca-history" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;action=history" title="Past revisions of this page [h]" accesskey="h"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+							</nav>
+				
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"  >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  title="More options" >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-more-view" class="selected vector-more-collapsible-item mw-list-item"><a href="/wiki/Stable_matching_problem"><span>Read</span></a></li><li id="ca-more-edit" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit" title="Edit this page [e]" accesskey="e"><span>Edit</span></a></li><li id="ca-more-history" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;action=history"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Stable_matching_problem" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Stable_matching_problem" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;oldid=1338160636" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Stable_matching_problem&amp;id=1338160636&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FStable_matching_problem"><span>Get shortened URL</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Stable_matching_problem&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Stable_matching_problem&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q620702" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<div class="wp25eastereggs-vector-sitenotice-landmark"></div>
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none">Pairing where no unchosen pair prefers each other over their choice</div>
+<p>In <a href="/wiki/Mathematics" title="Mathematics">mathematics</a>, <a href="/wiki/Economics" title="Economics">economics</a>, and <a href="/wiki/Computer_science" title="Computer science">computer science</a>, the <b>stable matching problem</b> <sup id="cite&#95;ref-1" class="reference"><a href="#cite_note-1"><span class="cite-bracket">&#91;</span>1<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-2" class="reference"><a href="#cite_note-2"><span class="cite-bracket">&#91;</span>2<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-3" class="reference"><a href="#cite_note-3"><span class="cite-bracket">&#91;</span>3<span class="cite-bracket">&#93;</span></a></sup> is the problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element.  A matching is a <a href="/wiki/Bijection" title="Bijection">bijection</a> from the elements of one set to the elements of the other set.  A matching is <i>not</i> stable if:
+</p>
+<div><ol style="list-style-type:numeric"><li>There is an element <i>A</i> of the first matched set which prefers some given element <i>B</i> of the second matched set over the element to which <i>A</i> is already matched, and</li><li><i>B</i> also prefers <i>A</i> over the element to which <i>B</i> is already matched.</li></ol></div>
+<p>In other words, a matching is stable when there does not exist any pair (<i>A</i>, <i>B</i>) which both prefer each other to their current partner under the matching.
+</p><p>The stable marriage problem has been stated as follows:
+</p>
+<style data-mw-deduplicate="TemplateStyles:r1244412712">.mw-parser-output .templatequote{overflow:hidden;margin:1em 0;padding:0 32px}.mw-parser-output .templatequotecite{line-height:1.5em;text-align:left;margin-top:0}@media(min-width:500px){.mw-parser-output .templatequotecite{padding-left:1.6em}}</style><blockquote class="templatequote"><p>Given <i>n</i> men and <i>n</i> women, where each person has ranked all members of the opposite sex in order of preference, marry the men and women together such that there are no two people of opposite sex who would both rather have each other than their current partners. When there are no such pairs of people, the set of marriages is deemed stable.</p></blockquote>
+<p>The existence of two classes that need to be paired with each other (<a href="/wiki/Heterosexuality" title="Heterosexuality">heterosexual</a> men and women in this example) distinguishes this problem from the <a href="/wiki/Stable_roommates_problem" title="Stable roommates problem">stable roommates problem</a>.
+</p>
+<meta property="mw:PageProp/toc" />
+<div class="mw-heading mw-heading2"><h2 id="Applications">Applications</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=1" title="Edit section: Applications"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>Algorithms for finding solutions to the stable marriage problem have applications in a variety of real-world situations, perhaps the best known of these being in the assignment of graduating medical students to their first hospital appointments.<sup id="cite&#95;ref-4" class="reference"><a href="#cite_note-4"><span class="cite-bracket">&#91;</span>4<span class="cite-bracket">&#93;</span></a></sup> In 2012, the <a href="/wiki/Nobel_Memorial_Prize_in_Economic_Sciences" title="Nobel Memorial Prize in Economic Sciences">Nobel Memorial Prize in Economic Sciences</a> was awarded to <a href="/wiki/Lloyd_S._Shapley" class="mw-redirect" title="Lloyd S. Shapley">Lloyd S. Shapley</a> and <a href="/wiki/Alvin_E._Roth" title="Alvin E. Roth">Alvin E. Roth</a> "for the theory of stable allocations and the practice of market design."<sup id="cite&#95;ref-5" class="reference"><a href="#cite_note-5"><span class="cite-bracket">&#91;</span>5<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>One application of stable matching can be found in the <a href="/wiki/Client%E2%80%93server_model" title="Client–server model">client-server model</a>, where <a href="/wiki/Content_delivery_network" title="Content delivery network">content delivery networks</a> send users as fast as possible to their servers in a version of the <a href="/wiki/Travelling_salesman_problem" title="Travelling salesman problem">travelling salesman problem</a>. <a href="/wiki/Content_delivery_network" title="Content delivery network">Content delivery networks</a> have to balance the traffic going into servers while also having to find servers close to the user to reduce loading time.<sup id="cite&#95;ref-nuggets&#95;6-0" class="reference"><a href="#cite_note-nuggets-6"><span class="cite-bracket">&#91;</span>6<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <a href="/wiki/Gale%E2%80%93Shapley_algorithm" title="Gale–Shapley algorithm">Gale–Shapley algorithm</a> for stable matching is used to assign rabbis who graduate from <a href="/wiki/Hebrew_Union_College_%E2%80%93_Jewish_Institute_of_Religion" title="Hebrew Union College – Jewish Institute of Religion">Hebrew Union College</a> to Jewish congregations.<sup id="cite&#95;ref-7" class="reference"><a href="#cite_note-7"><span class="cite-bracket">&#91;</span>7<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Different_stable_matchings">Different stable matchings</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=2" title="Edit section: Different stable matchings"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<style data-mw-deduplicate="TemplateStyles:r1320445320">.mw-parser-output .hatnote{font-style:italic}.mw-parser-output div.hatnote{padding-left:1.6em;margin-bottom:0.5em}.mw-parser-output .hatnote i{font-style:normal}.mw-parser-output .hatnote+link+.hatnote{margin-top:-0.5em}@media print{body.ns-0 .mw-parser-output .hatnote{display:none!important}}</style><div role="note" class="hatnote navigation-not-searchable">Main article: <a href="/wiki/Lattice_of_stable_matchings" title="Lattice of stable matchings">Lattice of stable matchings</a></div>
+<p>In general, there may be many different stable matchings. For example, suppose there are three men (A, B, C) and three women (X, Y, Z) which have preferences of:
+</p>
+<dl><dd>A: YXZ &#160; B: ZYX &#160; C: XZY &#160;</dd>
+<dd>X: BAC &#160; Y: CBA &#160; Z: ACB</dd></dl>
+<p>There are three stable solutions to this matching arrangement:
+</p>
+<ul><li>men get their first choice and women their third – (AY, BZ, CX);</li>
+<li>all participants get their second choice – (AX, BY, CZ);</li>
+<li>women get their first choice and men their third – (AZ, BX, CY).</li></ul>
+<p>All three are stable, because instability requires both of the participants to be happier with an alternative match. Giving one group their first choices ensures that the matches are stable because they would be unhappy with any other proposed match. Giving everyone their second choice ensures that any other match would be disliked by one of the parties. In general, the family of solutions to any instance of the stable marriage problem can be given the structure of a finite <a href="/wiki/Distributive_lattice" title="Distributive lattice">distributive lattice</a>,
+and this structure leads to efficient algorithms for several problems on stable marriages.<sup id="cite&#95;ref-8" class="reference"><a href="#cite_note-8"><span class="cite-bracket">&#91;</span>8<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>In a uniformly-random instance of the stable marriage problem with <span class="texhtml mvar" style="font-style:italic;">n</span> men and <span class="texhtml mvar" style="font-style:italic;">n</span> women, the average number of stable matchings is asymptotically <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle e^{-1}n\ln n}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <msup>
+          <mi>e</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mo>&#x2212;<!-- − --></mo>
+            <mn>1</mn>
+          </mrow>
+        </msup>
+        <mi>n</mi>
+        <mi>ln</mi>
+        <mo>&#x2061;<!-- ⁡ --></mo>
+        <mi>n</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle e^{-1}n\ln n}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/153e9ae4c33967af0d98749dfd47e4a72e8c4e35" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:8.919ex; height:2.676ex;" alt="{\displaystyle e^{-1}n\ln n}"></span>.<sup id="cite&#95;ref-9" class="reference"><a href="#cite_note-9"><span class="cite-bracket">&#91;</span>9<span class="cite-bracket">&#93;</span></a></sup>
+In a stable marriage instance chosen to maximize the number of different stable matchings, this number is an <a href="/wiki/Exponential_function" title="Exponential function">exponential function</a> of <span class="texhtml mvar" style="font-style:italic;">n</span>.<sup id="cite&#95;ref-10" class="reference"><a href="#cite_note-10"><span class="cite-bracket">&#91;</span>10<span class="cite-bracket">&#93;</span></a></sup>
+Counting the number of stable matchings in a given instance is <a href="/wiki/%E2%99%AFP-complete" title="♯P-complete">#P-complete</a>.<sup id="cite&#95;ref-11" class="reference"><a href="#cite_note-11"><span class="cite-bracket">&#91;</span>11<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Algorithmic_solution">Algorithmic solution</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=3" title="Edit section: Algorithmic solution"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1320445320" /><div role="note" class="hatnote navigation-not-searchable">Main article: <a href="/wiki/Gale%E2%80%93Shapley_algorithm" title="Gale–Shapley algorithm">Gale–Shapley algorithm</a></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Gale-Shapley.gif" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/5/52/Gale-Shapley.gif/250px-Gale-Shapley.gif" decoding="async" width="250" height="205" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/52/Gale-Shapley.gif/500px-Gale-Shapley.gif 2x" data-file-width="861" data-file-height="706" /></a><figcaption>Animation showing an example of the Gale–Shapley algorithm</figcaption></figure>
+<p>In 1962, <a href="/wiki/David_Gale" title="David Gale">David Gale</a> and <a href="/wiki/Lloyd_Shapley" title="Lloyd Shapley">Lloyd Shapley</a> proved that, for any equal number in different groups, in the context of college admissions and individuals wanting marriage it is always possible to solve as matched couples  to make all resultant pairings / matched factors stable. They presented an <a href="/wiki/Algorithm" title="Algorithm">algorithm</a> to do so.<sup id="cite&#95;ref-gs62&#95;12-0" class="reference"><a href="#cite_note-gs62-12"><span class="cite-bracket">&#91;</span>12<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-13" class="reference"><a href="#cite_note-13"><span class="cite-bracket">&#91;</span>13<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <a href="/wiki/Gale%E2%80%93Shapley_algorithm" title="Gale–Shapley algorithm">Gale–Shapley algorithm</a> (also known as the deferred acceptance algorithm) involves a number of "rounds" (or "<a href="/wiki/Iteration" title="Iteration">iterations</a>"):
+</p>
+<ul><li>In the first round, first <i>a</i>) each unengaged man proposes to the woman he prefers most, and then <i>b</i>) each woman replies "maybe" to her suitor she most prefers and "no" to all other suitors. She is then provisionally "engaged" to the suitor she most prefers so far, and that suitor is likewise provisionally engaged to her.</li>
+<li>In each subsequent round, first <i>a</i>) each unengaged man proposes to the most-preferred woman to whom he has not yet proposed (regardless of whether the woman is already engaged), and then <i>b</i>) each woman replies "maybe" if she is currently not engaged or if she prefers this man over her current provisional partner (in this case, she rejects her current provisional partner who becomes unengaged).  The provisional nature of engagements preserves the right of an already-engaged woman to "trade up" (and, in the process, to "jilt" her until-then partner).</li>
+<li>This process is repeated until everyone is engaged.</li></ul>
+<p>This algorithm is guaranteed to produce a stable marriage for all participants in <a href="/wiki/Big_O_notation" title="Big O notation">time</a> <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle O(n^{2})}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>O</mi>
+        <mo stretchy="false">(</mo>
+        <msup>
+          <mi>n</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mn>2</mn>
+          </mrow>
+        </msup>
+        <mo stretchy="false">)</mo>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle O(n^{2})}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/6cd9594a16cb898b8f2a2dff9227a385ec183392" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.838ex; width:6.032ex; height:3.176ex;" alt="{\displaystyle O(n^{2})}"></span> where <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle n}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>n</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle n}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/a601995d55609f2d9f5e233e36fbe9ea26011b3b" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:1.395ex; height:1.676ex;" alt="{\displaystyle n}"></span> is the number of men or women.<sup id="cite&#95;ref-IwamaMiyazaki2008&#95;14-0" class="reference"><a href="#cite_note-IwamaMiyazaki2008-14"><span class="cite-bracket">&#91;</span>14<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>Among all possible different stable matchings, it always yields the one that is best for all men among all stable matchings, and worst for all women.<sup id="cite&#95;ref-15" class="reference"><a href="#cite_note-15"><span class="cite-bracket">&#91;</span>15<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>It is a <a href="/wiki/Truthful_mechanism" class="mw-redirect" title="Truthful mechanism">truthful mechanism</a> from the point of view of men (the proposing side), i.e., no man can get a better matching for himself by misrepresenting his preferences. Moreover, the GS algorithm is even <i>group-strategy proof</i> for men, i.e., no coalition of men can coordinate a misrepresentation of their preferences such that all men in the coalition are strictly better-off.<sup id="cite&#95;ref-16" class="reference"><a href="#cite_note-16"><span class="cite-bracket">&#91;</span>16<span class="cite-bracket">&#93;</span></a></sup> However, it is possible for some coalition to misrepresent their preferences such that some men are better-off and the other men retain the same partner.<sup id="cite&#95;ref-17" class="reference"><a href="#cite_note-17"><span class="cite-bracket">&#91;</span>17<span class="cite-bracket">&#93;</span></a></sup>
+The GS algorithm is non-truthful for the women (the reviewing side): each woman may be able to misrepresent her preferences and get a better match.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Rural_hospitals_theorem">Rural hospitals theorem</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=4" title="Edit section: Rural hospitals theorem"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1320445320" /><div role="note" class="hatnote navigation-not-searchable">Main article: <a href="/wiki/Rural_hospitals_theorem" title="Rural hospitals theorem">Rural hospitals theorem</a></div>
+<p>The rural hospitals theorem concerns a more general variant of the stable matching problem, like that applying in the problem of matching doctors to positions at hospitals, differing in the following ways from the basic <span class="texhtml mvar" style="font-style:italic;">n</span>-to-<span class="texhtml mvar" style="font-style:italic;">n</span> form of the stable marriage problem:
+</p>
+<ul><li>Each participant may only be willing to be matched to a subset of the participants on the other side of the matching.</li>
+<li>The participants on one side of the matching (the hospitals) may have a numerical capacity, specifying the number of doctors they are willing to hire.</li>
+<li>The total number of participants on one side might not equal the total capacity to which they are to be matched on the other side.</li>
+<li>The resulting matching might not match all of the participants.</li></ul>
+<p>In this case, the condition of stability is that no unmatched pair prefer each other to their situation in the matching (whether that situation is another partner or being unmatched). With this condition, a stable matching will still exist, and can still be found by the Gale–Shapley algorithm.
+</p><p>For this kind of stable matching problem, the rural hospitals theorem states that:
+</p>
+<ul><li>The set of assigned doctors, and the number of filled positions in each hospital, are the same in all stable matchings.</li>
+<li>Any hospital that has some empty positions in some stable matching, receives exactly the same set of doctors in <i>all</i> stable matchings.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Related_problems">Related problems</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=5" title="Edit section: Related problems"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>In <b><a href="/wiki/Stable_matching_with_indifference" class="mw-redirect" title="Stable matching with indifference">stable matching with indifference</a></b>, some men might be indifferent between two or more women and vice versa.
+</p><p>The <b><a href="/wiki/Stable_roommates_problem" title="Stable roommates problem">stable roommates problem</a></b> is similar to the stable marriage problem, but differs in that all participants belong to a single pool (instead of being divided into equal numbers of "men" and "women").
+</p><p>The <b><a href="/wiki/Hospital_resident" class="mw-redirect" title="Hospital resident">hospitals/residents problem</a></b> – also known as the <b>college admissions problem</b> – differs from the stable marriage problem in that a hospital can take multiple residents, or a college can take an incoming class of more than one student.  Algorithms to solve the hospitals/residents problem can be <i>hospital-oriented</i> (as the <a href="/wiki/National_Resident_Matching_Program" title="National Resident Matching Program">NRMP</a> was before 1995)<sup id="cite&#95;ref-Robinson&#95;18-0" class="reference"><a href="#cite_note-Robinson-18"><span class="cite-bracket">&#91;</span>18<span class="cite-bracket">&#93;</span></a></sup> or <i>resident-oriented</i>. This problem was solved, with an algorithm, in the same original paper by Gale and Shapley, in which the stable marriage problem was solved.<sup id="cite&#95;ref-gs62&#95;12-1" class="reference"><a href="#cite_note-gs62-12"><span class="cite-bracket">&#91;</span>12<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <b><a href="/wiki/Hospital_resident" class="mw-redirect" title="Hospital resident">hospitals/residents problem with couples</a></b> allows the set of residents to include couples who must be assigned together, either to the same hospital or to a specific pair of hospitals chosen by the couple (e.g., a married couple want to ensure that they will stay together and not be stuck in programs that are far away from each other).  The addition of couples to the hospitals/residents problem renders the problem <a href="/wiki/NP-complete" class="mw-redirect" title="NP-complete">NP-complete</a>.<sup id="cite&#95;ref-19" class="reference"><a href="#cite_note-19"><span class="cite-bracket">&#91;</span>19<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <b><a href="/wiki/Assignment_problem" title="Assignment problem">assignment problem</a></b> seeks to find a matching in a weighted <a href="/wiki/Bipartite_graph" title="Bipartite graph">bipartite graph</a> that has maximum weight. Maximum weighted matchings do not have to be stable, but in some applications a maximum weighted matching is better than a stable one.
+</p><p>The <b>matching with contracts</b> problem is a generalization of matching problem, in which participants can be matched with different terms of contracts.<sup id="cite&#95;ref-20" class="reference"><a href="#cite_note-20"><span class="cite-bracket">&#91;</span>20<span class="cite-bracket">&#93;</span></a></sup> An important special case of contracts is matching with flexible wages.<sup id="cite&#95;ref-21" class="reference"><a href="#cite_note-21"><span class="cite-bracket">&#91;</span>21<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <b>popular matching problem</b> seeks a matching <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle M^{*}}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <msup>
+          <mi>M</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mo>&#x2217;<!-- ∗ --></mo>
+          </mrow>
+        </msup>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle M^{*}}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/b6d760e72a9f5f578f8ba166127f0713d56dc589" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:3.553ex; height:2.343ex;" alt="{\displaystyle M^{*}}"></span> such that no other matching <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle M}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>M</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle M}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/f82cade9898ced02fdd08712e5f0c0151758a0dd" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:2.442ex; height:2.176ex;" alt="{\displaystyle M}"></span> exists with more people happier with <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle M}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>M</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle M}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/f82cade9898ced02fdd08712e5f0c0151758a0dd" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:2.442ex; height:2.176ex;" alt="{\displaystyle M}"></span> than with <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle M^{*}}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <msup>
+          <mi>M</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mo>&#x2217;<!-- ∗ --></mo>
+          </mrow>
+        </msup>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle M^{*}}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/b6d760e72a9f5f578f8ba166127f0713d56dc589" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:3.553ex; height:2.343ex;" alt="{\displaystyle M^{*}}"></span>. For non-bipartite inputs, it is <a href="/wiki/NP-complete" class="mw-redirect" title="NP-complete">NP-complete</a> to determine whether a popular matching exists.<sup id="cite&#95;ref-22" class="reference"><a href="#cite_note-22"><span class="cite-bracket">&#91;</span>22<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=6" title="Edit section: See also"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li><a href="/wiki/Matching_(graph_theory)" title="Matching (graph theory)">Matching (graph theory)</a> – matching between different vertices of the graph; usually unrelated to preference-ordering.</li>
+<li><a href="/wiki/Envy-free_matching" title="Envy-free matching">Envy-free matching</a> – a relaxation of stable matching for many-to-one matching problems</li>
+<li><a href="/wiki/Rainbow_matching" title="Rainbow matching">Rainbow matching</a> for edge colored graphs</li>
+<li><a href="/wiki/Stable_matching_polytope" title="Stable matching polytope">Stable matching polytope</a></li>
+<li><a href="/wiki/Secretary_problem" title="Secretary problem">Secretary problem</a> (also called <b>marriage problem</b>) – deciding when to stop to obtain the best reward in a sequence of options</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=7" title="Edit section: References"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}</style><div class="mw-references-wrap mw-references-columns" style="column-width: calc( 0.9 * 40em );"><ol class="references">
+<li id="cite&#95;note-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-1">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("//upload.wikimedia.org/wikipedia/commons/d/d6/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("//upload.wikimedia.org/wikipedia/commons/a/aa/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("//upload.wikimedia.org/wikipedia/commons/4/4c/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}</style><cite id="CITEREFTesler,&#95;G.2020" class="citation web cs1">Tesler, G. (2020). <a rel="nofollow" class="external text" href="https://mathweb.ucsd.edu/~gptesler/154/slides/154_galeshapley_20-handout.pdf">"Ch. 5.9: Gale-Shapley Algorithm"</a> <span class="cs1-format">(PDF)</span>. <i>mathweb.ucsd.edu</i>. <a href="/wiki/University_of_California_San_Diego" class="mw-redirect" title="University of California San Diego">University of California San Diego</a><span class="reference-accessdate">. Retrieved <span class="nowrap">26 April</span> 2025</span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=mathweb.ucsd.edu&amp;rft.atitle=Ch.+5.9%3A+Gale-Shapley+Algorithm&amp;rft.date=2020&amp;rft.au=Tesler%2C+G.&amp;rft&#95;id=https%3A%2F%2Fmathweb.ucsd.edu%2F~gptesler%2F154%2Fslides%2F154&#95;galeshapley&#95;20-handout.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFKleinbergTardos2005" class="citation web cs1">Kleinberg, Jon; Tardos, Éva (2005). <a rel="nofollow" class="external text" href="https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pdf/01StableMatching.pdf">"Algorithmn Design: 1. Stable Matching"</a> <span class="cs1-format">(PDF)</span>. <i>www.cs.princeton.edu</i>. <a href="/wiki/Pearson_PLC" class="mw-redirect" title="Pearson PLC">Pearson</a>-<a href="/wiki/Addison_Wesley" class="mw-redirect" title="Addison Wesley">Addison Wesley</a>: <a href="/wiki/Princeton_University" title="Princeton University">Princeton University</a><span class="reference-accessdate">. Retrieved <span class="nowrap">26 April</span> 2025</span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.cs.princeton.edu&amp;rft.atitle=Algorithmn+Design%3A+1.+Stable+Matching&amp;rft.date=2005&amp;rft.aulast=Kleinberg&amp;rft.aufirst=Jon&amp;rft.au=Tardos%2C+%C3%89va&amp;rft&#95;id=https%3A%2F%2Fwww.cs.princeton.edu%2F~wayne%2Fkleinberg-tardos%2Fpdf%2F01StableMatching.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGoel2019" class="citation web cs1">Goel, Ashish (21 January 2019). Ramseyer, Geo (ed.). <a rel="nofollow" class="external text" href="https://web.stanford.edu/~ashishg/cs261/win21/notes/l5_note.pdf">"CS261 Winter 2018- 2019 Lecture 5: Gale-Shapley Algorithm"</a> <span class="cs1-format">(PDF)</span>. <i>web.stanford.edu</i>. <a href="/wiki/Stanford_University" title="Stanford University">Stanford University</a><span class="reference-accessdate">. Retrieved <span class="nowrap">26 April</span> 2025</span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=web.stanford.edu&amp;rft.atitle=CS261+Winter+2018-+2019+Lecture+5%3A+Gale-Shapley+Algorithm&amp;rft.date=2019-01-21&amp;rft.aulast=Goel&amp;rft.aufirst=Ashish&amp;rft&#95;id=https%3A%2F%2Fweb.stanford.edu%2F~ashishg%2Fcs261%2Fwin21%2Fnotes%2Fl5&#95;note.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-4"><span class="mw-cite-backlink"><b><a href="#cite_ref-4">^</a></b></span> <span class="reference-text"><a rel="nofollow" class="external text" href="http://www.dcs.gla.ac.uk/research/algorithms/stable/">Stable Matching Algorithms</a></span>
+</li>
+<li id="cite&#95;note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite class="citation web cs1"><a rel="nofollow" class="external text" href="https://www.nobelprize.org/nobel_prizes/economics/laureates/2012/">"The Prize in Economic Sciences 2012"</a>. Nobelprize.org<span class="reference-accessdate">. Retrieved <span class="nowrap">2013-09-09</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=The+Prize+in+Economic+Sciences+2012&amp;rft.pub=Nobelprize.org&amp;rft&#95;id=https%3A%2F%2Fwww.nobelprize.org%2Fnobel&#95;prizes%2Feconomics%2Flaureates%2F2012%2F&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-nuggets-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-nuggets_6-0">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFBruce&#95;Maggs&#95;and&#95;Ramesh&#95;Sitaraman2015" class="citation journal cs1">Bruce Maggs and <a href="/wiki/Ramesh_Sitaraman" title="Ramesh Sitaraman">Ramesh Sitaraman</a> (2015). <a rel="nofollow" class="external text" href="http://www.sigcomm.org/sites/default/files/ccr/papers/2015/July/0000000-0000009.pdf">"Algorithmic nuggets in content delivery"</a> <span class="cs1-format">(PDF)</span>. <i>ACM SIGCOMM Computer Communication Review</i>. <b>45</b> (3).</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=ACM+SIGCOMM+Computer+Communication+Review&amp;rft.atitle=Algorithmic+nuggets+in+content+delivery&amp;rft.volume=45&amp;rft.issue=3&amp;rft.date=2015&amp;rft.au=Bruce+Maggs+and+Ramesh+Sitaraman&amp;rft&#95;id=http%3A%2F%2Fwww.sigcomm.org%2Fsites%2Fdefault%2Ffiles%2Fccr%2Fpapers%2F2015%2FJuly%2F0000000-0000009.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFBodinPanken2003" class="citation journal cs1">Bodin, Lawrence; Panken, Aaron (June 2003). <span class="id-lock-subscription" title="Paid subscription required"><a rel="nofollow" class="external text" href="https://pubsonline.informs.org/doi/10.1287/inte.33.3.1.16013">"High Tech for a Higher Authority: The Placement of Graduating Rabbis from Hebrew Union College—Jewish Institute of Religion"</a></span>. <i>Interfaces</i>. <b>33</b> (3): <span class="nowrap">1–</span>11. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1287%2Finte.33.3.1.16013">10.1287/inte.33.3.1.16013</a>. <a href="/wiki/ISSN_(identifier)" class="mw-redirect" title="ISSN (identifier)">ISSN</a>&#160;<a rel="nofollow" class="external text" href="https://search.worldcat.org/issn/0092-2102">0092-2102</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Interfaces&amp;rft.atitle=High+Tech+for+a+Higher+Authority%3A+The+Placement+of+Graduating+Rabbis+from+Hebrew+Union+College%E2%80%94Jewish+Institute+of+Religion&amp;rft.volume=33&amp;rft.issue=3&amp;rft.pages=1-11&amp;rft.date=2003-06&amp;rft&#95;id=info%3Adoi%2F10.1287%2Finte.33.3.1.16013&amp;rft.issn=0092-2102&amp;rft.aulast=Bodin&amp;rft.aufirst=Lawrence&amp;rft.au=Panken%2C+Aaron&amp;rft&#95;id=https%3A%2F%2Fpubsonline.informs.org%2Fdoi%2F10.1287%2Finte.33.3.1.16013&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGusfield1987" class="citation journal cs1"><a href="/wiki/Dan_Gusfield" title="Dan Gusfield">Gusfield, Dan</a> (1987). "Three fast algorithms for four problems in stable marriage". <i><a href="/wiki/SIAM_Journal_on_Computing" title="SIAM Journal on Computing">SIAM Journal on Computing</a></i>. <b>16</b> (1): <span class="nowrap">111–</span>128. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1137%2F0216010">10.1137/0216010</a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=0873255">0873255</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=SIAM+Journal+on+Computing&amp;rft.atitle=Three+fast+algorithms+for+four+problems+in+stable+marriage&amp;rft.volume=16&amp;rft.issue=1&amp;rft.pages=111-128&amp;rft.date=1987&amp;rft&#95;id=info%3Adoi%2F10.1137%2F0216010&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D873255%23id-name%3DMR&amp;rft.aulast=Gusfield&amp;rft.aufirst=Dan&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFPittel1989" class="citation journal cs1">Pittel, Boris (1989). "The average number of stable matchings". <i><a href="/wiki/SIAM_Journal_on_Discrete_Mathematics" title="SIAM Journal on Discrete Mathematics">SIAM Journal on Discrete Mathematics</a></i>. <b>2</b> (4): <span class="nowrap">530–</span>549. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1137%2F0402048">10.1137/0402048</a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=1018538">1018538</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=SIAM+Journal+on+Discrete+Mathematics&amp;rft.atitle=The+average+number+of+stable+matchings&amp;rft.volume=2&amp;rft.issue=4&amp;rft.pages=530-549&amp;rft.date=1989&amp;rft&#95;id=info%3Adoi%2F10.1137%2F0402048&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D1018538%23id-name%3DMR&amp;rft.aulast=Pittel&amp;rft.aufirst=Boris&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFKarlinGharanWeber2018" class="citation conference cs1"><a href="/wiki/Anna_Karlin" title="Anna Karlin">Karlin, Anna R.</a>; Gharan, Shayan Oveis; Weber, Robbie (2018). "A simply exponential upper bound on the maximum number of stable matchings". In Diakonikolas, Ilias; Kempe, David; <a href="/wiki/Monika_Henzinger" title="Monika Henzinger">Henzinger, Monika</a> (eds.). <i>Proceedings of the 50th Symposium on Theory of Computing (STOC 2018)</i>. Association for Computing Machinery. pp.&#160;<span class="nowrap">920–</span>925. <a href="/wiki/ArXiv_(identifier)" class="mw-redirect" title="ArXiv (identifier)">arXiv</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://arxiv.org/abs/1711.01032">1711.01032</a></span>. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1145%2F3188745.3188848">10.1145/3188745.3188848</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-1-4503-5559-9" title="Special:BookSources/978-1-4503-5559-9"><bdi>978-1-4503-5559-9</bdi></a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=3826305">3826305</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=conference&amp;rft.atitle=A+simply+exponential+upper+bound+on+the+maximum+number+of+stable+matchings&amp;rft.btitle=Proceedings+of+the+50th+Symposium+on+Theory+of+Computing+%28STOC+2018%29&amp;rft.pages=920-925&amp;rft.pub=Association+for+Computing+Machinery&amp;rft.date=2018&amp;rft&#95;id=info%3Aarxiv%2F1711.01032&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D3826305%23id-name%3DMR&amp;rft&#95;id=info%3Adoi%2F10.1145%2F3188745.3188848&amp;rft.isbn=978-1-4503-5559-9&amp;rft.aulast=Karlin&amp;rft.aufirst=Anna+R.&amp;rft.au=Gharan%2C+Shayan+Oveis&amp;rft.au=Weber%2C+Robbie&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFIrvingLeather1986" class="citation journal cs1">Irving, Robert W.; Leather, Paul (1986). "The complexity of counting stable marriages". <i><a href="/wiki/SIAM_Journal_on_Computing" title="SIAM Journal on Computing">SIAM Journal on Computing</a></i>. <b>15</b> (3): <span class="nowrap">655–</span>667. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1137%2F0215048">10.1137/0215048</a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=0850415">0850415</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=SIAM+Journal+on+Computing&amp;rft.atitle=The+complexity+of+counting+stable+marriages&amp;rft.volume=15&amp;rft.issue=3&amp;rft.pages=655-667&amp;rft.date=1986&amp;rft&#95;id=info%3Adoi%2F10.1137%2F0215048&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D850415%23id-name%3DMR&amp;rft.aulast=Irving&amp;rft.aufirst=Robert+W.&amp;rft.au=Leather%2C+Paul&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-gs62-12"><span class="mw-cite-backlink">^ <a href="#cite_ref-gs62_12-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-gs62_12-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGaleShapley1962" class="citation journal cs1">Gale, D.; Shapley, L. S. (1962). <a rel="nofollow" class="external text" href="https://web.archive.org/web/20170925172517/http://www.dtic.mil/get-tr-doc/pdf?AD=AD0251958">"College Admissions and the Stability of Marriage"</a>. <i><a href="/wiki/American_Mathematical_Monthly" class="mw-redirect" title="American Mathematical Monthly">American Mathematical Monthly</a></i>. <b>69</b> (1): <span class="nowrap">9–</span>14. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.2307%2F2312726">10.2307/2312726</a>. <a href="/wiki/JSTOR_(identifier)" class="mw-redirect" title="JSTOR (identifier)">JSTOR</a>&#160;<a rel="nofollow" class="external text" href="https://www.jstor.org/stable/2312726">2312726</a>. Archived from <span class="id-lock-subscription" title="Paid subscription required"><a rel="nofollow" class="external text" href="http://www.dtic.mil/get-tr-doc/pdf?AD=AD0251958">the original</a></span> on September 25, 2017.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=American+Mathematical+Monthly&amp;rft.atitle=College+Admissions+and+the+Stability+of+Marriage&amp;rft.volume=69&amp;rft.issue=1&amp;rft.pages=9-14&amp;rft.date=1962&amp;rft&#95;id=info%3Adoi%2F10.2307%2F2312726&amp;rft&#95;id=https%3A%2F%2Fwww.jstor.org%2Fstable%2F2312726%23id-name%3DJSTOR&amp;rft.aulast=Gale&amp;rft.aufirst=D.&amp;rft.au=Shapley%2C+L.+S.&amp;rft&#95;id=http%3A%2F%2Fwww.dtic.mil%2Fget-tr-doc%2Fpdf%3FAD%3DAD0251958&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><a href="/wiki/Harry_Mairson" title="Harry Mairson">Harry Mairson</a>: "The Stable Marriage Problem", <i>The Brandeis Review</i> 12, 1992 (<a rel="nofollow" class="external text" href="http://www1.cs.columbia.edu/~evs/intro/stable/writeup.html">online</a>).</span>
+</li>
+<li id="cite&#95;note-IwamaMiyazaki2008-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-IwamaMiyazaki2008_14-0">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFIwamaMiyazaki2008" class="citation conference cs1"><a href="/wiki/Kazuo_Iwama_(computer_scientist)" title="Kazuo Iwama (computer scientist)">Iwama, Kazuo</a>; Miyazaki, Shuichi (2008). "A Survey of the Stable Marriage Problem and Its Variants". <i>International Conference on Informatics Education and Research for Knowledge-Circulating Society (ICKS 2008)</i>. IEEE. pp.&#160;<span class="nowrap">131–</span>136. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1109%2FICKS.2008.7">10.1109/ICKS.2008.7</a>. <a href="/wiki/Hdl_(identifier)" class="mw-redirect" title="Hdl (identifier)">hdl</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://hdl.handle.net/2433%2F226940">2433/226940</a></span>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0-7695-3128-1" title="Special:BookSources/978-0-7695-3128-1"><bdi>978-0-7695-3128-1</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=conference&amp;rft.atitle=A+Survey+of+the+Stable+Marriage+Problem+and+Its+Variants&amp;rft.btitle=International+Conference+on+Informatics+Education+and+Research+for+Knowledge-Circulating+Society+%28ICKS+2008%29&amp;rft.pages=131-136&amp;rft.pub=IEEE&amp;rft.date=2008&amp;rft&#95;id=info%3Ahdl%2F2433%2F226940&amp;rft&#95;id=info%3Adoi%2F10.1109%2FICKS.2008.7&amp;rft.isbn=978-0-7695-3128-1&amp;rft.aulast=Iwama&amp;rft.aufirst=Kazuo&amp;rft.au=Miyazaki%2C+Shuichi&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-15"><span class="mw-cite-backlink"><b><a href="#cite_ref-15">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFErickson2019" class="citation book cs1">Erickson, Jeff (June 2019). <a rel="nofollow" class="external text" href="https://jeffe.cs.illinois.edu/teaching/algorithms/book/04-greedy.pdf">"4.5 Stable matching"</a> <span class="cs1-format">(PDF)</span>. <i>Algorithms</i>. University of Illinois. pp.&#160;<span class="nowrap">170–</span>176<span class="reference-accessdate">. Retrieved <span class="nowrap">2023-12-19</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=4.5+Stable+matching&amp;rft.btitle=Algorithms&amp;rft.pages=170-176&amp;rft.pub=University+of+Illinois&amp;rft.date=2019-06&amp;rft.aulast=Erickson&amp;rft.aufirst=Jeff&amp;rft&#95;id=https%3A%2F%2Fjeffe.cs.illinois.edu%2Fteaching%2Falgorithms%2Fbook%2F04-greedy.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFDubinsFreedman1981" class="citation journal cs1"><a href="/wiki/Lester_Dubins" title="Lester Dubins">Dubins, L. E.</a>; <a href="/wiki/David_A._Freedman" title="David A. Freedman">Freedman, D. A.</a> (1981). "Machiavelli and the Gale–Shapley algorithm". <i><a href="/wiki/American_Mathematical_Monthly" class="mw-redirect" title="American Mathematical Monthly">American Mathematical Monthly</a></i>. <b>88</b> (7): <span class="nowrap">485–</span>494. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.2307%2F2321753">10.2307/2321753</a>. <a href="/wiki/JSTOR_(identifier)" class="mw-redirect" title="JSTOR (identifier)">JSTOR</a>&#160;<a rel="nofollow" class="external text" href="https://www.jstor.org/stable/2321753">2321753</a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=0628016">0628016</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=American+Mathematical+Monthly&amp;rft.atitle=Machiavelli+and+the+Gale%E2%80%93Shapley+algorithm&amp;rft.volume=88&amp;rft.issue=7&amp;rft.pages=485-494&amp;rft.date=1981&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D628016%23id-name%3DMR&amp;rft&#95;id=https%3A%2F%2Fwww.jstor.org%2Fstable%2F2321753%23id-name%3DJSTOR&amp;rft&#95;id=info%3Adoi%2F10.2307%2F2321753&amp;rft.aulast=Dubins&amp;rft.aufirst=L.+E.&amp;rft.au=Freedman%2C+D.+A.&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFHuang2006" class="citation conference cs1">Huang, Chien-Chung (2006). "Cheating by men in the Gale–Shapley stable matching algorithm". In Azar, Yossi; Erlebach, Thomas (eds.). <i>Algorithms – ESA 2006, 14th Annual European Symposium, Zurich, Switzerland, September 11–13, 2006, Proceedings</i>. Lecture Notes in Computer Science. Vol.&#160;4168. Springer. pp.&#160;<span class="nowrap">418–</span>431. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1007%2F11841036_39">10.1007/11841036_39</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-3-540-38875-3" title="Special:BookSources/978-3-540-38875-3"><bdi>978-3-540-38875-3</bdi></a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=2347162">2347162</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=conference&amp;rft.atitle=Cheating+by+men+in+the+Gale%E2%80%93Shapley+stable+matching+algorithm&amp;rft.btitle=Algorithms+%E2%80%93+ESA+2006%2C+14th+Annual+European+Symposium%2C+Zurich%2C+Switzerland%2C+September+11%E2%80%9313%2C+2006%2C+Proceedings&amp;rft.series=Lecture+Notes+in+Computer+Science&amp;rft.pages=418-431&amp;rft.pub=Springer&amp;rft.date=2006&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D2347162%23id-name%3DMR&amp;rft&#95;id=info%3Adoi%2F10.1007%2F11841036&#95;39&amp;rft.isbn=978-3-540-38875-3&amp;rft.aulast=Huang&amp;rft.aufirst=Chien-Chung&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-Robinson-18"><span class="mw-cite-backlink"><b><a href="#cite_ref-Robinson_18-0">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFRobinson2003" class="citation journal cs1">Robinson, Sara (April 2003). <a rel="nofollow" class="external text" href="http://www.siam.org/pdf/news/305.pdf">"Are Medical Students Meeting Their (Best Possible) Match?"</a> <span class="cs1-format">(PDF)</span>. <i>SIAM News</i> (3): 36<span class="reference-accessdate">. Retrieved <span class="nowrap">2 January</span> 2018</span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=SIAM+News&amp;rft.atitle=Are+Medical+Students+Meeting+Their+%28Best+Possible%29+Match%3F&amp;rft.issue=3&amp;rft.pages=36&amp;rft.date=2003-04&amp;rft.aulast=Robinson&amp;rft.aufirst=Sara&amp;rft&#95;id=http%3A%2F%2Fwww.siam.org%2Fpdf%2Fnews%2F305.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-19"><span class="mw-cite-backlink"><b><a href="#cite_ref-19">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGusfieldIrving1989" class="citation book cs1">Gusfield, D.; Irving, R. W. (1989). <i>The Stable Marriage Problem: Structure and Algorithms</i>. MIT Press. p.&#160;54. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/0-262-07118-5" title="Special:BookSources/0-262-07118-5"><bdi>0-262-07118-5</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Stable+Marriage+Problem%3A+Structure+and+Algorithms&amp;rft.pages=54&amp;rft.pub=MIT+Press&amp;rft.date=1989&amp;rft.isbn=0-262-07118-5&amp;rft.aulast=Gusfield&amp;rft.aufirst=D.&amp;rft.au=Irving%2C+R.+W.&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-20"><span class="mw-cite-backlink"><b><a href="#cite_ref-20">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFHatfieldMilgrom2005" class="citation journal cs1">Hatfield, John William; Milgrom, Paul (2005). "Matching with Contracts". <i><a href="/wiki/American_Economic_Review" title="American Economic Review">American Economic Review</a></i>. <b>95</b> (4): <span class="nowrap">913–</span>935. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1257%2F0002828054825466">10.1257/0002828054825466</a>. <a href="/wiki/JSTOR_(identifier)" class="mw-redirect" title="JSTOR (identifier)">JSTOR</a>&#160;<a rel="nofollow" class="external text" href="https://www.jstor.org/stable/4132699">4132699</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=American+Economic+Review&amp;rft.atitle=Matching+with+Contracts&amp;rft.volume=95&amp;rft.issue=4&amp;rft.pages=913-935&amp;rft.date=2005&amp;rft&#95;id=info%3Adoi%2F10.1257%2F0002828054825466&amp;rft&#95;id=https%3A%2F%2Fwww.jstor.org%2Fstable%2F4132699%23id-name%3DJSTOR&amp;rft.aulast=Hatfield&amp;rft.aufirst=John+William&amp;rft.au=Milgrom%2C+Paul&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-21"><span class="mw-cite-backlink"><b><a href="#cite_ref-21">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFCrawfordKnoer1981" class="citation journal cs1">Crawford, Vincent; Knoer, Elsie Marie (1981). "Job Matching with Heterogeneous Firms and Workers". <i><a href="/wiki/Econometrica" title="Econometrica">Econometrica</a></i>. <b>49</b> (2): <span class="nowrap">437–</span>450. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.2307%2F1913320">10.2307/1913320</a>. <a href="/wiki/JSTOR_(identifier)" class="mw-redirect" title="JSTOR (identifier)">JSTOR</a>&#160;<a rel="nofollow" class="external text" href="https://www.jstor.org/stable/1913320">1913320</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Econometrica&amp;rft.atitle=Job+Matching+with+Heterogeneous+Firms+and+Workers&amp;rft.volume=49&amp;rft.issue=2&amp;rft.pages=437-450&amp;rft.date=1981&amp;rft&#95;id=info%3Adoi%2F10.2307%2F1913320&amp;rft&#95;id=https%3A%2F%2Fwww.jstor.org%2Fstable%2F1913320%23id-name%3DJSTOR&amp;rft.aulast=Crawford&amp;rft.aufirst=Vincent&amp;rft.au=Knoer%2C+Elsie+Marie&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-22"><span class="mw-cite-backlink"><b><a href="#cite_ref-22">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGuptaMisraSaurabhZehavi2021" class="citation journal cs1">Gupta, Sushmita; Misra, Pranabendu; Saurabh, Saket; Zehavi, Meirav (March 2021). "Popular matching in roommates setting is NP-hard". <i>ACM Transactions on Computation Theory</i>. <b>13</b> (2). <a href="/wiki/ArXiv_(identifier)" class="mw-redirect" title="ArXiv (identifier)">arXiv</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://arxiv.org/abs/1803.09370">1803.09370</a></span>. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1145%2F3442354">10.1145/3442354</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=ACM+Transactions+on+Computation+Theory&amp;rft.atitle=Popular+matching+in+roommates+setting+is+NP-hard&amp;rft.volume=13&amp;rft.issue=2&amp;rft.date=2021-03&amp;rft&#95;id=info%3Aarxiv%2F1803.09370&amp;rft&#95;id=info%3Adoi%2F10.1145%2F3442354&amp;rft.aulast=Gupta&amp;rft.aufirst=Sushmita&amp;rft.au=Misra%2C+Pranabendu&amp;rft.au=Saurabh%2C+Saket&amp;rft.au=Zehavi%2C+Meirav&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></span>
+</li>
+</ol></div>
+<div class="mw-heading mw-heading2"><h2 id="Further_reading">Further reading</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=8" title="Edit section: Further reading"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li>Kleinberg, J., and Tardos, E. (2005) <i>Algorithm Design</i>, Chapter 1, pp 1–12. See companion website for the Text <a rel="nofollow" class="external autonumber" href="http://www.aw-bc.com/info/kleinberg/">[1]</a> <a rel="nofollow" class="external text" href="https://web.archive.org/web/20110514100625/http://www.aw-bc.com/info/kleinberg/">Archived</a> 2011-05-14 at the <a href="/wiki/Wayback_Machine" title="Wayback Machine">Wayback Machine</a>.</li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFKnuth1996" class="citation book cs1"><a href="/wiki/Donald_Knuth" title="Donald Knuth">Knuth, D. E.</a> (1996). <i>Stable Marriage and Its Relation to Other Combinatorial Problems: An Introduction to the Mathematical Analysis of Algorithms</i>. CRM Proceedings and Lecture Notes. English translation. American Mathematical Society.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Stable+Marriage+and+Its+Relation+to+Other+Combinatorial+Problems%3A+An+Introduction+to+the+Mathematical+Analysis+of+Algorithms&amp;rft.series=CRM+Proceedings+and+Lecture+Notes&amp;rft.pub=American+Mathematical+Society&amp;rft.date=1996&amp;rft.aulast=Knuth&amp;rft.aufirst=D.+E.&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFPittel1992" class="citation journal cs1">Pittel, B. (1992). <a rel="nofollow" class="external text" href="https://doi.org/10.1214%2Faoap%2F1177005708">"On likely solutions of a stable marriage problem"</a>. <i><a href="/wiki/The_Annals_of_Applied_Probability" class="mw-redirect" title="The Annals of Applied Probability">The Annals of Applied Probability</a></i>. <b>2</b> (2): <span class="nowrap">358–</span>401. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://doi.org/10.1214%2Faoap%2F1177005708">10.1214/aoap/1177005708</a></span>. <a href="/wiki/JSTOR_(identifier)" class="mw-redirect" title="JSTOR (identifier)">JSTOR</a>&#160;<a rel="nofollow" class="external text" href="https://www.jstor.org/stable/2959755">2959755</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=The+Annals+of+Applied+Probability&amp;rft.atitle=On+likely+solutions+of+a+stable+marriage+problem&amp;rft.volume=2&amp;rft.issue=2&amp;rft.pages=358-401&amp;rft.date=1992&amp;rft&#95;id=info%3Adoi%2F10.1214%2Faoap%2F1177005708&amp;rft&#95;id=https%3A%2F%2Fwww.jstor.org%2Fstable%2F2959755%23id-name%3DJSTOR&amp;rft.aulast=Pittel&amp;rft.aufirst=B.&amp;rft&#95;id=https%3A%2F%2Fdoi.org%2F10.1214%252Faoap%252F1177005708&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFRoth1984" class="citation journal cs1">Roth, A. E. (1984). <a rel="nofollow" class="external text" href="http://dash.harvard.edu/bitstream/handle/1/29410143/evolut.pdf">"The evolution of the labor market for medical interns and residents: A case study in game theory"</a> <span class="cs1-format">(PDF)</span>. <i><a href="/wiki/Journal_of_Political_Economy" title="Journal of Political Economy">Journal of Political Economy</a></i>. <b>92</b> (6): <span class="nowrap">991–</span>1016. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1086%2F261272">10.1086/261272</a>. <a href="/wiki/S2CID_(identifier)" class="mw-redirect" title="S2CID (identifier)">S2CID</a>&#160;<a rel="nofollow" class="external text" href="https://api.semanticscholar.org/CorpusID:1360205">1360205</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Journal+of+Political+Economy&amp;rft.atitle=The+evolution+of+the+labor+market+for+medical+interns+and+residents%3A+A+case+study+in+game+theory&amp;rft.volume=92&amp;rft.issue=6&amp;rft.pages=991-1016&amp;rft.date=1984&amp;rft&#95;id=info%3Adoi%2F10.1086%2F261272&amp;rft&#95;id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A1360205%23id-name%3DS2CID&amp;rft.aulast=Roth&amp;rft.aufirst=A.+E.&amp;rft&#95;id=http%3A%2F%2Fdash.harvard.edu%2Fbitstream%2Fhandle%2F1%2F29410143%2Fevolut.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFRothSotomayor1990" class="citation book cs1">Roth, A. E.; Sotomayor, M. A. O. (1990). <a href="/wiki/Two-Sided_Matching" title="Two-Sided Matching"><i>Two-sided matching: A study in game-theoretic modeling and analysis</i></a>. <a href="/wiki/Cambridge_University_Press" title="Cambridge University Press">Cambridge University Press</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Two-sided+matching%3A+A+study+in+game-theoretic+modeling+and+analysis&amp;rft.pub=Cambridge+University+Press&amp;rft.date=1990&amp;rft.aulast=Roth&amp;rft.aufirst=A.+E.&amp;rft.au=Sotomayor%2C+M.+A.+O.&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFShohamLeyton-Brown2009" class="citation book cs1">Shoham, Yoav; Leyton-Brown, Kevin (2009). <a rel="nofollow" class="external text" href="http://www.masfoundations.org"><i>Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations</i></a>. New York: <a href="/wiki/Cambridge_University_Press" title="Cambridge University Press">Cambridge University Press</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0-521-89943-7" title="Special:BookSources/978-0-521-89943-7"><bdi>978-0-521-89943-7</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Multiagent+Systems%3A+Algorithmic%2C+Game-Theoretic%2C+and+Logical+Foundations&amp;rft.place=New+York&amp;rft.pub=Cambridge+University+Press&amp;rft.date=2009&amp;rft.isbn=978-0-521-89943-7&amp;rft.aulast=Shoham&amp;rft.aufirst=Yoav&amp;rft.au=Leyton-Brown%2C+Kevin&amp;rft&#95;id=http%3A%2F%2Fwww.masfoundations.org&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span> See Section 10.6.4; <a rel="nofollow" class="external text" href="http://www.masfoundations.org/download.html">downloadable free online</a>.</li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFSchummer,&#95;J.Vohra,&#95;R.&#95;V.2007" class="citation book cs1">Schummer, J.; Vohra, R. V. (2007). <a rel="nofollow" class="external text" href="http://www.cambridge.org/journals/nisan/downloads/Nisan_Non-printable.pdf">"Mechanism design without money"</a> <span class="cs1-format">(PDF)</span>. In Nisan, Noam; Roughgarden, Tim; Tardos, Eva; Vazirani, Vijay (eds.). <i>Algorithmic Game Theory</i>. pp.&#160;<span class="nowrap">255–</span>262. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0521872829" title="Special:BookSources/978-0521872829"><bdi>978-0521872829</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=Mechanism+design+without+money&amp;rft.btitle=Algorithmic+Game+Theory&amp;rft.pages=255-262&amp;rft.date=2007&amp;rft.isbn=978-0521872829&amp;rft.au=Schummer%2C+J.&amp;rft.au=Vohra%2C+R.+V.&amp;rft&#95;id=http%3A%2F%2Fwww.cambridge.org%2Fjournals%2Fnisan%2Fdownloads%2FNisan&#95;Non-printable.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFGusfieldIrving1989" class="citation book cs1">Gusfield, D.; Irving, R.W. (1989). <a rel="nofollow" class="external text" href="https://archive.org/details/stablemarriagepr0000gusf/mode/2up"><i>The Stable Marriage Problem: Structure and Algorithms</i></a>. <a href="/wiki/MIT_Press" title="MIT Press">MIT Press</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/0-262-07118-5" title="Special:BookSources/0-262-07118-5"><bdi>0-262-07118-5</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Stable+Marriage+Problem%3A+Structure+and+Algorithms.&amp;rft.pub=MIT+Press&amp;rft.date=1989&amp;rft.isbn=0-262-07118-5&amp;rft.aulast=Gusfield&amp;rft.aufirst=D.&amp;rft.au=Irving%2C+R.W.&amp;rft&#95;id=https%3A%2F%2Farchive.org%2Fdetails%2Fstablemarriagepr0000gusf%2Fmode%2F2up&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AStable+matching+problem" class="Z3988"></span></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Stable_matching_problem&amp;action=edit&amp;section=9" title="Edit section: External links"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li><a rel="nofollow" class="external text" href="http://mathsite.math.berkeley.edu/smp/smp.html">Interactive flash demonstration of the stable marriage problem</a></li>
+<li><a rel="nofollow" class="external free" href="https://web.archive.org/web/20080512150525/http://kuznets.fas.harvard.edu/~aroth/alroth.html#NRMP">https://web.archive.org/web/20080512150525/http://kuznets.fas.harvard.edu/~aroth/alroth.html#NRMP</a></li>
+<li><a rel="nofollow" class="external free" href="http://www.dcs.gla.ac.uk/research/algorithms/stable/EGSapplet/EGS.html">http://www.dcs.gla.ac.uk/research/algorithms/stable/EGSapplet/EGS.html</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.csee.wvu.edu/~ksmani/courses/fa01/random/lecnotes/lecture5.pdf">Stable marriage problem lecture notes</a></li></ul>
+<div class="navbox-styles"><style data-mw-deduplicate="TemplateStyles:r1333133064">.mw-parser-output .hlist dl,.mw-parser-output .hlist ol,.mw-parser-output .hlist ul{margin:0;padding:0}.mw-parser-output .hlist dd,.mw-parser-output .hlist dt,.mw-parser-output .hlist li{margin:0;display:inline}.mw-parser-output .hlist.inline,.mw-parser-output .hlist.inline dl,.mw-parser-output .hlist.inline ol,.mw-parser-output .hlist.inline ul,.mw-parser-output .hlist dl dl,.mw-parser-output .hlist dl ol,.mw-parser-output .hlist dl ul,.mw-parser-output .hlist ol dl,.mw-parser-output .hlist ol ol,.mw-parser-output .hlist ol ul,.mw-parser-output .hlist ul dl,.mw-parser-output .hlist ul ol,.mw-parser-output .hlist ul ul{display:inline}.mw-parser-output .hlist .mw-empty-li{display:none}.mw-parser-output .hlist dt::after{content:": "}.mw-parser-output .hlist dd::after,.mw-parser-output .hlist li::after{content:"\a0 · ";font-weight:bold}.mw-parser-output .hlist dd:last-child::after,.mw-parser-output .hlist dt:last-child::after,.mw-parser-output .hlist li:last-child::after{content:none}.mw-parser-output .hlist dd dd:first-child::before,.mw-parser-output .hlist dd dt:first-child::before,.mw-parser-output .hlist dd li:first-child::before,.mw-parser-output .hlist dt dd:first-child::before,.mw-parser-output .hlist dt dt:first-child::before,.mw-parser-output .hlist dt li:first-child::before,.mw-parser-output .hlist li dd:first-child::before,.mw-parser-output .hlist li dt:first-child::before,.mw-parser-output .hlist li li:first-child::before{content:" (";font-weight:normal}.mw-parser-output .hlist dd dd:last-child::after,.mw-parser-output .hlist dd dt:last-child::after,.mw-parser-output .hlist dd li:last-child::after,.mw-parser-output .hlist dt dd:last-child::after,.mw-parser-output .hlist dt dt:last-child::after,.mw-parser-output .hlist dt li:last-child::after,.mw-parser-output .hlist li dd:last-child::after,.mw-parser-output .hlist li dt:last-child::after,.mw-parser-output .hlist li li:last-child::after{content:")";font-weight:normal}.mw-parser-output .hlist ol{counter-reset:listitem}.mw-parser-output .hlist ol>li{counter-increment:listitem}.mw-parser-output .hlist ol>li::before{content:" "counter(listitem)"\a0 "}.mw-parser-output .hlist dd ol>li:first-child::before,.mw-parser-output .hlist dt ol>li:first-child::before,.mw-parser-output .hlist li ol>li:first-child::before{content:" ("counter(listitem)"\a0 "}</style><style data-mw-deduplicate="TemplateStyles:r1314944253">.mw-parser-output .navbox{box-sizing:border-box;border:1px solid #a2a9b1;width:100%;clear:both;font-size:88%;text-align:center;padding:1px;margin:1em auto 0}.mw-parser-output .navbox .navbox{margin-top:0}.mw-parser-output .navbox+.navbox,.mw-parser-output .navbox+.navbox-styles+.navbox{margin-top:-1px}.mw-parser-output .navbox-inner,.mw-parser-output .navbox-subgroup{width:100%}.mw-parser-output .navbox-group,.mw-parser-output .navbox-title,.mw-parser-output .navbox-abovebelow{padding:0.25em 1em;line-height:1.5em;text-align:center}.mw-parser-output .navbox-group{white-space:nowrap;text-align:right}.mw-parser-output .navbox,.mw-parser-output .navbox-subgroup{background-color:#fdfdfd;color:inherit}.mw-parser-output .navbox-list{line-height:1.5em;border-color:#fdfdfd}.mw-parser-output .navbox-list-with-group{text-align:left;border-left-width:2px;border-left-style:solid}.mw-parser-output tr+tr>.navbox-abovebelow,.mw-parser-output tr+tr>.navbox-group,.mw-parser-output tr+tr>.navbox-image,.mw-parser-output tr+tr>.navbox-list{border-top:2px solid #fdfdfd}.mw-parser-output .navbox-title{background-color:#ccf;color:inherit}.mw-parser-output .navbox-abovebelow,.mw-parser-output .navbox-group,.mw-parser-output .navbox-subgroup .navbox-title{background-color:#ddf;color:inherit}.mw-parser-output .navbox-subgroup .navbox-group,.mw-parser-output .navbox-subgroup .navbox-abovebelow{background-color:#e6e6ff;color:inherit}.mw-parser-output .navbox-even{background-color:#f7f7f7;color:inherit}.mw-parser-output .navbox-odd{background-color:transparent;color:inherit}.mw-parser-output .navbox .hlist td dl,.mw-parser-output .navbox .hlist td ol,.mw-parser-output .navbox .hlist td ul,.mw-parser-output .navbox td.hlist dl,.mw-parser-output .navbox td.hlist ol,.mw-parser-output .navbox td.hlist ul{padding:0.125em 0}.mw-parser-output .navbox .navbar{display:block;font-size:100%}.mw-parser-output .navbox-title .navbar{float:left;text-align:left;margin-right:0.5em}body.skin--responsive .mw-parser-output .navbox-image img{max-width:none!important}@media print{body.ns-0 .mw-parser-output .navbox{display:none!important}}</style><style data-mw-deduplicate="TemplateStyles:r1316373843">@media screen{html.skin-theme-clientpref-night .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}</style></div><div role="navigation" class="navbox" aria-labelledby="Game&#95;theory15603" style="padding:3px"><table class="nowraplinks hlist mw-collapsible uncollapsed navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333133064" /><style data-mw-deduplicate="TemplateStyles:r1239400231">.mw-parser-output .navbar{display:inline;font-size:88%;font-weight:normal}.mw-parser-output .navbar-collapse{float:left;text-align:left}.mw-parser-output .navbar-boxtext{word-spacing:0}.mw-parser-output .navbar ul{display:inline-block;white-space:nowrap;line-height:inherit}.mw-parser-output .navbar-brackets::before{margin-right:-0.125em;content:"[ "}.mw-parser-output .navbar-brackets::after{margin-left:-0.125em;content:" ]"}.mw-parser-output .navbar li{word-spacing:-0.125em}.mw-parser-output .navbar a>span,.mw-parser-output .navbar a>abbr{text-decoration:inherit}.mw-parser-output .navbar-mini abbr{font-variant:small-caps;border-bottom:none;text-decoration:none;cursor:inherit}.mw-parser-output .navbar-ct-full{font-size:114%;margin:0 7em}.mw-parser-output .navbar-ct-mini{font-size:114%;margin:0 4em}html.skin-theme-clientpref-night .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}@media(prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .navbar li a abbr{color:var(--color-base)!important}}@media print{.mw-parser-output .navbar{display:none!important}}</style><div class="navbar plainlinks hlist navbar-mini"><ul><li class="nv-view"><a href="/wiki/Template:Game_theory" title="Template:Game theory"><abbr title="View this template">v</abbr></a></li><li class="nv-talk"><a href="/wiki/Template_talk:Game_theory" title="Template talk:Game theory"><abbr title="Discuss this template">t</abbr></a></li><li class="nv-edit"><a href="/wiki/Special:EditPage/Template:Game_theory" title="Special:EditPage/Template:Game theory"><abbr title="Edit this template">e</abbr></a></li></ul></div><div id="Game&#95;theory15603" style="font-size:114%;margin:0 4em"><a href="/wiki/Game_theory" title="Game theory">Game theory</a></div></th></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><a href="/wiki/Glossary_of_game_theory" title="Glossary of game theory">Glossary</a></li>
+<li><a href="/wiki/List_of_game_theorists" title="List of game theorists">Game theorists</a></li>
+<li><a href="/wiki/List_of_games_in_game_theory" title="List of games in game theory">Games</a></li></ul>
+</div></td></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks mw-collapsible mw-collapsed navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Traditional&#95;game&#95;theory7488" style="font-size:114%;margin:0 4em">Traditional <a href="/wiki/Game_theory" title="Game theory">game theory</a></div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="row" class="navbox-group" style="width:1%"><a href="/wiki/Game_theory#Basic_concepts" title="Game theory">Definitions</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Asynchrony_(game_theory)" title="Asynchrony (game theory)">Asynchrony</a></li>
+<li><a href="/wiki/Bayesian_regret" title="Bayesian regret">Bayesian regret</a></li>
+<li><a href="/wiki/Best_response" title="Best response">Best response</a></li>
+<li><a href="/wiki/Bounded_rationality" title="Bounded rationality">Bounded rationality</a></li>
+<li><a href="/wiki/Cheap_talk" title="Cheap talk">Cheap talk</a></li>
+<li><a href="/wiki/Coalition" title="Coalition">Coalition</a></li>
+<li><a href="/wiki/Complete_contract" title="Complete contract">Complete contract</a></li>
+<li><a href="/wiki/Complete_information" title="Complete information">Complete information</a></li>
+<li><a href="/wiki/Complete_mixing" title="Complete mixing">Complete mixing</a></li>
+<li><a href="/wiki/Conjectural_variation" title="Conjectural variation">Conjectural variation</a></li>
+<li><a href="/wiki/Contingent_cooperator" title="Contingent cooperator">Contingent cooperator</a></li>
+<li><a href="/wiki/Coopetition" title="Coopetition">Coopetition</a></li>
+<li><a href="/wiki/Cooperative_game_theory" title="Cooperative game theory">Cooperative game theory</a></li>
+<li><a href="/wiki/Dynamic_inconsistency" title="Dynamic inconsistency">Dynamic inconsistency</a></li>
+<li><a href="/wiki/Escalation_of_commitment" title="Escalation of commitment">Escalation of commitment</a></li>
+<li><a href="/wiki/Farsightedness_(game_theory)" title="Farsightedness (game theory)">Farsightedness</a></li>
+<li><a href="/wiki/Game_semantics" title="Game semantics">Game semantics</a></li>
+<li><a href="/wiki/Hierarchy_of_beliefs" title="Hierarchy of beliefs">Hierarchy of beliefs</a></li>
+<li><a href="/wiki/Imperfect_information" class="mw-redirect" title="Imperfect information">Imperfect information</a></li>
+<li><a href="/wiki/Incomplete_information" class="mw-redirect" title="Incomplete information">Incomplete information</a></li>
+<li><a href="/wiki/Information_set_(game_theory)" title="Information set (game theory)">Information set</a></li>
+<li><a href="/wiki/Move_by_nature" title="Move by nature">Move by nature</a></li>
+<li><a href="/wiki/Mutual_knowledge" title="Mutual knowledge">Mutual knowledge</a></li>
+<li><a href="/wiki/Non-cooperative_game_theory" title="Non-cooperative game theory">Non-cooperative game theory</a></li>
+<li><a href="/wiki/Non-credible_threat" title="Non-credible threat">Non-credible threat</a></li>
+<li><a href="/wiki/Outcome_(game_theory)" title="Outcome (game theory)">Outcome</a></li>
+<li><a href="/wiki/Perfect_information" title="Perfect information">Perfect information</a></li>
+<li><a href="/wiki/Perfect_recall_(game_theory)" title="Perfect recall (game theory)">Perfect recall</a></li>
+<li><a href="/wiki/Ply_(game_theory)" title="Ply (game theory)">Ply</a></li>
+<li><a href="/wiki/Preference_(economics)" title="Preference (economics)">Preference</a></li>
+<li><a href="/wiki/Rationality" title="Rationality">Rationality</a></li>
+<li><a href="/wiki/Sequential_game" title="Sequential game">Sequential game</a></li>
+<li><a href="/wiki/Simultaneous_action_selection" title="Simultaneous action selection">Simultaneous action selection</a></li>
+<li><a href="/wiki/Spite_(game_theory)" title="Spite (game theory)">Spite</a></li>
+<li><a href="/wiki/Strategic_complements" title="Strategic complements">Strategic complements</a></li>
+<li><a href="/wiki/Strategic_dominance" title="Strategic dominance">Strategic dominance</a></li>
+<li><a href="/wiki/Strategic_form" class="mw-redirect" title="Strategic form">Strategic form</a></li>
+<li><a href="/wiki/Strategic_interaction" class="mw-redirect" title="Strategic interaction">Strategic interaction</a></li>
+<li><a href="/wiki/Strategic_move" title="Strategic move">Strategic move</a></li>
+<li><a href="/wiki/Strategy_(game_theory)" title="Strategy (game theory)">Strategy</a></li>
+<li><a href="/wiki/Subgame" title="Subgame">Subgame</a></li>
+<li><a href="/wiki/Succinct_game" title="Succinct game">Succinct game</a></li>
+<li><a href="/wiki/Topological_game" title="Topological game">Topological game</a></li>
+<li><a href="/wiki/Tragedy_of_the_commons" title="Tragedy of the commons">Tragedy of the commons</a></li>
+<li><a href="/wiki/Uncorrelated_asymmetry" title="Uncorrelated asymmetry">Uncorrelated asymmetry</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%"><a href="/wiki/Economic_equilibrium" title="Economic equilibrium">Equilibrium<br />concepts</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Backward_induction" title="Backward induction">Backward induction</a></li>
+<li><a href="/wiki/Bayes_correlated_equilibrium" title="Bayes correlated equilibrium">Bayes correlated equilibrium</a></li>
+<li><a href="/wiki/Bayesian_efficiency" title="Bayesian efficiency">Bayesian efficiency</a></li>
+<li><a href="/wiki/Bayesian_game" title="Bayesian game">Bayesian game</a></li>
+<li><a href="/wiki/Bayesian_Nash_equilibrium" class="mw-redirect" title="Bayesian Nash equilibrium">Bayesian Nash equilibrium</a></li>
+<li><a href="/wiki/Berge_equilibrium" title="Berge equilibrium">Berge equilibrium</a></li>
+<li><a href="/wiki/Bertrand%E2%80%93Edgeworth_model" title="Bertrand–Edgeworth model">Bertrand–Edgeworth model</a></li>
+<li><a href="/wiki/Coalition-proof_Nash_equilibrium" title="Coalition-proof Nash equilibrium">Coalition-proof Nash equilibrium</a></li>
+<li><a href="/wiki/Core_(game_theory)" title="Core (game theory)">Core</a></li>
+<li><a href="/wiki/Correlated_equilibrium" title="Correlated equilibrium">Correlated equilibrium</a></li>
+<li><a href="/wiki/Cursed_equilibrium" title="Cursed equilibrium">Cursed equilibrium</a></li>
+<li><a href="/wiki/Edgeworth_price_cycle" title="Edgeworth price cycle">Edgeworth price cycle</a></li>
+<li><a href="/wiki/Epsilon-equilibrium" title="Epsilon-equilibrium">Epsilon-equilibrium</a></li>
+<li><a href="/wiki/Gibbs_measure" title="Gibbs measure">Gibbs equilibrium</a></li>
+<li><a href="/wiki/Incomplete_contracts" title="Incomplete contracts">Incomplete contracts</a></li>
+<li><a href="/wiki/Inequity_aversion" title="Inequity aversion">Inequity aversion</a></li>
+<li><a href="/wiki/Individual_rationality" class="mw-redirect" title="Individual rationality">Individual rationality</a></li>
+<li><a href="/wiki/Iterated_elimination_of_dominated_strategies" class="mw-redirect" title="Iterated elimination of dominated strategies">Iterated elimination of dominated strategies</a></li>
+<li><a href="/wiki/Markov_perfect_equilibrium" title="Markov perfect equilibrium">Markov perfect equilibrium</a></li>
+<li><a href="/wiki/Mertens-stable_equilibrium" title="Mertens-stable equilibrium">Mertens-stable equilibrium</a></li>
+<li><a href="/wiki/Nash_equilibrium" title="Nash equilibrium">Nash equilibrium</a></li>
+<li><a href="/wiki/Open-loop_model" title="Open-loop model">Open-loop model</a></li>
+<li><a href="/wiki/Pareto_efficiency" title="Pareto efficiency">Pareto efficiency</a></li>
+<li><a href="/wiki/Payoff_dominance" class="mw-redirect" title="Payoff dominance">Payoff dominance</a></li>
+<li><a href="/wiki/Perfect_Bayesian_equilibrium" title="Perfect Bayesian equilibrium">Perfect Bayesian equilibrium</a></li>
+<li><a href="/wiki/Price_of_anarchy" title="Price of anarchy">Price of anarchy</a></li>
+<li><a href="/wiki/Program_equilibrium" title="Program equilibrium">Program equilibrium</a></li>
+<li><a href="/wiki/Proper_equilibrium" title="Proper equilibrium">Proper equilibrium</a></li>
+<li><a href="/wiki/Quantal_response_equilibrium" title="Quantal response equilibrium">Quantal response equilibrium</a></li>
+<li><a href="/wiki/Quasi-perfect_equilibrium" title="Quasi-perfect equilibrium">Quasi-perfect equilibrium</a></li>
+<li><a href="/wiki/Rational_agent" title="Rational agent">Rational agent</a></li>
+<li><a href="/wiki/Rationalizability" class="mw-redirect" title="Rationalizability">Rationalizability</a></li>
+<li><a href="/wiki/Rationalizable_strategy" title="Rationalizable strategy">Rationalizable strategy</a></li>
+<li><a href="/wiki/Satisfaction_equilibrium" title="Satisfaction equilibrium">Satisfaction equilibrium</a></li>
+<li><a href="/wiki/Self-confirming_equilibrium" title="Self-confirming equilibrium">Self-confirming equilibrium</a></li>
+<li><a href="/wiki/Sequential_equilibrium" title="Sequential equilibrium">Sequential equilibrium</a></li>
+<li><a href="/wiki/Shapley_value" title="Shapley value">Shapley value</a></li>
+<li><a href="/wiki/Strong_Nash_equilibrium" title="Strong Nash equilibrium">Strong Nash equilibrium</a></li>
+<li><a href="/wiki/Subgame_perfect_equilibrium" title="Subgame perfect equilibrium">Subgame perfect equilibrium</a></li>
+<li><a href="/wiki/Trembling_hand_perfect_equilibrium" title="Trembling hand perfect equilibrium">Trembling hand equilibrium</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%"><a href="/wiki/Strategy_(game_theory)" title="Strategy (game theory)">Strategies</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Appeasement" title="Appeasement">Appeasement</a></li>
+<li><a href="/wiki/Bid_shading" title="Bid shading">Bid shading</a></li>
+<li><a href="/wiki/Cheap_talk" title="Cheap talk">Cheap talk</a></li>
+<li><a href="/wiki/Collusion" title="Collusion">Collusion</a></li>
+<li><a href="/wiki/Commitment_device" title="Commitment device">Commitment device</a></li>
+<li><a href="/wiki/De-escalation" title="De-escalation">De-escalation</a></li>
+<li><a href="/wiki/Deterrence_theory" title="Deterrence theory">Deterrence</a></li>
+<li><a href="/wiki/Conflict_escalation" title="Conflict escalation">Escalation</a></li>
+<li><a href="/wiki/Fictitious_play" title="Fictitious play">Fictitious play</a></li>
+<li><a href="/wiki/Focal_point_(game_theory)" title="Focal point (game theory)">Focal point</a></li>
+<li><a href="/wiki/Grim_trigger" title="Grim trigger">Grim trigger</a></li>
+<li><a href="/wiki/Hobbesian_trap" title="Hobbesian trap">Hobbesian trap</a></li>
+<li><a href="/wiki/Markov_strategy" title="Markov strategy">Markov strategy</a></li>
+<li><a href="/wiki/Max-dominated_strategy" title="Max-dominated strategy">Max-dominated strategy</a></li>
+<li><a href="/wiki/Strategy_(game_theory)#Mixed_strategy" title="Strategy (game theory)">Mixed strategy</a></li>
+<li><a href="/wiki/Strategy_(game_theory)" title="Strategy (game theory)">Pure strategy</a></li>
+<li><a href="/wiki/Tit_for_tat" title="Tit for tat">Tit for tat</a></li>
+<li><a href="/wiki/Win%E2%80%93stay,_lose%E2%80%93switch" title="Win–stay, lose–switch">Win–stay, lose–switch</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%"><a href="/wiki/List_of_games_in_game_theory" title="List of games in game theory">Games</a></th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/All-pay_auction" title="All-pay auction">All-pay auction</a></li>
+<li><a href="/wiki/Battle_of_the_sexes_(game_theory)" title="Battle of the sexes (game theory)">Battle of the sexes</a></li>
+<li><a href="/wiki/Bargaining_problem" class="mw-redirect" title="Bargaining problem">Nash bargaining game</a></li>
+<li><a href="/wiki/Bertrand_competition" title="Bertrand competition">Bertrand competition</a></li>
+<li><a href="/wiki/Blotto_game" title="Blotto game">Blotto game</a></li>
+<li><a href="/wiki/Centipede_game" title="Centipede game">Centipede game</a></li>
+<li><a href="/wiki/Coordination_game" title="Coordination game">Coordination game</a></li>
+<li><a href="/wiki/Cournot_competition" title="Cournot competition">Cournot competition</a></li>
+<li><a href="/wiki/Deadlock_(game_theory)" title="Deadlock (game theory)">Deadlock</a></li>
+<li><a href="/wiki/Dictator_game" title="Dictator game">Dictator game</a></li>
+<li><a href="/wiki/Dictator_game#Trust_game" title="Dictator game">Trust game</a></li>
+<li><a href="/wiki/Unscrupulous_diner%27s_dilemma" title="Unscrupulous diner&#39;s dilemma">Diner's dilemma</a></li>
+<li><a href="/wiki/Dollar_auction" title="Dollar auction">Dollar auction</a></li>
+<li><a href="/wiki/El_Farol_Bar_problem" title="El Farol Bar problem">El Farol Bar problem</a></li>
+<li><a href="/wiki/Electronic_mail_game" title="Electronic mail game">Electronic mail game</a></li>
+<li><a href="/wiki/Gift-exchange_game" title="Gift-exchange game">Gift-exchange game</a></li>
+<li><a href="/wiki/Guess_2/3_of_the_average" title="Guess 2/3 of the average">Guess 2/3 of the average</a></li>
+<li><a href="/wiki/Keynesian_beauty_contest" title="Keynesian beauty contest">Keynesian beauty contest</a></li>
+<li><a href="/wiki/Kuhn_poker" title="Kuhn poker">Kuhn poker</a></li>
+<li><a href="/wiki/Lewis_signaling_game" title="Lewis signaling game">Lewis signaling game</a></li>
+<li><a href="/wiki/Matching_pennies" title="Matching pennies">Matching pennies</a></li>
+<li><a href="/wiki/Obligationes" title="Obligationes">Obligationes</a></li>
+<li><a href="/wiki/Optional_prisoner%27s_dilemma" title="Optional prisoner&#39;s dilemma">Optional prisoner's dilemma</a></li>
+<li><a href="/wiki/Pirate_game" title="Pirate game">Pirate game</a></li>
+<li><a href="/wiki/Prisoner%27s_dilemma" title="Prisoner&#39;s dilemma">Prisoner's dilemma</a></li>
+<li><a href="/wiki/Public_goods_game" title="Public goods game">Public goods game</a></li>
+<li><a href="/wiki/Rendezvous_problem" title="Rendezvous problem">Rendezvous problem</a></li>
+<li><a href="/wiki/Rock_paper_scissors" title="Rock paper scissors">Rock paper scissors</a></li>
+<li><a href="/wiki/Stackelberg_competition" title="Stackelberg competition">Stackelberg competition</a></li>
+<li><a href="/wiki/Stag_hunt" title="Stag hunt">Stag hunt</a></li>
+<li><a href="/wiki/Traveler%27s_dilemma" title="Traveler&#39;s dilemma">Traveler's dilemma</a></li>
+<li><a href="/wiki/Ultimatum_game" title="Ultimatum game">Ultimatum game</a></li>
+<li><a href="/wiki/Volunteer%27s_dilemma" title="Volunteer&#39;s dilemma">Volunteer's dilemma</a></li>
+<li><a href="/wiki/War_of_attrition_(game)" title="War of attrition (game)">War of attrition</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%"><a href="/wiki/Game_theory#Theorems" title="Game theory">Theorems</a></th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Arrow%27s_impossibility_theorem" title="Arrow&#39;s impossibility theorem">Arrow's impossibility theorem</a></li>
+<li><a href="/wiki/Aumann%27s_agreement_theorem" title="Aumann&#39;s agreement theorem">Aumann's agreement theorem</a></li>
+<li><a href="/wiki/Brouwer_fixed-point_theorem" title="Brouwer fixed-point theorem">Brouwer fixed-point theorem</a></li>
+<li><a href="/wiki/Competitive_altruism" title="Competitive altruism">Competitive altruism</a></li>
+<li><a href="/wiki/Folk_theorem_(game_theory)" title="Folk theorem (game theory)">Folk theorem</a></li>
+<li><a href="/wiki/Gibbard%E2%80%93Satterthwaite_theorem" title="Gibbard–Satterthwaite theorem">Gibbard–Satterthwaite theorem</a></li>
+<li><a href="/wiki/Gibbs_lemma" title="Gibbs lemma">Gibbs lemma</a></li>
+<li><a href="/wiki/Glicksberg%27s_theorem" title="Glicksberg&#39;s theorem">Glicksberg's theorem</a></li>
+<li><a href="/wiki/Kakutani_fixed-point_theorem" title="Kakutani fixed-point theorem">Kakutani fixed-point theorem</a></li>
+<li><a href="/wiki/Kuhn%27s_theorem" title="Kuhn&#39;s theorem">Kuhn's theorem</a></li>
+<li><a href="/wiki/One-shot_deviation_principle" title="One-shot deviation principle">One-shot deviation principle</a></li>
+<li><a href="/wiki/Prim%E2%80%93Read_theory" title="Prim–Read theory">Prim–Read theory</a></li>
+<li><a href="/wiki/Rational_ignorance" title="Rational ignorance">Rational ignorance</a></li>
+<li><a href="/wiki/Rational_irrationality" title="Rational irrationality">Rational irrationality</a></li>
+<li><a href="/wiki/Sperner%27s_lemma" title="Sperner&#39;s lemma">Sperner's lemma</a></li>
+<li><a href="/wiki/Zermelo%27s_theorem_(game_theory)" title="Zermelo&#39;s theorem (game theory)">Zermelo's theorem</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Subfields</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Algorithmic_game_theory" title="Algorithmic game theory">Algorithmic game theory</a></li>
+<li><a href="/wiki/Behavioral_game_theory" title="Behavioral game theory">Behavioral game theory</a></li>
+<li><a href="/wiki/Behavioral_strategy" title="Behavioral strategy">Behavioral strategy</a></li>
+<li><a href="/wiki/Compositional_game_theory" title="Compositional game theory">Compositional game theory</a></li>
+<li><a href="/wiki/Confrontation_analysis" title="Confrontation analysis">Confrontation analysis</a></li>
+<li><a href="/wiki/Contract_theory" title="Contract theory">Contract theory</a></li>
+<li><a href="/wiki/Drama_theory" title="Drama theory">Drama theory</a></li>
+<li><a href="/wiki/Graphical_game_theory" title="Graphical game theory">Graphical game theory</a></li>
+<li><a href="/wiki/Heresthetic" title="Heresthetic">Heresthetic</a></li>
+<li><a href="/wiki/Mean-field_game_theory" title="Mean-field game theory">Mean-field game theory</a></li>
+<li><a href="/wiki/Negotiation_theory" title="Negotiation theory">Negotiation theory</a></li>
+<li><a href="/wiki/Quantum_game_theory" title="Quantum game theory">Quantum game theory</a></li>
+<li><a href="/wiki/Social_software_(research_field)" title="Social software (research field)">Social software</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Key people</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Albert_W._Tucker" title="Albert W. Tucker">Albert W. Tucker</a></li>
+<li><a href="/wiki/Alvin_E._Roth" title="Alvin E. Roth">Alvin E. Roth</a></li>
+<li><a href="/wiki/Amos_Tversky" title="Amos Tversky">Amos Tversky</a></li>
+<li><a href="/wiki/Antoine_Augustin_Cournot" title="Antoine Augustin Cournot">Antoine Augustin Cournot</a></li>
+<li><a href="/wiki/Ariel_Rubinstein" title="Ariel Rubinstein">Ariel Rubinstein</a></li>
+<li><a href="/wiki/David_Gale" title="David Gale">David Gale</a></li>
+<li><a href="/wiki/David_K._Levine" title="David K. Levine">David K. Levine</a></li>
+<li><a href="/wiki/David_M._Kreps" title="David M. Kreps">David M. Kreps</a></li>
+<li><a href="/wiki/Donald_B._Gillies" title="Donald B. Gillies">Donald B. Gillies</a></li>
+<li><a href="/wiki/Drew_Fudenberg" title="Drew Fudenberg">Drew Fudenberg</a></li>
+<li><a href="/wiki/Eric_Maskin" title="Eric Maskin">Eric Maskin</a></li>
+<li><a href="/wiki/Harold_W._Kuhn" title="Harold W. Kuhn">Harold W. Kuhn</a></li>
+<li><a href="/wiki/Herbert_A._Simon" title="Herbert A. Simon">Herbert Simon</a></li>
+<li><a href="/wiki/Herbert_Scarf" title="Herbert Scarf">Herbert Scarf</a></li>
+<li><a href="/wiki/Herv%C3%A9_Moulin" title="Hervé Moulin">Hervé Moulin</a></li>
+<li><a href="/wiki/Jean_Tirole" title="Jean Tirole">Jean Tirole</a></li>
+<li><a href="/wiki/Jean-Fran%C3%A7ois_Mertens" title="Jean-François Mertens">Jean-François Mertens</a></li>
+<li><a href="/wiki/Jennifer_Tour_Chayes" title="Jennifer Tour Chayes">Jennifer Tour Chayes</a></li>
+<li><a href="/wiki/Ken_Binmore" class="mw-redirect" title="Ken Binmore">Ken Binmore</a></li>
+<li><a href="/wiki/Kenneth_Arrow" title="Kenneth Arrow">Kenneth Arrow</a></li>
+<li><a href="/wiki/Leonid_Hurwicz" title="Leonid Hurwicz">Leonid Hurwicz</a></li>
+<li><a href="/wiki/Lloyd_Shapley" title="Lloyd Shapley">Lloyd Shapley</a></li>
+<li><a href="/wiki/Martin_Shubik" title="Martin Shubik">Martin Shubik</a></li>
+<li><a href="/wiki/Melvin_Dresher" title="Melvin Dresher">Melvin Dresher</a></li>
+<li><a href="/wiki/Merrill_M._Flood" title="Merrill M. Flood">Merrill M. Flood</a></li>
+<li><a href="/wiki/Olga_Bondareva" title="Olga Bondareva">Olga Bondareva</a></li>
+<li><a href="/wiki/Oskar_Morgenstern" title="Oskar Morgenstern">Oskar Morgenstern</a></li>
+<li><a href="/wiki/Paul_Milgrom" title="Paul Milgrom">Paul Milgrom</a></li>
+<li><a href="/wiki/Peyton_Young" title="Peyton Young">Peyton Young</a></li>
+<li><a href="/wiki/Reinhard_Selten" title="Reinhard Selten">Reinhard Selten</a></li>
+<li><a href="/wiki/Robert_Aumann" title="Robert Aumann">Robert Aumann</a></li>
+<li><a href="/wiki/Robert_Axelrod_(political_scientist)" title="Robert Axelrod (political scientist)">Robert Axelrod</a></li>
+<li><a href="/wiki/Robert_B._Wilson" title="Robert B. Wilson">Robert B. Wilson</a></li>
+<li><a href="/wiki/Roger_Myerson" title="Roger Myerson">Roger Myerson</a></li>
+<li><a href="/wiki/Samuel_Bowles_(economist)" title="Samuel Bowles (economist)">Samuel Bowles</a></li>
+<li><a href="/wiki/Suzanne_Scotchmer" title="Suzanne Scotchmer">Suzanne Scotchmer</a></li>
+<li><a href="/wiki/Thomas_Schelling" title="Thomas Schelling">Thomas Schelling</a></li>
+<li><a href="/wiki/William_Vickrey" title="William Vickrey">William Vickrey</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table><div></div></td></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks mw-collapsible mw-collapsed navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Combinatorial&#95;game&#95;theory2142" style="font-size:114%;margin:0 4em"><a href="/wiki/Combinatorial_game_theory" title="Combinatorial game theory">Combinatorial game theory</a></div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="row" class="navbox-group" style="width:1%">Core<br />concepts</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Combinatorial_explosion" title="Combinatorial explosion">Combinatorial explosion</a></li>
+<li><a href="/wiki/Determinacy" title="Determinacy">Determinacy</a></li>
+<li><a href="/wiki/Disjunctive_sum" title="Disjunctive sum">Disjunctive sum</a></li>
+<li><a href="/wiki/First-player_and_second-player_win" title="First-player and second-player win">First-player and second-player win</a></li>
+<li><a href="/wiki/Game_complexity" title="Game complexity">Game complexity</a></li>
+<li><a href="/wiki/Game_tree" title="Game tree">Game tree</a></li>
+<li><a href="/wiki/Impartial_game" title="Impartial game">Impartial game</a></li>
+<li><a href="/wiki/Mis%C3%A8re" title="Misère">Misère</a></li>
+<li><a href="/wiki/Partisan_game" title="Partisan game">Partisan game</a></li>
+<li><a href="/wiki/Solved_game" title="Solved game">Solved game</a></li>
+<li><a href="/wiki/Sprague%E2%80%93Grundy_theorem" title="Sprague–Grundy theorem">Sprague–Grundy theorem</a></li>
+<li><a href="/wiki/Strategy-stealing_argument" title="Strategy-stealing argument">Strategy-stealing argument</a></li>
+<li><a href="/wiki/Zugzwang" title="Zugzwang">Zugzwang</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Games</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Chess" title="Chess">Chess</a></li>
+<li><a href="/wiki/Chomp" title="Chomp">Chomp</a></li>
+<li><a href="/wiki/Clobber" title="Clobber">Clobber</a></li>
+<li><a href="/wiki/Cram_(game)" title="Cram (game)">Cram</a></li>
+<li><a href="/wiki/Domineering" title="Domineering">Domineering</a></li>
+<li><a href="/wiki/Hackenbush" title="Hackenbush">Hackenbush</a></li>
+<li><a href="/wiki/Nim" title="Nim">Nim</a></li>
+<li><a href="/wiki/Notakto" title="Notakto">Notakto</a></li>
+<li><a href="/wiki/Subtract_a_square" title="Subtract a square">Subtract a square</a></li>
+<li><a href="/wiki/Sylver_coinage" title="Sylver coinage">Sylver coinage</a></li>
+<li><a href="/wiki/Toads_and_Frogs" title="Toads and Frogs">Toads and Frogs</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Mathematical<br />tools</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Mex_(mathematics)" title="Mex (mathematics)">Mex</a></li>
+<li><a href="/wiki/Nimber" title="Nimber">Nimber</a></li>
+<li><a href="/wiki/On_Numbers_and_Games" title="On Numbers and Games">On Numbers and Games</a></li>
+<li><a href="/wiki/Star_(game_theory)" title="Star (game theory)">Star</a></li>
+<li><a href="/wiki/Surreal_number" title="Surreal number">Surreal number</a></li>
+<li><a href="/wiki/Winning_Ways_for_Your_Mathematical_Plays" title="Winning Ways for Your Mathematical Plays">Winning Ways for Your Mathematical Plays</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Search<br />algorithms</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Alpha%E2%80%93beta_pruning" title="Alpha–beta pruning">Alpha–beta pruning</a></li>
+<li><a href="/wiki/Expectiminimax" title="Expectiminimax">Expectiminimax</a></li>
+<li><a href="/wiki/Minimax" title="Minimax">Minimax</a></li>
+<li><a href="/wiki/Monte_Carlo_tree_search" title="Monte Carlo tree search">Monte Carlo tree search</a></li>
+<li><a href="/wiki/Negamax" title="Negamax">Negamax</a></li>
+<li><a href="/wiki/Paranoid_algorithm" title="Paranoid algorithm">Paranoid algorithm</a></li>
+<li><a href="/wiki/Principal_variation_search" title="Principal variation search">Principal variation search</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Key people</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Claude_Shannon" title="Claude Shannon">Claude Shannon</a></li>
+<li><a href="/wiki/John_Conway" class="mw-redirect" title="John Conway">John Conway</a></li>
+<li><a href="/wiki/John_von_Neumann" title="John von Neumann">John von Neumann</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table><div></div></td></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks mw-collapsible mw-collapsed navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Evolutionary&#95;game&#95;theory1590" style="font-size:114%;margin:0 4em"><a href="/wiki/Evolutionary_game_theory" title="Evolutionary game theory">Evolutionary game theory</a></div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="row" class="navbox-group" style="width:1%">Core<br />concepts</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Bishop%E2%80%93Cannings_theorem" title="Bishop–Cannings theorem">Bishop–Cannings theorem</a></li>
+<li><a href="/wiki/Evolution_and_the_Theory_of_Games" title="Evolution and the Theory of Games">Evolution and the Theory of Games</a></li>
+<li><a href="/wiki/Evolutionarily_stable_set" title="Evolutionarily stable set">Evolutionarily stable set</a></li>
+<li><a href="/wiki/Evolutionarily_stable_state" title="Evolutionarily stable state">Evolutionarily stable state</a></li>
+<li><a href="/wiki/Evolutionarily_stable_strategy" title="Evolutionarily stable strategy">Evolutionarily stable strategy</a></li>
+<li><a href="/wiki/Replicator_equation" title="Replicator equation">Replicator equation</a></li>
+<li><a href="/wiki/Risk_dominance" title="Risk dominance">Risk dominance</a></li>
+<li><a href="/wiki/Stochastically_stable_equilibrium" title="Stochastically stable equilibrium">Stochastically stable equilibrium</a></li>
+<li><a href="/wiki/Weak_evolutionarily_stable_strategy" title="Weak evolutionarily stable strategy">Weak evolutionarily stable strategy</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Games</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Chicken_(game)" title="Chicken (game)">Chicken</a></li>
+<li><a href="/wiki/Stag_hunt" title="Stag hunt">Stag hunt</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Applications</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Cultural_group_selection" title="Cultural group selection">Cultural group selection</a></li>
+<li><a href="/wiki/Fisher%27s_principle" title="Fisher&#39;s principle">Fisher's principle</a></li>
+<li><a href="/wiki/Mobbing_(animal_behavior)" title="Mobbing (animal behavior)">Mobbing</a></li>
+<li><a href="/wiki/Terminal_investment_hypothesis" title="Terminal investment hypothesis">Terminal investment hypothesis</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Key people</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/John_Maynard_Smith" title="John Maynard Smith">John Maynard Smith</a></li>
+<li><a href="/wiki/Robert_Axelrod_(political_scientist)" title="Robert Axelrod (political scientist)">Robert Axelrod</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table><div></div></td></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks mw-collapsible mw-collapsed navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Mechanism&#95;design1354" style="font-size:114%;margin:0 4em"><a href="/wiki/Mechanism_design" title="Mechanism design">Mechanism design</a></div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="row" class="navbox-group" style="width:1%">Core<br />concepts</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Algorithmic_mechanism_design" title="Algorithmic mechanism design">Algorithmic mechanism design</a></li>
+<li><a href="/wiki/Bayesian-optimal_mechanism" title="Bayesian-optimal mechanism">Bayesian-optimal mechanism</a></li>
+<li><a href="/wiki/Incentive_compatibility" title="Incentive compatibility">Incentive compatibility</a></li>
+<li><a href="/wiki/Market_design" title="Market design">Market design</a></li>
+<li><a href="/wiki/Myerson_ironing" class="mw-redirect" title="Myerson ironing">Myerson ironing</a></li>
+<li><a href="/wiki/Monotonicity_(mechanism_design)" title="Monotonicity (mechanism design)">Monotonicity</a></li>
+<li><a href="/wiki/Participation_constraint_(mechanism_design)" title="Participation constraint (mechanism design)">Participation constraint</a></li>
+<li><a href="/wiki/Revelation_principle" title="Revelation principle">Revelation principle</a></li>
+<li><a href="/wiki/Strategyproofness" title="Strategyproofness">Strategyproofness</a></li>
+<li><a href="/wiki/Vickrey%E2%80%93Clarke%E2%80%93Groves_mechanism" title="Vickrey–Clarke–Groves mechanism">Vickrey–Clarke–Groves mechanism</a></li>
+<li><a href="/wiki/Virtual_valuation" title="Virtual valuation">Virtual valuation</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Theorems</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Myerson%E2%80%93Satterthwaite_theorem" title="Myerson–Satterthwaite theorem">Myerson–Satterthwaite theorem</a></li>
+<li><a href="/wiki/Revenue_equivalence" title="Revenue equivalence">Revenue equivalence</a></li>
+<li><a href="/wiki/Border%27s_theorem" title="Border&#39;s theorem">Border's theorem</a></li></ul>
+</div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Applications</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Digital_goods_auction" title="Digital goods auction">Digital goods auction</a></li>
+<li><a href="/wiki/Knapsack_auction" title="Knapsack auction">Knapsack auction</a></li>
+<li><a href="/wiki/Truthful_cake-cutting" title="Truthful cake-cutting">Truthful cake-cutting</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr></tbody></table><div></div></td></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"></div><table class="nowraplinks mw-collapsible mw-collapsed navbox-subgroup" style="border-spacing:0"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Other&#95;topics229" style="font-size:114%;margin:0 4em">Other topics</div></th></tr><tr><td colspan="2" class="navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em">
+<ul><li><a href="/wiki/Bertrand_paradox_(economics)" title="Bertrand paradox (economics)">Bertrand paradox</a></li>
+<li><a href="/wiki/Chainstore_paradox" title="Chainstore paradox">Chainstore paradox</a></li>
+<li><a href="/wiki/Computational_complexity_of_games" class="mw-redirect" title="Computational complexity of games">Computational complexity of games</a></li>
+<li><a href="/wiki/Helly_metric" title="Helly metric">Helly metric</a></li>
+<li><a href="/wiki/Multi-agent_system" title="Multi-agent system">Multi-agent system</a></li>
+<li><a href="/wiki/PPAD_(complexity)" title="PPAD (complexity)">PPAD-complete</a></li></ul>
+</div></td></tr></tbody></table><div></div></td></tr><tr><td class="navbox-abovebelow" colspan="2"><div>
+<ul><li><b><span class="nowrap"><span class="skin-invert-image noviewer" typeof="mw:File"><a href="/wiki/File:Nuvola_apps_edu_mathematics_blue-p.svg" class="mw-file-description"><img alt="icon" src="//upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Nuvola_apps_edu_mathematics_blue-p.svg/40px-Nuvola_apps_edu_mathematics_blue-p.svg.png" decoding="async" width="28" height="28" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Nuvola_apps_edu_mathematics_blue-p.svg/60px-Nuvola_apps_edu_mathematics_blue-p.svg.png 2x" data-file-width="128" data-file-height="128" /></a></span> </span><a href="/wiki/Portal:Mathematics" title="Portal:Mathematics">Mathematics&#32;portal</a></b></li>
+<li><b><span class="noviewer sister-inline-image" typeof="mw:File"><a href="/wiki/File:Commons-logo.svg" class="mw-file-description"><img alt="Wikimedia Commons logo" src="//upload.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/20px-Commons-logo.svg.png" decoding="async" width="12" height="16" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/40px-Commons-logo.svg.png 2x" data-file-width="1024" data-file-height="1376" /></a></span> <a href="https://commons.wikimedia.org/wiki/Category:Game_theory" class="extiw" title="commons:Category:Game theory">Game theory</a></b></li>
+<li><b><span class="noviewer" typeof="mw:File"><span title="WikiProject"><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/3/37/People_icon.svg/20px-People_icon.svg.png" decoding="async" width="16" height="16" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/3/37/People_icon.svg/40px-People_icon.svg.png 2x" data-file-width="100" data-file-height="100" /></span></span> <a href="/wiki/Wikipedia:WikiProject_Game_theory" title="Wikipedia:WikiProject Game theory">WikiProject</a></b></li>
+<li><b><span class="noviewer" typeof="mw:File"><span title="Category"><img alt="" src="//upload.wikimedia.org/wikipedia/en/thumb/9/96/Symbol_category_class.svg/20px-Symbol_category_class.svg.png" decoding="async" width="16" height="16" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/en/thumb/9/96/Symbol_category_class.svg/40px-Symbol_category_class.svg.png 2x" data-file-width="180" data-file-height="185" /></span></span>&#160;<a href="/wiki/Category:Game_theory" title="Category:Game theory">Game theory</a></b></li></ul>
+</div></td></tr></tbody></table></div>
+<div class="navbox-styles"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333133064" /><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1314944253" /></div><div role="navigation" class="navbox authority-control" aria-labelledby="Authority&#95;control&#95;databases&#95;frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit&#95;this&#95;at&#95;Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q620702#identifiers&amp;#124;class=noprint&amp;#124;Edit&#95;this&#95;at&#95;Wikidata920" style="padding:3px"><table class="nowraplinks hlist mw-collapsible autocollapse navbox-inner" style="border-spacing:0;background:transparent;color:inherit"><tbody><tr><th scope="col" class="navbox-title" colspan="2"><div id="Authority&#95;control&#95;databases&#95;frameless&amp;#124;text-top&amp;#124;10px&amp;#124;alt=Edit&#95;this&#95;at&#95;Wikidata&amp;#124;link=https&amp;#58;//www.wikidata.org/wiki/Q620702#identifiers&amp;#124;class=noprint&amp;#124;Edit&#95;this&#95;at&#95;Wikidata920" style="font-size:114%;margin:0 4em"><a href="/wiki/Help:Authority_control" title="Help:Authority control">Authority control databases</a> <span class="mw-valign-text-top noprint" typeof="mw:File/Frameless"><a href="https://www.wikidata.org/wiki/Q620702#identifiers" title="Edit this at Wikidata"><img alt="Edit this at Wikidata" src="//upload.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png" decoding="async" width="10" height="10" class="mw-file-element" data-file-width="20" data-file-height="20" /></a></span></div></th></tr><tr><th scope="row" class="navbox-group" style="width:1%">International</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="nofollow" class="external text" href="https://id.worldcat.org/fast/1010646">FAST</a></span></li></ul></div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">National</th><td class="navbox-list-with-group navbox-list navbox-even" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="nofollow" class="external text" href="https://id.loc.gov/authorities/sh85081518">United States</a></span></li><li><span class="uid"><a rel="nofollow" class="external text" href="https://catalogue.bnf.fr/ark:/12148/cb12372391v">France</a></span></li><li><span class="uid"><a rel="nofollow" class="external text" href="https://data.bnf.fr/ark:/12148/cb12372391v">BnF data</a></span></li><li><span class="uid"><a rel="nofollow" class="external text" href="https://www.nli.org.il/en/authorities/987007553378805171">Israel</a></span></li></ul></div></td></tr><tr><th scope="row" class="navbox-group" style="width:1%">Other</th><td class="navbox-list-with-group navbox-list navbox-odd" style="width:100%;padding:0"><div style="padding:0 0.25em"><ul><li><span class="uid"><a rel="nofollow" class="external text" href="https://lux.collections.yale.edu/view/concept/eb27c1d5-4001-4c65-8669-321f19b554c6">Yale LUX</a></span></li></ul></div></td></tr></tbody></table></div>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐788455d9bc‐9hns5
+Cached time: 20260405215739
+Cache expiry: 2592000
+Cache expiry source: Module:Citation/CS1 (os.date(%Y))
+Reduced expiry: false
+Complications: [vary‐revision‐sha1, prevent‐selective‐update, show‐toc]
+CPU time usage: 0.303 seconds
+Real time usage: 0.450 seconds
+Preprocessor visited node count: 2202/1000000
+Revision size: 21600/2097152 bytes
+Post‐expand include size: 141266/2097152 bytes
+Template argument size: 1405/2097152 bytes
+Highest expansion depth: 12/100
+Expensive parser function count: 5/500
+Unstrip recursion depth: 1/20
+Unstrip post‐expand size: 107387/5000000 bytes
+Lua time usage: 0.185/10.000 seconds
+Lua memory usage: 5927376/52428800 bytes
+Number of Wikibase entities loaded: 1/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  337.879      1 -total
+ 37.13%  125.454      1 Template:Reflist
+ 27.70%   93.606      1 Template:Game_theory
+ 27.30%   92.241      1 Template:Navbox_with_collapsible_groups
+ 17.03%   57.530      4 Template:Cite_web
+ 13.93%   47.060      1 Template:Short_description
+ 11.14%   37.631     13 Template:Cite_journal
+  7.44%   25.147      2 Template:Pagetype
+  7.19%   24.292      1 Template:Commons_category-inline
+  6.78%   22.917      1 Template:Sister-inline
+-->
+
+<!-- Saved in parser cache with key enwiki:pcache:681409:|#|:idhash:canonical and timestamp 20260405215739 and revision id 1338160636. Rendering was triggered because: page_view
+ -->
+</div><noscript><img src="https://en.wikipedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&amp;type=1x1&amp;usesul3=1" alt="" width="1" height="1" style="border: none; position: absolute;"></noscript>
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://en.wikipedia.org/w/index.php?title=Stable_matching_problem&amp;oldid=1338160636">https://en.wikipedia.org/w/index.php?title=Stable_matching_problem&amp;oldid=1338160636</a>"</div></div>
+					<div id="catlinks" class="catlinks" data-mw-interface=""><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Help:Category" title="Help:Category">Categories</a>: <ul><li><a href="/wiki/Category:Combinatorics" title="Category:Combinatorics">Combinatorics</a></li><li><a href="/wiki/Category:Game_theory_game_classes" title="Category:Game theory game classes">Game theory game classes</a></li><li><a href="/wiki/Category:Cooperative_games" title="Category:Cooperative games">Cooperative games</a></li><li><a href="/wiki/Category:Mathematical_problems" title="Category:Mathematical problems">Mathematical problems</a></li><li><a href="/wiki/Category:Stable_matching" title="Category:Stable matching">Stable matching</a></li><li><a href="/wiki/Category:Lloyd_Shapley" title="Category:Lloyd Shapley">Lloyd Shapley</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:Articles_with_short_description" title="Category:Articles with short description">Articles with short description</a></li><li><a href="/wiki/Category:Short_description_is_different_from_Wikidata" title="Category:Short description is different from Wikidata">Short description is different from Wikidata</a></li><li><a href="/wiki/Category:Webarchive_template_wayback_links" title="Category:Webarchive template wayback links">Webarchive template wayback links</a></li><li><a href="/wiki/Category:Commons_category_link_is_locally_defined" title="Category:Commons category link is locally defined">Commons category link is locally defined</a></li></ul></div></div>
+				</div>
+			</main>
+			
+		</div>
+		<div class="mw-footer-container">
+			
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 13 February 2026, at 15:21<span class="anonymous-show">&#160;(UTC)</span>.</li>
+	<li id="footer-info-copyright">Text is available under the <a href="/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License" title="Wikipedia:Text of the Creative Commons Attribution-ShareAlike 4.0 International License">Creative Commons Attribution-ShareAlike 4.0 License</a>;
+additional terms may apply. By using this site, you agree to the <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use" class="extiw" title="foundation:Special:MyLanguage/Policy:Terms of Use">Terms of Use</a> and <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy" class="extiw" title="foundation:Special:MyLanguage/Policy:Privacy policy">Privacy Policy</a>. Wikipedia® is a registered trademark of the <a rel="nofollow" class="external text" href="https://wikimediafoundation.org/">Wikimedia Foundation, Inc.</a>, a non-profit organization.</li>
+</ul>
+
+	<ul id="footer-places">
+	<li id="footer-places-privacy"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Privacy policy</a></li>
+	<li id="footer-places-about"><a href="/wiki/Wikipedia:About">About Wikipedia</a></li>
+	<li id="footer-places-disclaimers"><a href="/wiki/Wikipedia:General_disclaimer">Disclaimers</a></li>
+	<li id="footer-places-contact"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a></li>
+	<li id="footer-places-legal-safety-contacts"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information">Legal &amp; safety contacts</a></li>
+	<li id="footer-places-wm-codeofconduct"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct">Code of Conduct</a></li>
+	<li id="footer-places-developers"><a href="https://developer.wikimedia.org">Developers</a></li>
+	<li id="footer-places-statslink"><a href="https://stats.wikimedia.org/#/en.wikipedia.org">Statistics</a></li>
+	<li id="footer-places-cookiestatement"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement">Cookie statement</a></li>
+	<li id="footer-places-mobileview"><a href="//en.wikipedia.org/w/index.php?title=Stable_matching_problem&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-copyrightico"><a href="https://www.wikimedia.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/static/images/footer/wikimedia-button.svg" width="84" height="29"><img src="/static/images/footer/wikimedia.svg" width="25" height="25" alt="Wikimedia Foundation" lang="en" loading="lazy"></picture></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/w/resources/assets/poweredby_mediawiki.svg" width="88" height="31"><img src="/w/resources/assets/mediawiki_compact.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a></li>
+</ul>
+
+</footer>
+
+		</div>
+	</div> 
+</div> 
+<div class="vector-header-container vector-sticky-header-container no-font-mode-scale">
+	<div id="vector-sticky-header" class="vector-sticky-header">
+		<div class="vector-sticky-header-start">
+			<div class="vector-sticky-header-icon-start vector-button-flush-left" aria-hidden="true">
+				<button class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-sticky-header-search-toggle" tabindex="-1" data-event-name="ui.vector-sticky-search-form.icon"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+			</button>
+		</div>
+			
+		<div role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box">
+			<div class="vector-typeahead-search-container">
+				<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail">
+					<form action="/w/index.php" id="vector-sticky-search-form" class="cdx-search-input cdx-search-input--has-end-button">
+						<div  class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+							<div class="cdx-text-input cdx-text-input--has-start-icon">
+								<input
+									class="cdx-text-input__input mw-searchInput" autocomplete="off"
+									
+									type="search" name="search" placeholder="Search Wikipedia">
+								<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+							</div>
+							<input type="hidden" name="title" value="Special:Search">
+						</div>
+						<button class="cdx-button cdx-search-input__end-button">Search</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-context-bar">
+				<nav aria-label="Contents" class="vector-toc-landmark">
+						
+					<div id="vector-sticky-header-toc" class="vector-dropdown mw-portlet mw-portlet-sticky-header-toc vector-sticky-header-toc vector-button-flush-left"  >
+						<input type="checkbox" id="vector-sticky-header-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-sticky-header-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"  >
+						<label id="vector-sticky-header-toc-label" for="vector-sticky-header-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+						</label>
+						<div class="vector-dropdown-content">
+					
+						<div id="vector-sticky-header-toc-unpinned-container" class="vector-unpinned-container">
+						</div>
+					
+						</div>
+					</div>
+			</nav>
+				<div class="vector-sticky-header-context-bar-primary" aria-hidden="true" ><span class="mw-page-title-main">Stable matching problem</span></div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-end" aria-hidden="true">
+			<div class="vector-sticky-header-icons">
+				<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-talk-sticky-header" tabindex="-1" data-event-name="talk-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-subject-sticky-header" tabindex="-1" data-event-name="subject-sticky-header"><span class="vector-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-history-sticky-header" tabindex="-1" data-event-name="history-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-history mw-ui-icon-wikimedia-wikimedia-history"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only mw-watchlink" id="ca-watchstar-sticky-header" tabindex="-1" data-event-name="watch-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-star mw-ui-icon-wikimedia-wikimedia-star"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-edit-sticky-header" tabindex="-1" data-event-name="wikitext-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-wikiText mw-ui-icon-wikimedia-wikimedia-wikiText"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-ve-edit-sticky-header" tabindex="-1" data-event-name="ve-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-edit mw-ui-icon-wikimedia-wikimedia-edit"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-viewsource-sticky-header" tabindex="-1" data-event-name="ve-edit-protected-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-editLock mw-ui-icon-wikimedia-wikimedia-editLock"></span>
+
+<span></span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-buttons">
+				<button class="cdx-button cdx-button--weight-quiet mw-interlanguage-selector" id="p-lang-btn-sticky-header" tabindex="-1" data-event-name="ui.dropdown-p-lang-btn-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-language mw-ui-icon-wikimedia-wikimedia-language"></span>
+
+<span>19 languages</span>
+			</button>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive" id="ca-addsection-sticky-header" tabindex="-1" data-event-name="addsection-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbleAdd-progressive mw-ui-icon-wikimedia-speechBubbleAdd-progressive"></span>
+
+<span>Add topic</span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-icon-end">
+				<div class="vector-user-links">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+	<ul>
+		
+	</ul>
+</div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"mw-web.eqiad.main-d69665788-kr4p9","wgBackendResponseTime":225,"wgPageParseReport":{"limitreport":{"cputime":"0.303","walltime":"0.450","ppvisitednodes":{"value":2202,"limit":1000000},"revisionsize":{"value":21600,"limit":2097152},"postexpandincludesize":{"value":141266,"limit":2097152},"templateargumentsize":{"value":1405,"limit":2097152},"expansiondepth":{"value":12,"limit":100},"expensivefunctioncount":{"value":5,"limit":500},"unstrip-depth":{"value":1,"limit":20},"unstrip-size":{"value":107387,"limit":5000000},"entityaccesscount":{"value":1,"limit":500},"timingprofile":["100.00%  337.879      1 -total"," 37.13%  125.454      1 Template:Reflist"," 27.70%   93.606      1 Template:Game_theory"," 27.30%   92.241      1 Template:Navbox_with_collapsible_groups"," 17.03%   57.530      4 Template:Cite_web"," 13.93%   47.060      1 Template:Short_description"," 11.14%   37.631     13 Template:Cite_journal","  7.44%   25.147      2 Template:Pagetype","  7.19%   24.292      1 Template:Commons_category-inline","  6.78%   22.917      1 Template:Sister-inline"]},"scribunto":{"limitreport-timeusage":{"value":"0.185","limit":"10.000"},"limitreport-memusage":{"value":5927376,"limit":52428800}},"cachereport":{"origin":"mw-web.eqiad.main-788455d9bc-9hns5","timestamp":"20260405215739","ttl":2592000,"transientcontent":false,"expiry-source":"Module:Citation/CS1 (os.date(%Y))"}}});});</script>
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"Article","name":"Stable matching problem","url":"https:\/\/en.wikipedia.org\/wiki\/Stable_matching_problem","sameAs":"http:\/\/www.wikidata.org\/entity\/Q620702","mainEntity":"http:\/\/www.wikidata.org\/entity\/Q620702","author":{"@type":"Organization","name":"Contributors to Wikimedia projects"},"publisher":{"@type":"Organization","name":"Wikimedia Foundation, Inc.","logo":{"@type":"ImageObject","url":"https:\/\/www.wikimedia.org\/static\/images\/wmf-hor-googpub.png"}},"datePublished":"2004-05-26T14:09:50Z","dateModified":"2026-02-13T15:21:01Z","headline":"mathematical problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element"}</script>
+</body>
+</html>

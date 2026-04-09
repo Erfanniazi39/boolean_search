@@ -1,0 +1,262 @@
+abandon abandoned abandons
+account account
+action actions
+add add
+additional additional
+admit admit
+agree agree
+algorithm algorithm algorithms
+algorithmic algorithmic
+also also
+although although
+american american
+amount amount
+appearance appearance
+applicable applicable
+apply applied apply
+approach approach
+arithmetic arithmetic
+arrangement arrangements
+article article articles
+asks asks
+attack attacking attacks
+attribution attribution
+available available
+backtrack backtrack
+backtracking backtracking
+backtracks backtracks
+black black
+board board
+bound bounded
+box box
+brute brute
+build builds
+built built
+candidate candidate candidates
+cannot cannot
+category categories
+change changes
+chess chess
+chessboard chessboard
+cite cite
+class class
+classic classic
+code code
+coin coined
+column columns
+combinatorial combinatorial
+common common commons
+community community
+complete complete completed
+computational computational
+concept concept
+conduct conduct
+consideration considerations
+constraint constraint
+contact contact contacts
+contains contains
+content content contents
+contribute contribute
+convenient convenient
+cookie cookie
+create create
+creative creative
+crossword crosswords
+current current
+date dates
+define define
+depends depends
+description description
+determines determines
+deutsch deutsch
+developer developers
+different different
+disclaimer disclaimers
+dmy dmy
+donate donate
+download download
+early early
+edit edit edited
+eight eight
+eliminate eliminate
+encyclopedia encyclopedia
+english english
+enumeration enumeration
+event events
+example example examples
+execution execution
+export export
+extend extended
+external external
+facility facility
+faster faster
+file file
+find find finding
+finite finite
+first first
+force force
+foundation foundation
+free free
+general general
+get get
+give given
+guaranteed guaranteed
+help help
+heuristic heuristics
+hidden hidden
+hide hide
+history history
+however however
+http https
+icon icon
+important important
+inc inc
+incrementally incrementally
+index index
+information information
+italiano italiano
+item item
+jump jump
+knapsack knapsack
+language language languages
+last last
+learn learn
+legal legal
+lehmer lehmer
+license license
+line line
+link link links
+locate locating
+log log
+magyar magyar
+main main
+many many
+match matching
+mathematician mathematician
+may may
+menu menu
+meta meta
+metaheuristic metaheuristic
+method method
+mobile mobile
+move move
+much much
+mutually mutually
+nature nature
+navigation navigation
+nederland nederlands
+non non
+norsk norsk
+notably notably
+note notes
+november november
+often often
+oldid oldid
+optimization optimization
+org org
+organization organization
+page page pages
+paradigm paradigm
+parse parsing
+partial partial
+pattern pattern
+pdf pdf
+permanent permanent
+personal personal
+php php
+pioneer pioneer
+planner planner
+policy policy
+polski polski
+portal portal
+possibly possibly
+print print
+printable printable
+privacy privacy
+problem problem problems
+procedure procedures
+processing processing
+profit profit
+program program programming
+project projects
+prolog prolog
+provide provide
+pseudocode pseudocode
+puzzle puzzle puzzles
+queen queen queens
+quick quick
+random random
+rather rather
+read read
+reading reading
+recent recent
+reference references
+register registered
+related related
+relatively relatively
+retrieve retrieved
+row rows
+safety safety
+satisfaction satisfaction
+search search
+see see
+september september
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+simple simple
+since since
+single single
+site site
+snobol snobol
+solution solution solutions
+solve solved solving
+soon soon
+special special
+specific specific
+srpski srpski
+standard standard
+statement statement
+statistic statistics
+stop stopping
+strategy strategy
+string string
+subsection subsection
+sudoku sudoku
+table table
+talk talk
+technique technique
+term term terms
+test test
+text text
+textbook textbook
+therefore therefore
+time time
+title title
+toggle toggle
+tool tool tools
+top top
+topic topic
+trademark trademark
+two two
+unconstrained unconstrained
+unlike unlike
+unordered unordered
+upload upload
+url url
+usage usage
+use use used using
+useless useless
+user user
+utc utc
+valid valid
+value value
+variant variants
+verbal verbal
+version version
+view view
+whether whether
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia

@@ -1,0 +1,1588 @@
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled wp25eastereggs-enable-clientpref-1 vector-toc-available skin-theme-clientpref-thumb-standard" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Knight's tour - Wikipedia</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled wp25eastereggs-enable-clientpref-1 vector-toc-available skin-theme-clientpref-thumb-standard";var cookie=document.cookie.match(/(?:^|; )enwikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"0e7b0a5d-8813-4228-b25e-c6f385471f13","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Knight's_tour","wgTitle":"Knight's tour","wgCurRevisionId":1328352437,"wgRevisionId":1328352437,"wgArticleId":38501,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Articles with short description","Short description is different from Wikidata","Articles containing Sanskrit-language text","Commons category link is on Wikidata","Chess problems","Graph algorithms","Hamiltonian paths and cycles","Mathematical chess problems","Mathematical problems"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Knight's_tour","wgRelevantArticleId":38501,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikipedia","wgFlaggedRevsParams":{"tags":{"status":{"levels":1}}},"wgConfirmEditCaptchaNeededForGenericEdit":"hcaptcha","wgConfirmEditHCaptchaVisualEditorOnLoadIntegrationEnabled":false,"wgConfirmEditHCaptchaSiteKey":"5d0c670e-a5f4-4258-ad16-1f42792c9c62","wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgPopupsFlags":0,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":20000,"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgWikibaseItemId":"Q12524","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"GEHomepageSuggestedEditsEnableTopics":true,"wgGESuggestedEditsTaskTypes":{"taskTypes":["copyedit","link-recommendation"],"unavailableTaskTypes":[]},"wgGETopicsMatchModeEnabled":false,"wgGELevelingUpEnabledForUser":false,"wgTestKitchenUserExperiments":{"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[]}};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.wikimediamessages.styles":"ready","ext.cite.styles":"ready","ext.math.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready","ext.wp25EasterEggs.styles":"ready"};RLPAGEMODULES=["ext.parsermigration.survey","ext.cite.ux-enhancements","ext.math.polyfills","mediawiki.page.media","site","mediawiki.page.ready","mediawiki.toc","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.gadget.ReferenceTooltips","ext.gadget.switcher","ext.urlShortener.toolbar","ext.centralauth.centralautologin","mmv.bootstrap","ext.popups","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","ext.cx.eventlogging.campaigns","ext.cx.uls.quick.actions","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.quicksurveys.init","ext.growthExperiments.SuggestedEditSession","ext.testKitchen","ext.wp25EasterEggs"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.cite.styles%7Cext.math.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cext.wp25EasterEggs.styles%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.46.0-wmf.22">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/d/da/Knight%27s_tour_anim_2.gif">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Knight&#039;s tour - Wikipedia">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit this page" href="/w/index.php?title=Knight%27s_tour&amp;action=edit">
+<link rel="apple-touch-icon" href="/static/apple-touch/wikipedia.png">
+<link rel="icon" href="/static/favicon/wikipedia.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikipedia (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikipedia.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikipedia.org/wiki/Knight%27s_tour">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikipedia Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Knight_s_tour rootpage-Knight_s_tour skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"  >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage-description" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main page</span></a></li><li id="n-contents" class="mw-list-item"><a href="/wiki/Wikipedia:Contents" title="Guides to browsing Wikipedia"><span>Contents</span></a></li><li id="n-currentevents" class="mw-list-item"><a href="/wiki/Portal:Current_events" title="Articles related to current events"><span>Current events</span></a></li><li id="n-randompage" class="mw-list-item"><a href="/wiki/Special:Random" title="Visit a randomly selected article [x]" accesskey="x"><span>Random article</span></a></li><li id="n-aboutsite" class="mw-list-item"><a href="/wiki/Wikipedia:About" title="Learn about Wikipedia and how it works"><span>About Wikipedia</span></a></li><li id="n-contactpage" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us" title="How to contact Wikipedia"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-interaction" class="vector-menu mw-portlet mw-portlet-interaction"  >
+	<div class="vector-menu-heading">
+		Contribute
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Guidance on how to use and edit Wikipedia"><span>Help</span></a></li><li id="n-introduction" class="mw-list-item"><a href="/wiki/Help:Introduction" title="Learn how to edit Wikipedia"><span>Learn to edit</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikipedia:Community_portal" title="The hub for editors"><span>Community portal</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes to Wikipedia [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-upload" class="mw-list-item"><a href="/wiki/Wikipedia:File_upload_wizard" title="Add images or other media for use on Wikipedia"><span>Upload file</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages" title="A list of all special pages [q]" accesskey="q"><span>Special pages</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/enwiki-25.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg" style="width: 8.75em; height: 1.375em;">
+		<img class="mw-logo-tagline" alt="The Free Encyclopedia" src="/static/images/mobile/copyright/wikipedia-tagline-en-25.svg" width="140" height="11" style="width: 8.75em; height: 0.6875em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikipedia [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikipedia" aria-label="Search Wikipedia" autocapitalize="none" spellcheck="false" title="Search Wikipedia [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"  >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en" class=""><span>Donate</span></a>
+</li>
+<li id="pt-createaccount-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Knight%27s+tour" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Knight%27s+tour" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out user-links-collapsible-item"  title="Log in and more options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"  >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-ellipsis mw-ui-icon-wikimedia-ellipsis"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal user-links-collapsible-item"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-sitesupport" class="user-links-collapsible-item mw-list-item"><a href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikipedia.org&amp;uselang=en"><span class="vector-icon mw-ui-icon-heart mw-ui-icon-wikimedia-heart"></span> <span>Donate</span></a></li><li id="pt-createaccount" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:CreateAccount&amp;returnto=Knight%27s+tour" title="You are encouraged to create an account and log in; however, it is not mandatory"><span class="vector-icon mw-ui-icon-userAdd mw-ui-icon-wikimedia-userAdd"></span> <span>Create account</span></a></li><li id="pt-login" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Knight%27s+tour" title="You&#039;re encouraged to log in; however, it&#039;s not mandatory. [o]" accesskey="o"><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn"></span> <span>Log in</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><!-- CentralNotice --><div class="wp25eastereggs-sitenotice"><div class="wp25eastereggs-sitenotice-landmark"></div></div></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+	<div class="vector-sticky-pinned-container">
+				<nav id="mw-panel-toc" aria-label="Contents" data-event-name="ui.sidebar-toc" class="mw-table-of-contents-container vector-toc-landmark">
+					<div id="vector-toc-pinned-container" class="vector-pinned-container">
+					<div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="toc-pinned"
+	data-pinnable-element-id="vector-toc"
+	data-pinned-container-id="vector-toc-pinned-container"
+	data-unpinned-container-id="vector-toc-unpinned-container"
+>
+	<h2 class="vector-pinnable-header-label">Contents</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin">hide</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text"
+			class="vector-toc-list-item vector-toc-level-1">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">(Top)</div>
+			</a>
+		</li>
+		<li id="toc-Theory"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Theory">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Theory</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Theory-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-History"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#History">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>History</span>
+			</div>
+		</a>
+		
+		<ul id="toc-History-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Existence"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Existence">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Existence</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Existence-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Number_of_tours"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Number_of_tours">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Number of tours</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Number_of_tours-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Finding_tours_with_computers"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Finding_tours_with_computers">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Finding tours with computers</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Finding_tours_with_computers-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Toggle Finding tours with computers subsection</span>
+			</button>
+		
+		<ul id="toc-Finding_tours_with_computers-sublist" class="vector-toc-list">
+			<li id="toc-Brute-force_algorithms"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Brute-force_algorithms">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.1</span>
+					<span>Brute-force algorithms</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Brute-force_algorithms-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Divide-and-conquer_algorithms"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Divide-and-conquer_algorithms">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.2</span>
+					<span>Divide-and-conquer algorithms</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Divide-and-conquer_algorithms-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Warnsdorf&#039;s_rule"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Warnsdorf&#039;s_rule">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.3</span>
+					<span>Warnsdorf's rule</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Warnsdorf&#039;s_rule-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Neural_network_solutions"
+			class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Neural_network_solutions">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">5.4</span>
+					<span>Neural network solutions</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Neural_network_solutions-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-See_also"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#See_also">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>See also</span>
+			</div>
+		</a>
+		
+		<ul id="toc-See_also-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Notes"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Notes">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>Notes</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Notes-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-External_links"
+		class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#External_links">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>External links</span>
+			</div>
+		</a>
+		
+		<ul id="toc-External_links-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+
+					</div>
+		</nav>
+			</div>
+		</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<nav aria-label="Contents" class="vector-toc-landmark">
+						
+<div id="vector-page-titlebar-toc" class="vector-dropdown vector-page-titlebar-toc vector-button-flush-left"  title="Table of Contents" >
+	<input type="checkbox" id="vector-page-titlebar-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-titlebar-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"  >
+	<label id="vector-page-titlebar-toc-label" for="vector-page-titlebar-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+							<div id="vector-page-titlebar-toc-unpinned-container" class="vector-unpinned-container">
+			</div>
+		
+	</div>
+</div>
+
+					</nav>
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Knight's tour</span></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector" aria-label="Go to an article in another language. Available in 33 languages"   >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-33" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive"></span>
+
+<span class="vector-dropdown-label-text">33 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-ar mw-list-item"><a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%A3%D9%84%D8%A9_%D8%AD%D8%B1%D9%83%D8%A9_%D8%AD%D8%B5%D8%A7%D9%86_%D8%A7%D9%84%D8%B4%D8%B7%D8%B1%D9%86%D8%AC" title="مسألة حركة حصان الشطرنج – Arabic" lang="ar" hreflang="ar" data-title="مسألة حركة حصان الشطرنج" data-language-autonym="العربية" data-language-local-name="Arabic" class="interlanguage-link-target"><span>العربية</span></a></li><li class="interlanguage-link interwiki-ca mw-list-item"><a href="https://ca.wikipedia.org/wiki/Problema_de_la_ruta_del_cavall" title="Problema de la ruta del cavall – Catalan" lang="ca" hreflang="ca" data-title="Problema de la ruta del cavall" data-language-autonym="Català" data-language-local-name="Catalan" class="interlanguage-link-target"><span>Català</span></a></li><li class="interlanguage-link interwiki-ckb mw-list-item"><a href="https://ckb.wikipedia.org/wiki/%DA%AF%DB%95%D8%B4%D8%AA%DB%8C_%D8%A6%DB%95%D8%B3%D9%BE" title="گەشتی ئەسپ – Central Kurdish" lang="ckb" hreflang="ckb" data-title="گەشتی ئەسپ" data-language-autonym="کوردی" data-language-local-name="Central Kurdish" class="interlanguage-link-target"><span>کوردی</span></a></li><li class="interlanguage-link interwiki-cs mw-list-item"><a href="https://cs.wikipedia.org/wiki/Jezdcova_proch%C3%A1zka" title="Jezdcova procházka – Czech" lang="cs" hreflang="cs" data-title="Jezdcova procházka" data-language-autonym="Čeština" data-language-local-name="Czech" class="interlanguage-link-target"><span>Čeština</span></a></li><li class="interlanguage-link interwiki-da mw-list-item"><a href="https://da.wikipedia.org/wiki/Springerg%C3%A5de" title="Springergåde – Danish" lang="da" hreflang="da" data-title="Springergåde" data-language-autonym="Dansk" data-language-local-name="Danish" class="interlanguage-link-target"><span>Dansk</span></a></li><li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikipedia.org/wiki/Springerproblem" title="Springerproblem – German" lang="de" hreflang="de" data-title="Springerproblem" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikipedia.org/wiki/Problema_del_caballo" title="Problema del caballo – Spanish" lang="es" hreflang="es" data-title="Problema del caballo" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-fa mw-list-item"><a href="https://fa.wikipedia.org/wiki/%D8%B3%D9%81%D8%B1_%D8%A7%D8%B3%D8%A8" title="سفر اسب – Persian" lang="fa" hreflang="fa" data-title="سفر اسب" data-language-autonym="فارسی" data-language-local-name="Persian" class="interlanguage-link-target"><span>فارسی</span></a></li><li class="interlanguage-link interwiki-fi mw-list-item"><a href="https://fi.wikipedia.org/wiki/Ratsun_kierto" title="Ratsun kierto – Finnish" lang="fi" hreflang="fi" data-title="Ratsun kierto" data-language-autonym="Suomi" data-language-local-name="Finnish" class="interlanguage-link-target"><span>Suomi</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikipedia.org/wiki/Probl%C3%A8me_du_cavalier" title="Problème du cavalier – French" lang="fr" hreflang="fr" data-title="Problème du cavalier" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-he mw-list-item"><a href="https://he.wikipedia.org/wiki/%D7%97%D7%99%D7%93%D7%AA_%D7%9E%D7%A1%D7%A2_%D7%94%D7%A4%D7%A8%D7%A9" title="חידת מסע הפרש – Hebrew" lang="he" hreflang="he" data-title="חידת מסע הפרש" data-language-autonym="עברית" data-language-local-name="Hebrew" class="interlanguage-link-target"><span>עברית</span></a></li><li class="interlanguage-link interwiki-hi mw-list-item"><a href="https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%B6%E0%A5%8D%E0%A4%B5_%E0%A4%B8%E0%A4%82%E0%A4%9A%E0%A4%BE%E0%A4%B2%E0%A4%A8_%E0%A4%B8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%AF%E0%A4%BE" title="अश्व संचालन समस्या – Hindi" lang="hi" hreflang="hi" data-title="अश्व संचालन समस्या" data-language-autonym="हिन्दी" data-language-local-name="Hindi" class="interlanguage-link-target"><span>हिन्दी</span></a></li><li class="interlanguage-link interwiki-hu mw-list-item"><a href="https://hu.wikipedia.org/wiki/Husz%C3%A1rv%C3%A1ndorl%C3%A1s-probl%C3%A9ma" title="Huszárvándorlás-probléma – Hungarian" lang="hu" hreflang="hu" data-title="Huszárvándorlás-probléma" data-language-autonym="Magyar" data-language-local-name="Hungarian" class="interlanguage-link-target"><span>Magyar</span></a></li><li class="interlanguage-link interwiki-id mw-list-item"><a href="https://id.wikipedia.org/wiki/Perjalanan_kuda" title="Perjalanan kuda – Indonesian" lang="id" hreflang="id" data-title="Perjalanan kuda" data-language-autonym="Bahasa Indonesia" data-language-local-name="Indonesian" class="interlanguage-link-target"><span>Bahasa Indonesia</span></a></li><li class="interlanguage-link interwiki-it mw-list-item"><a href="https://it.wikipedia.org/wiki/Percorso_del_cavallo" title="Percorso del cavallo – Italian" lang="it" hreflang="it" data-title="Percorso del cavallo" data-language-autonym="Italiano" data-language-local-name="Italian" class="interlanguage-link-target"><span>Italiano</span></a></li><li class="interlanguage-link interwiki-ja mw-list-item"><a href="https://ja.wikipedia.org/wiki/%E3%83%8A%E3%82%A4%E3%83%88%E3%83%BB%E3%83%84%E3%82%A2%E3%83%BC" title="ナイト・ツアー – Japanese" lang="ja" hreflang="ja" data-title="ナイト・ツアー" data-language-autonym="日本語" data-language-local-name="Japanese" class="interlanguage-link-target"><span>日本語</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%82%AC%EC%9D%98_%EC%97%AC%ED%96%89" title="기사의 여행 – Korean" lang="ko" hreflang="ko" data-title="기사의 여행" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-la mw-list-item"><a href="https://la.wikipedia.org/wiki/Iter_equitis" title="Iter equitis – Latin" lang="la" hreflang="la" data-title="Iter equitis" data-language-autonym="Latina" data-language-local-name="Latin" class="interlanguage-link-target"><span>Latina</span></a></li><li class="interlanguage-link interwiki-ml mw-list-item"><a href="https://ml.wikipedia.org/wiki/%E0%B4%95%E0%B5%81%E0%B4%A4%E0%B4%BF%E0%B4%B0_%E0%B4%B8%E0%B4%9E%E0%B5%8D%E0%B4%9A%E0%B4%BE%E0%B4%B0%E0%B4%82" title="കുതിര സഞ്ചാരം – Malayalam" lang="ml" hreflang="ml" data-title="കുതിര സഞ്ചാരം" data-language-autonym="മലയാളം" data-language-local-name="Malayalam" class="interlanguage-link-target"><span>മലയാളം</span></a></li><li class="interlanguage-link interwiki-nl mw-list-item"><a href="https://nl.wikipedia.org/wiki/Paardenrondgang" title="Paardenrondgang – Dutch" lang="nl" hreflang="nl" data-title="Paardenrondgang" data-language-autonym="Nederlands" data-language-local-name="Dutch" class="interlanguage-link-target"><span>Nederlands</span></a></li><li class="interlanguage-link interwiki-pl mw-list-item"><a href="https://pl.wikipedia.org/wiki/Problem_skoczka_szachowego" title="Problem skoczka szachowego – Polish" lang="pl" hreflang="pl" data-title="Problem skoczka szachowego" data-language-autonym="Polski" data-language-local-name="Polish" class="interlanguage-link-target"><span>Polski</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikipedia.org/wiki/Problema_do_cavalo" title="Problema do cavalo – Portuguese" lang="pt" hreflang="pt" data-title="Problema do cavalo" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-ru mw-list-item"><a href="https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BE_%D1%85%D0%BE%D0%B4%D0%B5_%D0%BA%D0%BE%D0%BD%D1%8F" title="Задача о ходе коня – Russian" lang="ru" hreflang="ru" data-title="Задача о ходе коня" data-language-autonym="Русский" data-language-local-name="Russian" class="interlanguage-link-target"><span>Русский</span></a></li><li class="interlanguage-link interwiki-simple mw-list-item"><a href="https://simple.wikipedia.org/wiki/Knight%27s_tour" title="Knight&#039;s tour – Simple English" lang="en-simple" hreflang="en-simple" data-title="Knight&#039;s tour" data-language-autonym="Simple English" data-language-local-name="Simple English" class="interlanguage-link-target"><span>Simple English</span></a></li><li class="interlanguage-link interwiki-sl mw-list-item"><a href="https://sl.wikipedia.org/wiki/Skaka%C4%8Dev_obhod" title="Skakačev obhod – Slovenian" lang="sl" hreflang="sl" data-title="Skakačev obhod" data-language-autonym="Slovenščina" data-language-local-name="Slovenian" class="interlanguage-link-target"><span>Slovenščina</span></a></li><li class="interlanguage-link interwiki-sr mw-list-item"><a href="https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%9A%D0%B8%D1%9B%D0%B5%D0%B2_%D0%BF%D1%83%D1%82" title="Коњићев пут – Serbian" lang="sr" hreflang="sr" data-title="Коњићев пут" data-language-autonym="Српски / srpski" data-language-local-name="Serbian" class="interlanguage-link-target"><span>Српски / srpski</span></a></li><li class="interlanguage-link interwiki-szl mw-list-item"><a href="https://szl.wikipedia.org/wiki/Problyma_k%C5%AF%C5%84a" title="Problyma kůńa – Silesian" lang="szl" hreflang="szl" data-title="Problyma kůńa" data-language-autonym="Ślůnski" data-language-local-name="Silesian" class="interlanguage-link-target"><span>Ślůnski</span></a></li><li class="interlanguage-link interwiki-th mw-list-item"><a href="https://th.wikipedia.org/wiki/%E0%B8%9B%E0%B8%B1%E0%B8%8D%E0%B8%AB%E0%B8%B2%E0%B8%97%E0%B8%B2%E0%B8%87%E0%B9%80%E0%B8%94%E0%B8%B4%E0%B8%99%E0%B8%A1%E0%B9%89%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%81" title="ปัญหาทางเดินม้าหมากรุก – Thai" lang="th" hreflang="th" data-title="ปัญหาทางเดินม้าหมากรุก" data-language-autonym="ไทย" data-language-local-name="Thai" class="interlanguage-link-target"><span>ไทย</span></a></li><li class="interlanguage-link interwiki-tr mw-list-item"><a href="https://tr.wikipedia.org/wiki/At_turu" title="At turu – Turkish" lang="tr" hreflang="tr" data-title="At turu" data-language-autonym="Türkçe" data-language-local-name="Turkish" class="interlanguage-link-target"><span>Türkçe</span></a></li><li class="interlanguage-link interwiki-uk mw-list-item"><a href="https://uk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BF%D1%80%D0%BE_%D1%85%D1%96%D0%B4_%D0%BA%D0%BE%D0%BD%D1%8F" title="Задача про хід коня – Ukrainian" lang="uk" hreflang="uk" data-title="Задача про хід коня" data-language-autonym="Українська" data-language-local-name="Ukrainian" class="interlanguage-link-target"><span>Українська</span></a></li><li class="interlanguage-link interwiki-vi mw-list-item"><a href="https://vi.wikipedia.org/wiki/B%C3%A0i_to%C3%A1n_m%C3%A3_%C4%91i_tu%E1%BA%A7n" title="Bài toán mã đi tuần – Vietnamese" lang="vi" hreflang="vi" data-title="Bài toán mã đi tuần" data-language-autonym="Tiếng Việt" data-language-local-name="Vietnamese" class="interlanguage-link-target"><span>Tiếng Việt</span></a></li><li class="interlanguage-link interwiki-zh-min-nan mw-list-item"><a href="https://zh-min-nan.wikipedia.org/wiki/Khi%C3%A2-s%C5%AB_ki%C3%A2%E2%81%BF-i%C3%BB" title="Khiâ-sū kiâⁿ-iû – Minnan" lang="nan" hreflang="nan" data-title="Khiâ-sū kiâⁿ-iû" data-language-autonym="閩南語 / Bân-lâm-gí" data-language-local-name="Minnan" class="interlanguage-link-target"><span>閩南語 / Bân-lâm-gí</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikipedia.org/wiki/%E9%A8%8E%E5%A3%AB%E5%B7%A1%E9%82%8F" title="騎士巡邏 – Chinese" lang="zh" hreflang="zh" data-title="騎士巡邏" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q12524#sitelinks-wikipedia" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar vector-feature-custom-font-size-clientpref--excluded">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-nstab-main" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Knight%27s_tour" title="View the content page [c]" accesskey="c"><span>Article</span></a></li><li id="ca-talk" class="vector-tab-noicon mw-list-item"><a href="/wiki/Talk:Knight%27s_tour" rel="discussion" title="Discuss improvements to the content page [t]" accesskey="t"><span>Talk</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"   >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+								
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-view" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Knight%27s_tour"><span>Read</span></a></li><li id="ca-edit" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit" title="Edit this page [e]" accesskey="e"><span>Edit</span></a></li><li id="ca-history" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;action=history" title="Past revisions of this page [h]" accesskey="h"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+							</nav>
+				
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"  >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  title="More options" >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-more-view" class="selected vector-more-collapsible-item mw-list-item"><a href="/wiki/Knight%27s_tour"><span>Read</span></a></li><li id="ca-more-edit" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit" title="Edit this page [e]" accesskey="e"><span>Edit</span></a></li><li id="ca-more-history" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;action=history"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Knight%27s_tour" title="List of all English Wikipedia pages containing links to this page [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Knight%27s_tour" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;oldid=1328352437" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Knight%27s_tour&amp;id=1328352437&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FKnight%2527s_tour"><span>Get shortened URL</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Knight%27s_tour&amp;action=show-download-screen" title="Download this page as a PDF file"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Knight%27s_tour&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-commons mw-list-item"><a href="https://commons.wikimedia.org/wiki/Category:Knight%27s_Tours" hreflang="en"><span>Wikimedia Commons</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q12524" title="Structured data on this page hosted by Wikidata [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<div class="wp25eastereggs-vector-sitenotice-landmark"></div>
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikipedia, the free encyclopedia</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-subjectpageheader">
+</div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="shortdescription nomobile noexcerpt noprint searchaux" style="display:none">Mathematical problem set on a chessboard</div>
+<figure class="mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Knight%27s_tour_anim_2.gif" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/d/da/Knight%27s_tour_anim_2.gif/250px-Knight%27s_tour_anim_2.gif" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/d/da/Knight%27s_tour_anim_2.gif 2x" data-file-width="408" data-file-height="408" /></a><figcaption>An open knight's tour of a chessboard</figcaption></figure>
+<figure class="mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Knights-Tour-Animation.gif" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/c/ca/Knights-Tour-Animation.gif" decoding="async" width="220" height="220" class="mw-file-element" data-file-width="220" data-file-height="220" /></a><figcaption>An animation of an open knight's tour on a 5 × 5 board</figcaption></figure>
+<p>A <b>knight's tour</b> is a sequence of moves of a <a href="/wiki/Knight_(chess)" title="Knight (chess)">knight</a> on a <a href="/wiki/Chessboard" title="Chessboard">chessboard</a> such that the knight visits every square exactly once. If the knight ends on a square that is one knight's move from the beginning square (so that it could tour the board again immediately, following the same path), the tour is "closed", or "re-entrant"; otherwise, it is "open".<sup id="cite&#95;ref-1" class="reference"><a href="#cite_note-1"><span class="cite-bracket">&#91;</span>1<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-2" class="reference"><a href="#cite_note-2"><span class="cite-bracket">&#91;</span>2<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <b>knight's tour problem</b> is the <a href="/wiki/Mathematical_chess_problem" title="Mathematical chess problem">mathematical problem</a> of finding a knight's tour. Creating a <a href="/wiki/Computer_program" title="Computer program">program</a> to find a knight's tour is a common problem given to <a href="/wiki/Computer_science" title="Computer science">computer science</a> students.<sup id="cite&#95;ref-3" class="reference"><a href="#cite_note-3"><span class="cite-bracket">&#91;</span>3<span class="cite-bracket">&#93;</span></a></sup> Variations of the knight's tour problem involve chessboards of different sizes than the usual <span class="nowrap">8 × 8</span>, as well as irregular (non-rectangular) boards.
+</p>
+<meta property="mw:PageProp/toc" />
+<div class="mw-heading mw-heading2"><h2 id="Theory">Theory</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=1" title="Edit section: Theory"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-halign-left" typeof="mw:File/Thumb"><a href="/wiki/File:Knight%27s_graph_showing_number_of_possible_moves.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/6/64/Knight%27s_graph_showing_number_of_possible_moves.svg/330px-Knight%27s_graph_showing_number_of_possible_moves.svg.png" decoding="async" width="270" height="270" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/64/Knight%27s_graph_showing_number_of_possible_moves.svg/960px-Knight%27s_graph_showing_number_of_possible_moves.svg.png 2x" data-file-width="2700" data-file-height="2700" /></a><figcaption><a href="/wiki/Knight%27s_graph" title="Knight&#39;s graph">Knight's graph</a> showing all possible paths for a knight's tour on a standard 8 × 8 chessboard. The numbers on each node indicate the number of possible moves that can be made from that position.</figcaption></figure>
+<p>The knight's tour problem is an instance of the more general <a href="/wiki/Hamiltonian_path_problem" title="Hamiltonian path problem">Hamiltonian path problem</a> in <a href="/wiki/Graph_theory" title="Graph theory">graph theory</a>. The problem of finding a closed knight's tour is similarly an instance of the <a href="/wiki/Hamiltonian_cycle_problem" class="mw-redirect" title="Hamiltonian cycle problem">Hamiltonian cycle problem</a>. Unlike the general Hamiltonian path problem, the knight's tour problem can be solved in <a href="/wiki/Linear_time" class="mw-redirect" title="Linear time">linear time</a>.<sup id="cite&#95;ref-Conrad1994&#95;4-0" class="reference"><a href="#cite_note-Conrad1994-4"><span class="cite-bracket">&#91;</span>4<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div style="clear:both;" class=""></div>
+<div class="mw-heading mw-heading2"><h2 id="History">History</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=2" title="Edit section: History"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Turk-knights-tour.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/0/02/Turk-knights-tour.svg/250px-Turk-knights-tour.svg.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/0/02/Turk-knights-tour.svg/500px-Turk-knights-tour.svg.png 2x" data-file-width="340" data-file-height="340" /></a><figcaption>The knight's tour as demonstrated by <a href="/wiki/Mechanical_Turk" title="Mechanical Turk">the Turk</a>, a chess-playing machine hoax. This particular solution is closed (circular), and can thus be completed from any point on the board.<sup id="cite&#95;ref-5" class="reference"><a href="#cite_note-5"><span class="cite-bracket">&#91;</span>5<span class="cite-bracket">&#93;</span></a></sup></figcaption></figure>
+<p>The earliest known reference to the knight's tour problem dates back to the 9th century AD. In <a href="/wiki/Rudrata" title="Rudrata">Rudrata</a>'s <span title="Sanskrit-language text"><i lang="sa-Latn">Kavyalankara</i></span><sup id="cite&#95;ref-6" class="reference"><a href="#cite_note-6"><span class="cite-bracket">&#91;</span>6<span class="cite-bracket">&#93;</span></a></sup> (5.15), a Sanskrit work on Poetics, the pattern of a knight's tour on a half-board has been presented as an elaborate poetic figure (<span title="Sanskrit-language text"><i lang="sa-Latn">citra-alaṅkāra</i></span>) called the <span title="Sanskrit-language text"><i lang="sa-Latn">turagapadabandha</i></span> or 'arrangement in the steps of a horse'. The same verse in four lines of eight syllables each can be read from left to right or by following the path of the knight on tour. Since the <a href="/wiki/Indic_Writing_Systems" class="mw-redirect" title="Indic Writing Systems">Indic writing systems</a> used for Sanskrit are syllabic, each syllable can be thought of as representing a square on a chessboard. Rudrata's example is as follows:
+</p>
+<table style="border:0; text-align:center;">
+
+<tbody><tr>
+<td>से</td>
+<td>ना</td>
+<td>ली</td>
+<td>ली</td>
+<td>ली</td>
+<td>ना</td>
+<td>ना</td>
+<td>ली
+</td></tr>
+<tr>
+<td>ली</td>
+<td>ना</td>
+<td>ना</td>
+<td>ना</td>
+<td>ना</td>
+<td>ली</td>
+<td>ली</td>
+<td>ली
+</td></tr>
+<tr>
+<td>न</td>
+<td>ली</td>
+<td>ना</td>
+<td>ली</td>
+<td>ले</td>
+<td>ना</td>
+<td>ली</td>
+<td>ना
+</td></tr>
+<tr>
+<td>ली</td>
+<td>ली</td>
+<td>ली</td>
+<td>ना</td>
+<td>ना</td>
+<td>ना</td>
+<td>ना</td>
+<td>ली
+</td></tr></tbody></table>
+<p>transliterated:
+</p>
+<table style="border:0; text-align:center;">
+
+<tbody><tr>
+<td>se</td>
+<td>nā</td>
+<td>lī</td>
+<td>lī</td>
+<td>lī</td>
+<td>nā</td>
+<td>nā</td>
+<td>lī
+</td></tr>
+<tr>
+<td>lī</td>
+<td>nā</td>
+<td>nā</td>
+<td>nā</td>
+<td>nā</td>
+<td>lī</td>
+<td>lī</td>
+<td>lī
+</td></tr>
+<tr>
+<td>na</td>
+<td>lī</td>
+<td>nā</td>
+<td>lī</td>
+<td>le</td>
+<td>nā</td>
+<td>lī</td>
+<td>nā
+</td></tr>
+<tr>
+<td>lī</td>
+<td>lī</td>
+<td>lī</td>
+<td>nā</td>
+<td>nā</td>
+<td>nā</td>
+<td>nā</td>
+<td>lī
+</td></tr></tbody></table>
+<p>For example, the first line can be read from left to right or by moving from the first square to the second line, third syllable (2.3) and then to 1.5 to 2.7 to 4.8 to 3.6 to 4.4 to 3.2.
+</p><p>The <a href="/wiki/Sri_Vaishnavism" title="Sri Vaishnavism">Sri Vaishnava</a> poet and philosopher <a href="/wiki/Vedanta_Desika" title="Vedanta Desika">Vedanta Desika</a>, during the 14th century, in his 1,008-verse magnum opus praising the deity <a href="/wiki/Ranganatha" title="Ranganatha">Ranganatha</a>'s divine sandals of <a href="/wiki/Ranganathaswamy_Temple,_Srirangam" title="Ranganathaswamy Temple, Srirangam">Srirangam</a>, <a href="/wiki/Paduka_Sahasra" title="Paduka Sahasra">Paduka Sahasram</a> (in chapter 30: <i>Chitra Paddhati</i>) has composed two consecutive <a href="/wiki/Sanskrit" title="Sanskrit">Sanskrit</a> verses containing 32 letters each (in <a href="/wiki/Anu%E1%B9%A3%E1%B9%ADubh" title="Anuṣṭubh">Anushtubh</a> meter) where the second verse can be derived from the first verse by performing a Knight's tour on a <span class="nowrap">4 × 8</span> board, starting from the top-left corner.<sup id="cite&#95;ref-7" class="reference"><a href="#cite_note-7"><span class="cite-bracket">&#91;</span>7<span class="cite-bracket">&#93;</span></a></sup> The transliterated 19th verse is as follows:
+</p>
+<table class="wikitable">
+<tbody><tr>
+<td>sThi
+<p><small>(1)</small>
+</p>
+</td>
+<td>rA
+<p><small>(30)</small>
+</p>
+</td>
+<td>ga
+<p><small>(9)</small>
+</p>
+</td>
+<td>sAm
+<p><small>(20)</small>
+</p>
+</td>
+<td>sa
+<p><small>(3)</small>
+</p>
+</td>
+<td>dhA
+<p><small>(24)</small>
+</p>
+</td>
+<td>rA
+<p><small>(11)</small>
+</p>
+</td>
+<td>dhyA
+<p><small>(26)</small>
+</p>
+</td></tr>
+<tr>
+<td>vi
+<p><small>(16)</small>
+</p>
+</td>
+<td>ha
+<p><small>(19)</small>
+</p>
+</td>
+<td>thA
+<p><small>(2)</small>
+</p>
+</td>
+<td>ka
+<p><small>(29)</small>
+</p>
+</td>
+<td>tha
+<p><small>(10)</small>
+</p>
+</td>
+<td>thA
+<p><small>(27)</small>
+</p>
+</td>
+<td>ma
+<p><small>(4)</small>
+</p>
+</td>
+<td>thA
+<p><small>(23)</small>
+</p>
+</td></tr>
+<tr>
+<td>sa
+<p><small>(31)</small>
+</p>
+</td>
+<td>thpA
+<p><small>(8)</small>
+</p>
+</td>
+<td>dhu
+<p><small>(17)</small>
+</p>
+</td>
+<td>kE
+<p><small>(14)</small>
+</p>
+</td>
+<td>sa
+<p><small>(21)</small>
+</p>
+</td>
+<td>rA
+<p><small>(6)</small>
+</p>
+</td>
+<td>sA
+<p><small>(25)</small>
+</p>
+</td>
+<td>mA
+<p><small>(12)</small>
+</p>
+</td></tr>
+<tr>
+<td>ran
+<p><small>(18)</small>
+</p>
+</td>
+<td>ga
+<p><small>(15)</small>
+</p>
+</td>
+<td>rA
+<p><small>(32)</small>
+</p>
+</td>
+<td>ja
+<p><small>(7)</small>
+</p>
+</td>
+<td>pa
+<p><small>(28)</small>
+</p>
+</td>
+<td>dha
+<p><small>(13)</small>
+</p>
+</td>
+<td>nna
+<p><small>(22)</small>
+</p>
+</td>
+<td>ya
+<p><small>(5)</small>
+</p>
+</td></tr></tbody></table>
+<p>The 20th verse that can be obtained by performing Knight's tour on the above verse is as follows:
+</p><p>sThi thA sa ma ya rA ja thpA
+</p><p>ga tha rA mA dha kE ga vi |
+</p><p>dhu ran ha sAm sa nna thA dhA
+</p><p>sA dhyA thA pa ka rA sa rA ||
+</p><p>It is believed that Desika composed all 1,008 verses (including the special <i>Chaturanga Turanga Padabandham</i> mentioned above) in a single night as a challenge.<sup id="cite&#95;ref-8" class="reference"><a href="#cite_note-8"><span class="cite-bracket">&#91;</span>8<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>A tour reported in the fifth book of Bhagavantabaskaraby by Bhat Nilakantha, a cyclopedic work in Sanskrit on ritual, law and politics, written either about 1600 or about 1700 describes three knight's tours. The tours are not only reentrant but also symmetrical, and the verses are based on the same tour, starting from different squares.<sup id="cite&#95;ref-9" class="reference"><a href="#cite_note-9"><span class="cite-bracket">&#91;</span>9<span class="cite-bracket">&#93;</span></a></sup> Nilakantha's work is an extraordinary achievement being a fully symmetric closed tour, predating the work of Euler (1759) by at least 60 years.
+</p>
+<figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/wiki/File:Euler_knight_tour_semimagic_square.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/7/77/Euler_knight_tour_semimagic_square.svg/250px-Euler_knight_tour_semimagic_square.svg.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/7/77/Euler_knight_tour_semimagic_square.svg/500px-Euler_knight_tour_semimagic_square.svg.png 2x" data-file-width="512" data-file-height="512" /></a><figcaption>A <a href="/wiki/Semimagic_square" class="mw-redirect" title="Semimagic square">semimagic square</a> (its diagonals do not sum to its <a href="/wiki/Magic_constant" title="Magic constant">magic constant</a>, 260) also forming a knight's tour &#8211; no fully magic tours exist on an 8x8 board (although they do exist on larger boards)<sup id="cite&#95;ref-10" class="reference"><a href="#cite_note-10"><span class="cite-bracket">&#91;</span>10<span class="cite-bracket">&#93;</span></a></sup></figcaption></figure>
+<p>After Nilakantha, one of the first mathematicians to investigate the knight's tour was <a href="/wiki/Leonhard_Euler" title="Leonhard Euler">Leonhard Euler</a>. The first procedure for completing the knight's tour was Warnsdorf's rule, first described in 1823 by H. C. von Warnsdorf.
+</p><p>In the 20th century, the <a href="/wiki/Oulipo" title="Oulipo">Oulipo</a> group of writers used it, among many others. The most notable example is the <span class="nowrap">10 × 10</span> knight's tour which sets the order of the chapters in <a href="/wiki/Georges_Perec" title="Georges Perec">Georges Perec</a>'s novel <i><a href="/wiki/Life_a_User%27s_Manual" class="mw-redirect" title="Life a User&#39;s Manual">Life a User's Manual</a></i>.
+</p><p>The sixth game of the <a href="/wiki/World_Chess_Championship_2010" title="World Chess Championship 2010">World Chess Championship 2010</a> between <a href="/wiki/Viswanathan_Anand" title="Viswanathan Anand">Viswanathan Anand</a> and <a href="/wiki/Veselin_Topalov" title="Veselin Topalov">Veselin Topalov</a> saw Anand making 13 consecutive knight moves (albeit using both knights); online commentators jested that Anand was trying to solve the knight's tour problem during the game.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Existence">Existence</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=3" title="Edit section: Existence"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/wiki/File:Thomasson_symmetric_closed_knights_tour.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Thomasson_symmetric_closed_knights_tour.svg/250px-Thomasson_symmetric_closed_knights_tour.svg.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Thomasson_symmetric_closed_knights_tour.svg/500px-Thomasson_symmetric_closed_knights_tour.svg.png 2x" data-file-width="512" data-file-height="512" /></a><figcaption>A radially symmetric closed knight's tour</figcaption></figure>
+<p>Schwenk<sup id="cite&#95;ref-11" class="reference"><a href="#cite_note-11"><span class="cite-bracket">&#91;</span>11<span class="cite-bracket">&#93;</span></a></sup> proved that for any <span class="nowrap"><i>m</i> × <i>n</i></span> board with <i>m</i> ≤ <i>n</i>, a closed knight's tour is always possible <i>unless</i> one or more of these three conditions are met:
+</p>
+<ol><li><i>m</i> and <i>n</i> are both odd</li>
+<li><i>m</i> = 1, 2, or 4</li>
+<li><i>m</i> = 3 and <i>n</i> = 4, 6, or 8.</li></ol>
+<p>Cull <i>et al.</i> and Conrad <i>et al.</i> proved that on any rectangular board whose smaller dimension is at least 5, there is a (possibly open) knight's tour.<sup id="cite&#95;ref-Conrad1994&#95;4-1" class="reference"><a href="#cite_note-Conrad1994-4"><span class="cite-bracket">&#91;</span>4<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-Cull1978&#95;12-0" class="reference"><a href="#cite_note-Cull1978-12"><span class="cite-bracket">&#91;</span>12<span class="cite-bracket">&#93;</span></a></sup> For any <span class="nowrap"><i>m</i> × <i>n</i></span> board with <i>m</i> ≤ <i>n</i>, a (possibly open) knight's tour is always possible <i>unless</i> one or more of these three conditions are met: 
+</p>
+<ol><li><i>m</i> = 1 or 2</li>
+<li><i>m</i> = 3 and <i>n</i> = 3, 5, or 6<sup id="cite&#95;ref-13" class="reference"><a href="#cite_note-13"><span class="cite-bracket">&#91;</span>13<span class="cite-bracket">&#93;</span></a></sup></li>
+<li><i>m</i> = 4 and <i>n</i> = 4.<sup id="cite&#95;ref-14" class="reference"><a href="#cite_note-14"><span class="cite-bracket">&#91;</span>14<span class="cite-bracket">&#93;</span></a></sup></li></ol>
+<div class="mw-heading mw-heading2"><h2 id="Number_of_tours">Number of tours</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=4" title="Edit section: Number of tours"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>On an <span class="nowrap">8 × 8</span> board, there are exactly 26,534,728,821,064 <a href="/wiki/Glossary_of_graph_theory#D" title="Glossary of graph theory">directed</a> closed tours (i.e. two tours along the same path that travel in opposite directions are counted separately, as are <a href="/wiki/Rotation_(mathematics)" title="Rotation (mathematics)">rotations</a> and <a href="/wiki/Reflection_(mathematics)" title="Reflection (mathematics)">reflections</a>).<sup id="cite&#95;ref-lw96&#95;15-0" class="reference"><a href="#cite_note-lw96-15"><span class="cite-bracket">&#91;</span>15<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-16" class="reference"><a href="#cite_note-16"><span class="cite-bracket">&#91;</span>16<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-17" class="reference"><a href="#cite_note-17"><span class="cite-bracket">&#91;</span>17<span class="cite-bracket">&#93;</span></a></sup> The number of <i><a href="/wiki/Glossary_of_graph_theory#D" title="Glossary of graph theory">undirected</a></i> closed tours is half this number, since every tour can be traced in reverse. There are 9,862 undirected closed tours on a <span class="nowrap">6 × 6</span> board.<sup id="cite&#95;ref-18" class="reference"><a href="#cite_note-18"><span class="cite-bracket">&#91;</span>18<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<table class="wikitable" style="margin-left: 4em; text-align: right;">
+<tbody><tr>
+<th><i>n</i></th>
+<th>Number of directed tours (open and closed)<br />on an <i>n</i> × <i>n</i> board<br />(sequence <span class="nowrap external"><a href="//oeis.org/A165134" class="extiw" title="oeis:A165134">A165134</a></span> in the <a href="/wiki/On-Line_Encyclopedia_of_Integer_Sequences" title="On-Line Encyclopedia of Integer Sequences">OEIS</a>)
+</th></tr>
+<tr>
+<td>1</td>
+<td>1
+</td></tr>
+<tr>
+<td>2</td>
+<td>0
+</td></tr>
+<tr>
+<td>3</td>
+<td>0
+</td></tr>
+<tr>
+<td>4</td>
+<td>0
+</td></tr>
+<tr>
+<td>5</td>
+<td>1,728
+</td></tr>
+<tr>
+<td>6</td>
+<td>6,637,920
+</td></tr>
+<tr>
+<td>7</td>
+<td>165,575,218,320
+</td></tr>
+<tr>
+<td>8</td>
+<td>19,591,828,170,979,904
+</td></tr></tbody></table>
+<div class="mw-heading mw-heading2"><h2 id="Finding_tours_with_computers">Finding tours with computers</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=5" title="Edit section: Finding tours with computers"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>There are several ways to find a knight's tour on a given board with a computer. Some of these methods are <a href="/wiki/Algorithm" title="Algorithm">algorithms</a>, while others are <a href="/wiki/Heuristic" title="Heuristic">heuristics</a>.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Brute-force_algorithms">Brute-force algorithms</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=6" title="Edit section: Brute-force algorithms"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>A <a href="/wiki/Brute-force_search" title="Brute-force search">brute-force search</a> for a knight's tour is impractical on all but the smallest boards.<sup id="cite&#95;ref-Simon01a&#95;19-0" class="reference"><a href="#cite_note-Simon01a-19"><span class="cite-bracket">&#91;</span>19<span class="cite-bracket">&#93;</span></a></sup> On an <span class="nowrap">8 × 8</span> board, for instance, there are <span class="nowrap"><span data-sort-value="7013132673644105320♠"></span>13,267,364,410,532</span> knight's tours,<sup id="cite&#95;ref-lw96&#95;15-1" class="reference"><a href="#cite_note-lw96-15"><span class="cite-bracket">&#91;</span>15<span class="cite-bracket">&#93;</span></a></sup> and a much greater number of sequences of knight moves of the same length. It is well beyond the capacity of modern computers (or networks of computers) to perform operations on such a large set. However, the size of this number is not indicative of the difficulty of the problem, which can be solved "by using human insight and ingenuity ... without much difficulty."<sup id="cite&#95;ref-Simon01a&#95;19-1" class="reference"><a href="#cite_note-Simon01a-19"><span class="cite-bracket">&#91;</span>19<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Divide-and-conquer_algorithms"><a href="/wiki/Divide-and-conquer_algorithm" title="Divide-and-conquer algorithm">Divide-and-conquer algorithms</a></h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=7" title="Edit section: Divide-and-conquer algorithms"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p>By dividing the board into smaller pieces, constructing tours on each piece, and patching the pieces together, one can construct tours on most rectangular boards in <a href="/wiki/Time_complexity#Linear_time" title="Time complexity">linear time</a> – that is, in a time proportional to the number of squares on the board.<sup id="cite&#95;ref-Cull1978&#95;12-1" class="reference"><a href="#cite_note-Cull1978-12"><span class="cite-bracket">&#91;</span>12<span class="cite-bracket">&#93;</span></a></sup><sup id="cite&#95;ref-20" class="reference"><a href="#cite_note-20"><span class="cite-bracket">&#91;</span>20<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Warnsdorf's_rule"><span id="Warnsdorf.27s_rule"></span>Warnsdorf's rule</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=8" title="Edit section: Warnsdorf&#039;s rule"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="chessboard thumb noviewer tright"><div class="center" style="line-height:130%;margin:0 auto;max-width:254px">
+</div><div class="thumbinner" style="width:246px"><table cellpadding="0" cellspacing="0"><tbody><tr><td></td><td style="height:18px;width:26px">a</td><td style="height:18px;width:26px">b</td><td style="height:18px;width:26px">c</td><td style="height:18px;width:26px">d</td><td style="height:18px;width:26px">e</td><td style="height:18px;width:26px">f</td><td style="height:18px;width:26px">g</td><td style="height:18px;width:26px">h</td><td></td></tr><tr><td style="width:18px;height:26px">8</td><td colspan="8" rowspan="8"><div class="chess-pieces notheme" style="position:relative"><span class="notpageimage" typeof="mw:File"><span><img src="//upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Chessboard480.svg/250px-Chessboard480.svg.png" decoding="async" width="208" height="208" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Chessboard480.svg/500px-Chessboard480.svg.png 2x" data-file-width="480" data-file-height="480" /></span></span><div style="top:52px;left:0px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="a6 three"><img alt="a6 three" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chess_x3t45.svg/40px-Chess_x3t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Chess_x3t45.svg/60px-Chess_x3t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:52px;left:52px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="c6 seven"><img alt="c6 seven" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/40px-Chess_x7t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/60px-Chess_x7t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:78px;left:78px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="d5 seven"><img alt="d5 seven" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/40px-Chess_x7t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/60px-Chess_x7t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:104px;left:26px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="b4 white knight"><img alt="b4 white knight" src="//upload.wikimedia.org/wikipedia/commons/thumb/7/70/Chess_nlt45.svg/40px-Chess_nlt45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/7/70/Chess_nlt45.svg/60px-Chess_nlt45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:130px;left:78px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="d3 seven"><img alt="d3 seven" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/40px-Chess_x7t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Chess_x7t45.svg/60px-Chess_x7t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:156px;left:0px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="a2 two"><img alt="a2 two" src="//upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Chess_x2t45.svg/40px-Chess_x2t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Chess_x2t45.svg/60px-Chess_x2t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div><div style="top:156px;left:52px"><span class="mw-valign-top notpageimage" typeof="mw:File"><span title="c2 five"><img alt="c2 five" src="//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Chess_x5t45.svg/40px-Chess_x5t45.svg.png" decoding="async" width="26" height="26" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Chess_x5t45.svg/60px-Chess_x5t45.svg.png 2x" data-file-width="45" data-file-height="45" /></span></span></div></div></td><td style="width:18px;height:26px">8</td></tr><tr><td style="height:26px">7</td><td style="height:26px">7</td></tr><tr><td style="height:26px">6</td><td style="height:26px">6</td></tr><tr><td style="height:26px">5</td><td style="height:26px">5</td></tr><tr><td style="height:26px">4</td><td style="height:26px">4</td></tr><tr><td style="height:26px">3</td><td style="height:26px">3</td></tr><tr><td style="height:26px">2</td><td style="height:26px">2</td></tr><tr><td style="height:26px">1</td><td style="height:26px">1</td></tr><tr><td></td><td style="height:18px;width:26px">a</td><td style="height:18px;width:26px">b</td><td style="height:18px;width:26px">c</td><td style="height:18px;width:26px">d</td><td style="height:18px;width:26px">e</td><td style="height:18px;width:26px">f</td><td style="height:18px;width:26px">g</td><td style="height:18px;width:26px">h</td><td></td></tr></tbody></table><div class="thumbcaption">A graphical representation of Warnsdorf's Rule. Each square contains an integer giving the number of moves that the knight could make from that square. In this case, the rule tells us to move to the square with the smallest integer in it, namely 2.
+</div></div></div><style data-mw-deduplicate="TemplateStyles:r1276579313">.mw-parser-output .chessboard table{font-size:88%;border:1px #c8ccd1 solid;padding:0;margin:auto}.mw-parser-output .chessboard table tr{vertical-align:middle}.mw-parser-output .chessboard table td{padding:0;vertical-align:inherit;text-align:center}.mw-parser-output .chessboard table td[rowspan]{text-align:unset}.mw-parser-output .chessboard .chess-pieces div:not(.pcs-image-wrapper){position:absolute;z-index:3}</style>
+<figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/wiki/File:Knight%27s_Tour_of_130x130_Square_Board.png" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Knight%27s_Tour_of_130x130_Square_Board.png/250px-Knight%27s_Tour_of_130x130_Square_Board.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Knight%27s_Tour_of_130x130_Square_Board.png/500px-Knight%27s_Tour_of_130x130_Square_Board.png 2x" data-file-width="2345" data-file-height="2345" /></a><figcaption>A very large (130 × 130) square open knight's tour created using Warnsdorf's Rule</figcaption></figure>
+<p>Warnsdorf's rule is a <a href="/wiki/Heuristic" title="Heuristic">heuristic</a> for finding a single knight's tour. The knight is moved so that it always proceeds to the square from which the knight will have the <i>fewest</i> onward moves. When calculating the number of onward moves for each candidate square, we do not count moves that revisit any square already visited. It is possible to have two or more choices for which the number of onward moves is equal; there are various methods for breaking such ties, including one devised by Pohl<sup id="cite&#95;ref-pohl&#95;21-0" class="reference"><a href="#cite_note-pohl-21"><span class="cite-bracket">&#91;</span>21<span class="cite-bracket">&#93;</span></a></sup> and another by Squirrel and Cull.<sup id="cite&#95;ref-22" class="reference"><a href="#cite_note-22"><span class="cite-bracket">&#91;</span>22<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>This rule may also more generally be applied to any graph. In graph-theoretic terms, each move is made to the adjacent vertex with the least <a href="/wiki/Degree_(graph_theory)" title="Degree (graph theory)">degree</a>.<sup id="cite&#95;ref-Van&#95;Horn&#95;et.&#95;al&#95;23-0" class="reference"><a href="#cite_note-Van_Horn_et._al-23"><span class="cite-bracket">&#91;</span>23<span class="cite-bracket">&#93;</span></a></sup> Although the <a href="/wiki/Hamiltonian_path_problem" title="Hamiltonian path problem">Hamiltonian path problem</a> is <a href="/wiki/NP-hardness" title="NP-hardness">NP-hard</a> in general, on many graphs that occur in practice this heuristic is able to successfully locate a solution in <a href="/wiki/Linear_time" class="mw-redirect" title="Linear time">linear time</a>.<sup id="cite&#95;ref-pohl&#95;21-1" class="reference"><a href="#cite_note-pohl-21"><span class="cite-bracket">&#91;</span>21<span class="cite-bracket">&#93;</span></a></sup> The knight's tour is such a special case.<sup id="cite&#95;ref-alwan-waters&#95;24-0" class="reference"><a href="#cite_note-alwan-waters-24"><span class="cite-bracket">&#91;</span>24<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The <a href="/wiki/Heuristic" title="Heuristic">heuristic</a> was first described in "Des Rösselsprungs einfachste und allgemeinste Lösung" by H. C. von Warnsdorf in 1823.<sup id="cite&#95;ref-alwan-waters&#95;24-1" class="reference"><a href="#cite_note-alwan-waters-24"><span class="cite-bracket">&#91;</span>24<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>A computer program that finds a knight's tour for any starting position using Warnsdorf's rule was written by Gordon Horsington and published in 1984 in the book <i>Century/Acorn User Book of Computer Puzzles</i>.<sup id="cite&#95;ref-25" class="reference"><a href="#cite_note-25"><span class="cite-bracket">&#91;</span>25<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Neural_network_solutions">Neural network solutions</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=9" title="Edit section: Neural network solutions"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Knight%27s_Tour_24x24.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Knight%27s_Tour_24x24.svg/250px-Knight%27s_Tour_24x24.svg.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Knight%27s_Tour_24x24.svg/500px-Knight%27s_Tour_24x24.svg.png 2x" data-file-width="240" data-file-height="240" /></a><figcaption>Closed knight's tour on a <span class="nowrap">24 × 24</span> board solved by a neural network</figcaption></figure>
+<p>The knight's tour problem also lends itself to being solved by a <a href="/wiki/Artificial_neural_network" class="mw-redirect" title="Artificial neural network">neural network</a> implementation.<sup id="cite&#95;ref-26" class="reference"><a href="#cite_note-26"><span class="cite-bracket">&#91;</span>26<span class="cite-bracket">&#93;</span></a></sup> The network is set up such that every legal knight's move is represented by a <a href="/wiki/Artificial_neuron" title="Artificial neuron">neuron</a>, and each neuron is initialized randomly to be either "active" or "inactive" (output of 1 or 0), with 1 implying that the neuron is part of the solution. Each neuron also has a state function (described below) which is initialized to 0. 
+</p><p>When the network is allowed to run, each neuron can change its state and output based on the states and outputs of its neighbors (those exactly one knight's move away) according to the following transition rules:
+</p>
+<dl><dd><dl><dd><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle U_{t+1}(N_{i,j})=U_{t}(N_{i,j})+2-\sum _{N\in G(N_{i,j})}V_{t}(N)}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <msub>
+          <mi>U</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>t</mi>
+            <mo>+</mo>
+            <mn>1</mn>
+          </mrow>
+        </msub>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+        <mo>=</mo>
+        <msub>
+          <mi>U</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>t</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+        <mo>+</mo>
+        <mn>2</mn>
+        <mo>&#x2212;<!-- − --></mo>
+        <munder>
+          <mo>&#x2211;<!-- ∑ --></mo>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>N</mi>
+            <mo>&#x2208;<!-- ∈ --></mo>
+            <mi>G</mi>
+            <mo stretchy="false">(</mo>
+            <msub>
+              <mi>N</mi>
+              <mrow class="MJX-TeXAtom-ORD">
+                <mi>i</mi>
+                <mo>,</mo>
+                <mi>j</mi>
+              </mrow>
+            </msub>
+            <mo stretchy="false">)</mo>
+          </mrow>
+        </munder>
+        <msub>
+          <mi>V</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>t</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">(</mo>
+        <mi>N</mi>
+        <mo stretchy="false">)</mo>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle U_{t+1}(N_{i,j})=U_{t}(N_{i,j})+2-\sum _{N\in G(N_{i,j})}V_{t}(N)}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/09152a84b0cb9db0b0ca5870ef379e1dc5d765d0" class="mwe-math-fallback-image-display mw-invert skin-invert" aria-hidden="true" style="vertical-align: -3.671ex; width:42.523ex; height:6.176ex;" alt="{\displaystyle U_{t+1}(N_{i,j})=U_{t}(N_{i,j})+2-\sum _{N\in G(N_{i,j})}V_{t}(N)}"></span></dd></dl></dd></dl>
+<dl><dd><dl><dd><span class="mwe-math-element mwe-math-element-block"><span class="mwe-math-mathml-display mwe-math-mathml-a11y" style="display: none;"><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle V_{t+1}(N_{i,j})=\left\{{\begin{array}{ll}1&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&gt;3\\0&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&lt;0\\V_{t}(N_{i,j})&amp;{\mbox{otherwise}},\end{array}}\right.}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <msub>
+          <mi>V</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>t</mi>
+            <mo>+</mo>
+            <mn>1</mn>
+          </mrow>
+        </msub>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+        <mo>=</mo>
+        <mrow>
+          <mo>{</mo>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mtable columnalign="left left" rowspacing="4pt" columnspacing="1em">
+              <mtr>
+                <mtd>
+                  <mn>1</mn>
+                </mtd>
+                <mtd>
+                  <mrow class="MJX-TeXAtom-ORD">
+                    <mstyle displaystyle="false" scriptlevel="0">
+                      <mtext>if</mtext>
+                    </mstyle>
+                  </mrow>
+                  <mspace width="thinmathspace" />
+                  <mspace width="thinmathspace" />
+                  <msub>
+                    <mi>U</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>t</mi>
+                      <mo>+</mo>
+                      <mn>1</mn>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">(</mo>
+                  <msub>
+                    <mi>N</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>i</mi>
+                      <mo>,</mo>
+                      <mi>j</mi>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">)</mo>
+                  <mo>&gt;</mo>
+                  <mn>3</mn>
+                </mtd>
+              </mtr>
+              <mtr>
+                <mtd>
+                  <mn>0</mn>
+                </mtd>
+                <mtd>
+                  <mrow class="MJX-TeXAtom-ORD">
+                    <mstyle displaystyle="false" scriptlevel="0">
+                      <mtext>if</mtext>
+                    </mstyle>
+                  </mrow>
+                  <mspace width="thinmathspace" />
+                  <mspace width="thinmathspace" />
+                  <msub>
+                    <mi>U</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>t</mi>
+                      <mo>+</mo>
+                      <mn>1</mn>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">(</mo>
+                  <msub>
+                    <mi>N</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>i</mi>
+                      <mo>,</mo>
+                      <mi>j</mi>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">)</mo>
+                  <mo>&lt;</mo>
+                  <mn>0</mn>
+                </mtd>
+              </mtr>
+              <mtr>
+                <mtd>
+                  <msub>
+                    <mi>V</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>t</mi>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">(</mo>
+                  <msub>
+                    <mi>N</mi>
+                    <mrow class="MJX-TeXAtom-ORD">
+                      <mi>i</mi>
+                      <mo>,</mo>
+                      <mi>j</mi>
+                    </mrow>
+                  </msub>
+                  <mo stretchy="false">)</mo>
+                </mtd>
+                <mtd>
+                  <mrow class="MJX-TeXAtom-ORD">
+                    <mstyle displaystyle="false" scriptlevel="0">
+                      <mtext>otherwise</mtext>
+                    </mstyle>
+                  </mrow>
+                  <mo>,</mo>
+                </mtd>
+              </mtr>
+            </mtable>
+          </mrow>
+          <mo fence="true" stretchy="true" symmetric="true"></mo>
+        </mrow>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle V_{t+1}(N_{i,j})=\left\{{\begin{array}{ll}1&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&gt;3\\0&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&lt;0\\V_{t}(N_{i,j})&amp;{\mbox{otherwise}},\end{array}}\right.}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/78784344f73d0c7e3d3d00aa54cca98b9180ca38" class="mwe-math-fallback-image-display mw-invert skin-invert" aria-hidden="true" style="vertical-align: -4.338ex; width:42.439ex; height:9.843ex;" alt="{\displaystyle V_{t+1}(N_{i,j})=\left\{{\begin{array}{ll}1&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&gt;3\\0&amp;{\mbox{if}}\,\,U_{t+1}(N_{i,j})&lt;0\\V_{t}(N_{i,j})&amp;{\mbox{otherwise}},\end{array}}\right.}"></span></dd></dl></dd></dl>
+<p>where <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle t}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>t</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle t}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/65658b7b223af9e1acc877d848888ecdb4466560" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:0.84ex; height:2.009ex;" alt="{\displaystyle t}"></span> represents discrete intervals of time, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle U(N_{i,j})}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>U</mi>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle U(N_{i,j})}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/bde30af6b4d1a34dff8d3b80c497cd86a162a0de" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -1.005ex; width:7.393ex; height:3.009ex;" alt="{\displaystyle U(N_{i,j})}"></span> is the state of the neuron connecting square <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle i}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>i</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle i}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/add78d8608ad86e54951b8c8bd6c8d8416533d20" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:0.802ex; height:2.176ex;" alt="{\displaystyle i}"></span> to square <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle j}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>j</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle j}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/2f461e54f5c093e92a55547b9764291390f0b5d0" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.671ex; margin-left: -0.027ex; width:0.985ex; height:2.509ex;" alt="{\displaystyle j}"></span>, <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle V(N_{i,j})}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>V</mi>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle V(N_{i,j})}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/65215100372a282db0683810a006af7ee65961b2" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -1.005ex; width:7.397ex; height:3.009ex;" alt="{\displaystyle V(N_{i,j})}"></span> is the output of the neuron from <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle i}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>i</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle i}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/add78d8608ad86e54951b8c8bd6c8d8416533d20" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:0.802ex; height:2.176ex;" alt="{\displaystyle i}"></span> to <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle j}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>j</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle j}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/2f461e54f5c093e92a55547b9764291390f0b5d0" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.671ex; margin-left: -0.027ex; width:0.985ex; height:2.509ex;" alt="{\displaystyle j}"></span>, and <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle G(N_{i,j})}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>G</mi>
+        <mo stretchy="false">(</mo>
+        <msub>
+          <mi>N</mi>
+          <mrow class="MJX-TeXAtom-ORD">
+            <mi>i</mi>
+            <mo>,</mo>
+            <mi>j</mi>
+          </mrow>
+        </msub>
+        <mo stretchy="false">)</mo>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle G(N_{i,j})}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/ec6dae66da668a7b804f6e86a51530d24170e613" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -1.005ex; width:7.437ex; height:3.009ex;" alt="{\displaystyle G(N_{i,j})}"></span> is the set of neighbors of the neuron.
+</p><p>Although divergent cases are possible, the network should eventually converge, which occurs when no neuron changes its state from time <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle t}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>t</mi>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle t}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/65658b7b223af9e1acc877d848888ecdb4466560" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.338ex; width:0.84ex; height:2.009ex;" alt="{\displaystyle t}"></span> to <span class="mwe-math-element mwe-math-element-inline"><span class="mwe-math-mathml-inline mwe-math-mathml-a11y" style="display: none;"><math xmlns="http://www.w3.org/1998/Math/MathML"  alttext="{\displaystyle t+1}">
+  <semantics>
+    <mrow class="MJX-TeXAtom-ORD">
+      <mstyle displaystyle="true" scriptlevel="0">
+        <mi>t</mi>
+        <mo>+</mo>
+        <mn>1</mn>
+      </mstyle>
+    </mrow>
+    <annotation encoding="application/x-tex">{\displaystyle t+1}</annotation>
+  </semantics>
+</math></span><img src="https://wikimedia.org/api/rest_v1/media/math/render/svg/ab2785d8415d6902b0c93efe1419c4bc3ce4643d" class="mwe-math-fallback-image-inline mw-invert skin-invert" aria-hidden="true" style="vertical-align: -0.505ex; width:4.842ex; height:2.343ex;" alt="{\displaystyle t+1}"></span>. When the network converges, either the network encodes a knight's tour or a series of two or more independent circuits within the same board.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=10" title="Edit section: See also"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li><a href="/wiki/Abu_Bakr_bin_Yahya_al-Suli" title="Abu Bakr bin Yahya al-Suli">Abu Bakr bin Yahya al-Suli</a></li>
+<li><a href="/wiki/Eight_queens_puzzle" title="Eight queens puzzle">Eight queens puzzle</a></li>
+<li><a href="/wiki/George_Koltanowski" title="George Koltanowski">George Koltanowski</a></li>
+<li><a href="/wiki/Longest_uncrossed_knight%27s_path" title="Longest uncrossed knight&#39;s path">Longest uncrossed knight's path</a></li>
+<li><a href="/wiki/Self-avoiding_walk" title="Self-avoiding walk">Self-avoiding walk</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Notes">Notes</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=11" title="Edit section: Notes"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<style data-mw-deduplicate="TemplateStyles:r1327269900">.mw-parser-output .reflist-columns-2{column-width:30em}.mw-parser-output .reflist-columns-3{column-width:25em}body.skin-vector-2022 .mw-parser-output .reflist-columns-2{column-width:27em}body.skin-vector-2022 .mw-parser-output .reflist-columns-3{column-width:22.5em}.mw-parser-output .references[data-mw-group=upper-alpha]{list-style-type:upper-alpha}.mw-parser-output .references[data-mw-group=upper-roman]{list-style-type:upper-roman}.mw-parser-output .references[data-mw-group=lower-alpha]{list-style-type:lower-alpha}.mw-parser-output .references[data-mw-group=lower-greek]{list-style-type:lower-greek}.mw-parser-output .references[data-mw-group=lower-roman]{list-style-type:lower-roman}.mw-parser-output div.reflist-liststyle-upper-alpha .references{list-style-type:upper-alpha}.mw-parser-output div.reflist-liststyle-upper-roman .references{list-style-type:upper-roman}.mw-parser-output div.reflist-liststyle-lower-alpha .references{list-style-type:lower-alpha}.mw-parser-output div.reflist-liststyle-lower-greek .references{list-style-type:lower-greek}.mw-parser-output div.reflist-liststyle-lower-roman .references{list-style-type:lower-roman}</style><div class="mw-references-wrap mw-references-columns" style="column-width: calc( 0.9 * 30em );"><ol class="references">
+<li id="cite&#95;note-1"><span class="mw-cite-backlink"><b><a href="#cite_ref-1">^</a></b></span> <span class="reference-text"><style data-mw-deduplicate="TemplateStyles:r1333433106">.mw-parser-output cite.citation{font-style:inherit;word-wrap:break-word}.mw-parser-output .citation q{quotes:"\"""\"""'""'"}.mw-parser-output .citation:target{background-color:rgba(0,127,255,0.133)}.mw-parser-output .id-lock-free.id-lock-free a{background:url("//upload.wikimedia.org/wikipedia/commons/6/65/Lock-green.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-limited.id-lock-limited a,.mw-parser-output .id-lock-registration.id-lock-registration a{background:url("//upload.wikimedia.org/wikipedia/commons/d/d6/Lock-gray-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .id-lock-subscription.id-lock-subscription a{background:url("//upload.wikimedia.org/wikipedia/commons/a/aa/Lock-red-alt-2.svg")right 0.1em center/9px no-repeat}.mw-parser-output .cs1-ws-icon a{background:url("//upload.wikimedia.org/wikipedia/commons/4/4c/Wikisource-logo.svg")right 0.1em center/12px no-repeat}body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-free a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-limited a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-registration a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .id-lock-subscription a,body:not(.skin-timeless):not(.skin-minerva) .mw-parser-output .cs1-ws-icon a{background-size:contain;padding:0 1em 0 0}.mw-parser-output .cs1-code{color:inherit;background:inherit;border:none;padding:inherit}.mw-parser-output .cs1-hidden-error{display:none;color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-visible-error{color:var(--color-error,#bf3c2c)}.mw-parser-output .cs1-maint{display:none;color:#085;margin-left:0.3em}.mw-parser-output .cs1-kern-left{padding-left:0.2em}.mw-parser-output .cs1-kern-right{padding-right:0.2em}.mw-parser-output .citation .mw-selflink{font-weight:inherit}@media screen{.mw-parser-output .cs1-format{font-size:95%}html.skin-theme-clientpref-night .mw-parser-output .cs1-maint{color:#18911f}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .cs1-maint{color:#18911f}}</style><cite id="CITEREFBrown2017" class="citation thesis cs1">Brown, Alfred James (2017). <a rel="nofollow" class="external text" href="https://scholarworks.sjsu.edu/etd_theses/4836/"><i>Knight's Tours and Zeta Functions</i></a> (MS thesis). San José State University. p.&#160;3. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://doi.org/10.31979%2Fetd.e7ra-46ny">10.31979/etd.e7ra-46ny</a></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adissertation&amp;rft.title=Knight%27s+Tours+and+Zeta+Functions&amp;rft.inst=San+Jos%C3%A9+State+University&amp;rft.date=2017&amp;rft&#95;id=info%3Adoi%2F10.31979%2Fetd.e7ra-46ny&amp;rft.aulast=Brown&amp;rft.aufirst=Alfred+James&amp;rft&#95;id=https%3A%2F%2Fscholarworks.sjsu.edu%2Fetd&#95;theses%2F4836%2F&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-2"><span class="mw-cite-backlink"><b><a href="#cite_ref-2">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFHooperWhyld1996" class="citation book cs1"><a href="/wiki/David_Vincent_Hooper" title="David Vincent Hooper">Hooper, David</a>; <a href="/wiki/Kenneth_Whyld" class="mw-redirect" title="Kenneth Whyld">Whyld, Kenneth</a> (1996) [First pub. 1992]. "knight's tour". <a href="/wiki/The_Oxford_Companion_to_Chess" title="The Oxford Companion to Chess"><i>The Oxford Companion to Chess</i></a> (2nd&#160;ed.). <a href="/wiki/Oxford_University_Press" title="Oxford University Press">Oxford University Press</a>. p.&#160;204. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/0-19-280049-3" title="Special:BookSources/0-19-280049-3"><bdi>0-19-280049-3</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=bookitem&amp;rft.atitle=knight%27s+tour&amp;rft.btitle=The+Oxford+Companion+to+Chess&amp;rft.pages=204&amp;rft.edition=2nd&amp;rft.pub=Oxford+University+Press&amp;rft.date=1996&amp;rft.isbn=0-19-280049-3&amp;rft.aulast=Hooper&amp;rft.aufirst=David&amp;rft.au=Whyld%2C+Kenneth&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-3"><span class="mw-cite-backlink"><b><a href="#cite_ref-3">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFDeitelDeitel2003" class="citation book cs1">Deitel, H. M.; Deitel, P. J. (2003). <span class="id-lock-registration" title="Free registration required"><a rel="nofollow" class="external text" href="https://archive.org/details/javahowtoprogram00deit_1/page/326"><i>Java How To Program Fifth Edition</i></a></span> (5th&#160;ed.). <a href="/wiki/Prentice_Hall" title="Prentice Hall">Prentice Hall</a>. pp.&#160;<a rel="nofollow" class="external text" href="https://archive.org/details/javahowtoprogram00deit_1/page/326">326–328</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0131016217" title="Special:BookSources/978-0131016217"><bdi>978-0131016217</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Java+How+To+Program+Fifth+Edition.&amp;rft.pages=326-328&amp;rft.edition=5th&amp;rft.pub=Prentice+Hall&amp;rft.date=2003&amp;rft.isbn=978-0131016217&amp;rft.aulast=Deitel&amp;rft.aufirst=H.+M.&amp;rft.au=Deitel%2C+P.+J.&amp;rft&#95;id=https%3A%2F%2Farchive.org%2Fdetails%2Fjavahowtoprogram00deit&#95;1%2Fpage%2F326&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-Conrad1994-4"><span class="mw-cite-backlink">^ <a href="#cite_ref-Conrad1994_4-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Conrad1994_4-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFConradHindrichsMorsyWegener1994" class="citation journal cs1">Conrad, A.; Hindrichs, T.; Morsy, H. &amp; Wegener, I. (1994). <a rel="nofollow" class="external text" href="https://doi.org/10.1016%2F0166-218X%2892%2900170-Q">"Solution of the Knight's Hamiltonian Path Problem on Chessboards"</a>. <i>Discrete Applied Mathematics</i>. <b>50</b> (2): <span class="nowrap">125–</span>134. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://doi.org/10.1016%2F0166-218X%2892%2900170-Q">10.1016/0166-218X(92)00170-Q</a></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Discrete+Applied+Mathematics&amp;rft.atitle=Solution+of+the+Knight%27s+Hamiltonian+Path+Problem+on+Chessboards&amp;rft.volume=50&amp;rft.issue=2&amp;rft.pages=125-134&amp;rft.date=1994&amp;rft&#95;id=info%3Adoi%2F10.1016%2F0166-218X%2892%2900170-Q&amp;rft.aulast=Conrad&amp;rft.aufirst=A.&amp;rft.au=Hindrichs%2C+T.&amp;rft.au=Morsy%2C+H.&amp;rft.au=Wegener%2C+I.&amp;rft&#95;id=https%3A%2F%2Fdoi.org%2F10.1016%252F0166-218X%252892%252900170-Q&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-5"><span class="mw-cite-backlink"><b><a href="#cite_ref-5">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFStandage2002" class="citation book cs1">Standage, Tom (2002). <span class="id-lock-registration" title="Free registration required"><a rel="nofollow" class="external text" href="https://archive.org/details/turklifetimesoff00stan/page/30"><i>The Turk: the life and times of the famous eighteenth-century chess-playing machine</i></a></span>. <a href="/wiki/Walker_%26_Co." class="mw-redirect" title="Walker &amp; Co.">Walker &amp; Co.</a> pp.&#160;<a rel="nofollow" class="external text" href="https://archive.org/details/turklifetimesoff00stan/page/30">30–31</a>. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/0-8027-1391-2" title="Special:BookSources/0-8027-1391-2"><bdi>0-8027-1391-2</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=The+Turk%3A+the+life+and+times+of+the+famous+eighteenth-century+chess-playing+machine.&amp;rft.pages=30-31&amp;rft.pub=Walker+%26+Co.&amp;rft.date=2002&amp;rft.isbn=0-8027-1391-2&amp;rft.aulast=Standage&amp;rft.aufirst=Tom&amp;rft&#95;id=https%3A%2F%2Farchive.org%2Fdetails%2Fturklifetimesoff00stan%2Fpage%2F30&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-6"><span class="mw-cite-backlink"><b><a href="#cite_ref-6">^</a></b></span> <span class="reference-text">
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFSatyadev,&#95;Chaudhary" class="citation book cs1">Satyadev, Chaudhary. <a href="/wiki/Rudrata#Kavyalankara" title="Rudrata"><i>Kavyalankara of Rudrata (Sanskrit text, with Hindi translation);</i></a>. Delhitraversal: Parimal Sanskrit Series No. 30.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Kavyalankara+of+Rudrata+%28Sanskrit+text%2C+with+Hindi+translation%29%3B&amp;rft.place=Delhitraversal&amp;rft.pub=Parimal+Sanskrit+Series+No.+30&amp;rft.au=Satyadev%2C+Chaudhary&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-7"><span class="mw-cite-backlink"><b><a href="#cite_ref-7">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite class="citation web cs1"><a rel="nofollow" class="external text" href="https://www.iiitb.ac.in/CSL/projects/paduka/paduka.html">"Indian Institute of Information Technology, Bangalore"</a>. <i>www.iiitb.ac.in</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2019-10-11</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=www.iiitb.ac.in&amp;rft.atitle=Indian+Institute+of+Information+Technology%2C+Bangalore&amp;rft&#95;id=https%3A%2F%2Fwww.iiitb.ac.in%2FCSL%2Fprojects%2Fpaduka%2Fpaduka.html&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-8"><span class="mw-cite-backlink"><b><a href="#cite_ref-8">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFBridge-india2011" class="citation web cs1">Bridge-india (2011-08-05). <a rel="nofollow" class="external text" href="http://bridge-india.blogspot.com/2011/08/paduka-sahasram-by-vedanta-desika.html">"Bridge-India: Paduka Sahasram by Vedanta Desika"</a>. <i>Bridge-India</i><span class="reference-accessdate">. Retrieved <span class="nowrap">2019-10-16</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=Bridge-India&amp;rft.atitle=Bridge-India%3A+Paduka+Sahasram+by+Vedanta+Desika&amp;rft.date=2011-08-05&amp;rft.au=Bridge-india&amp;rft&#95;id=http%3A%2F%2Fbridge-india.blogspot.com%2F2011%2F08%2Fpaduka-sahasram-by-vedanta-desika.html&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-9"><span class="mw-cite-backlink"><b><a href="#cite_ref-9">^</a></b></span> <span class="reference-text"><a href="/wiki/A_History_of_Chess" title="A History of Chess">A History of Chess</a> by Murray</span>
+</li>
+<li id="cite&#95;note-10"><span class="mw-cite-backlink"><b><a href="#cite_ref-10">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite class="citation web cs1"><a rel="nofollow" class="external text" href="http://mathworld.wolfram.com/news/2003-08-06/magictours/">"MathWorld News: There Are No Magic Knight's Tours on the Chessboard"</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=MathWorld+News%3A+There+Are+No+Magic+Knight%27s+Tours+on+the+Chessboard&amp;rft&#95;id=http%3A%2F%2Fmathworld.wolfram.com%2Fnews%2F2003-08-06%2Fmagictours%2F&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-11"><span class="mw-cite-backlink"><b><a href="#cite_ref-11">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFAllen&#95;J.&#95;Schwenk1991" class="citation journal cs1">Allen J. Schwenk (1991). <a rel="nofollow" class="external text" href="https://web.archive.org/web/20190526154119/https://pdfs.semanticscholar.org/c3f5/e69e771771de1be50a8a8bf2561804026d69.pdf">"Which Rectangular Chessboards Have a Knight's Tour?"</a> <span class="cs1-format">(PDF)</span>. <i>Mathematics Magazine</i>. <b>64</b> (5): <span class="nowrap">325–</span>332. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1080%2F0025570X.1991.11977627">10.1080/0025570X.1991.11977627</a>. <a href="/wiki/S2CID_(identifier)" class="mw-redirect" title="S2CID (identifier)">S2CID</a>&#160;<a rel="nofollow" class="external text" href="https://api.semanticscholar.org/CorpusID:28726833">28726833</a>. Archived from <a rel="nofollow" class="external text" href="https://pdfs.semanticscholar.org/c3f5/e69e771771de1be50a8a8bf2561804026d69.pdf">the original</a> <span class="cs1-format">(PDF)</span> on 2019-05-26.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Mathematics+Magazine&amp;rft.atitle=Which+Rectangular+Chessboards+Have+a+Knight%27s+Tour%3F&amp;rft.volume=64&amp;rft.issue=5&amp;rft.pages=325-332&amp;rft.date=1991&amp;rft&#95;id=info%3Adoi%2F10.1080%2F0025570X.1991.11977627&amp;rft&#95;id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A28726833%23id-name%3DS2CID&amp;rft.au=Allen+J.+Schwenk&amp;rft&#95;id=https%3A%2F%2Fpdfs.semanticscholar.org%2Fc3f5%2Fe69e771771de1be50a8a8bf2561804026d69.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-Cull1978-12"><span class="mw-cite-backlink">^ <a href="#cite_ref-Cull1978_12-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Cull1978_12-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFCullDe&#95;Curtins,&#95;J.1978" class="citation journal cs1">Cull, P.; De Curtins, J. (1978). <a rel="nofollow" class="external text" href="https://www.fq.math.ca/Scanned/16-3/cull.pdf">"Knight's Tour Revisited"</a> <span class="cs1-format">(PDF)</span>. <i>Fibonacci Quarterly</i>. <b>16</b> (3): <span class="nowrap">276–</span>285. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1080%2F00150517.1978.12430328">10.1080/00150517.1978.12430328</a>. <a rel="nofollow" class="external text" href="https://ghostarchive.org/archive/20221009/https://www.fq.math.ca/Scanned/16-3/cull.pdf">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2022-10-09.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Fibonacci+Quarterly&amp;rft.atitle=Knight%27s+Tour+Revisited&amp;rft.volume=16&amp;rft.issue=3&amp;rft.pages=276-285&amp;rft.date=1978&amp;rft&#95;id=info%3Adoi%2F10.1080%2F00150517.1978.12430328&amp;rft.aulast=Cull&amp;rft.aufirst=P.&amp;rft.au=De+Curtins%2C+J.&amp;rft&#95;id=https%3A%2F%2Fwww.fq.math.ca%2FScanned%2F16-3%2Fcull.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-13"><span class="mw-cite-backlink"><b><a href="#cite_ref-13">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite class="citation web cs1"><a rel="nofollow" class="external text" href="https://www.mayhematics.com/t/oa.htm">"Knight's Tours on 3 by N Boards"</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Knight%27s+Tours+on+3+by+N+Boards&amp;rft&#95;id=https%3A%2F%2Fwww.mayhematics.com%2Ft%2Foa.htm&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-14"><span class="mw-cite-backlink"><b><a href="#cite_ref-14">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite class="citation web cs1"><a rel="nofollow" class="external text" href="https://www.mayhematics.com/t/oc.htm">"Knight's Tours on 4 by N Boards"</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=unknown&amp;rft.btitle=Knight%27s+Tours+on+4+by+N+Boards&amp;rft&#95;id=https%3A%2F%2Fwww.mayhematics.com%2Ft%2Foc.htm&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-lw96-15"><span class="mw-cite-backlink">^ <a href="#cite_ref-lw96_15-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-lw96_15-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFLöbbingWegener1996" class="citation journal cs1">Löbbing, Martin; Wegener, Ingo (1996). "The number of knight's tours equals 33,439,123,484,294—counting with binary decision diagrams". <i>Electronic Journal of Combinatorics</i>. <b>3</b> (1). Research Paper 5. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.37236%2F1229">10.37236/1229</a>. <a href="/wiki/MR_(identifier)" class="mw-redirect" title="MR (identifier)">MR</a>&#160;<a rel="nofollow" class="external text" href="https://mathscinet.ams.org/mathscinet-getitem?mr=1368332">1368332</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Electronic+Journal+of+Combinatorics&amp;rft.atitle=The+number+of+knight%27s+tours+equals+33%2C439%2C123%2C484%2C294%E2%80%94counting+with+binary+decision+diagrams&amp;rft.volume=3&amp;rft.issue=1&amp;rft.pages=Research+Paper+5&amp;rft.date=1996&amp;rft&#95;id=info%3Adoi%2F10.37236%2F1229&amp;rft&#95;id=https%3A%2F%2Fmathscinet.ams.org%2Fmathscinet-getitem%3Fmr%3D1368332%23id-name%3DMR&amp;rft.aulast=L%C3%B6bbing&amp;rft.aufirst=Martin&amp;rft.au=Wegener%2C+Ingo&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span> See attached comment by Brendan McKay, Feb 18, 1997, for the corrected count.</span>
+</li>
+<li id="cite&#95;note-16"><span class="mw-cite-backlink"><b><a href="#cite_ref-16">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFBrendan&#95;McKay1997" class="citation journal cs1"><a href="/wiki/Brendan_McKay_(mathematician)" title="Brendan McKay (mathematician)">Brendan McKay</a> (1997). <a rel="nofollow" class="external text" href="https://web.archive.org/web/20130928001649/http://www.combinatorics.org/ojs/index.php/eljc/article/downloadSuppFile/v3i1r5/mckay">"Knight's Tours on an <span class="nowrap">8 × 8</span> Chessboard"</a>. <i>Technical Report TR-CS-97-03</i>. Department of Computer Science, Australian National University. Archived from <a rel="nofollow" class="external text" href="http://www.combinatorics.org/ojs/index.php/eljc/article/downloadSuppFile/v3i1r5/mckay">the original</a> on 2013-09-28<span class="reference-accessdate">. Retrieved <span class="nowrap">2013-09-22</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Technical+Report+TR-CS-97-03&amp;rft.atitle=Knight%27s+Tours+on+an+%3Cspan+class%3D%22nowrap%22%3E8+%C3%97+8%3C%2Fspan%3E+Chessboard&amp;rft.date=1997&amp;rft.au=Brendan+McKay&amp;rft&#95;id=http%3A%2F%2Fwww.combinatorics.org%2Fojs%2Findex.php%2Feljc%2Farticle%2FdownloadSuppFile%2Fv3i1r5%2Fmckay&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-17"><span class="mw-cite-backlink"><b><a href="#cite_ref-17">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFWegener,&#95;I.2000" class="citation book cs1">Wegener, I. (2000). <a rel="nofollow" class="external text" href="https://books.google.com/books?id=-DZjVz9E4f8C&amp;dq=532&amp;pg=PA369"><i>Branching Programs and Binary Decision Diagrams</i></a>. Society for Industrial &amp; Applied Mathematics. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0-89871-458-6" title="Special:BookSources/978-0-89871-458-6"><bdi>978-0-89871-458-6</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Branching+Programs+and+Binary+Decision+Diagrams&amp;rft.pub=Society+for+Industrial+%26+Applied+Mathematics&amp;rft.date=2000&amp;rft.isbn=978-0-89871-458-6&amp;rft.au=Wegener%2C+I.&amp;rft&#95;id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3D-DZjVz9E4f8C%26dq%3D532%26pg%3DPA369&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-18"><span class="mw-cite-backlink"><b><a href="#cite_ref-18">^</a></b></span> <span class="reference-text"><span class="citation mathworld" id="Reference-Mathworld-Knight&#95;Graph"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFWeisstein" class="citation web cs1"><a href="/wiki/Eric_W._Weisstein" title="Eric W. Weisstein">Weisstein, Eric W.</a> <a rel="nofollow" class="external text" href="https://mathworld.wolfram.com/KnightGraph.html">"Knight Graph"</a>. <i><a href="/wiki/MathWorld" title="MathWorld">MathWorld</a></i>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=MathWorld&amp;rft.atitle=Knight+Graph&amp;rft.au=Weisstein%2C+Eric+W.&amp;rft&#95;id=https%3A%2F%2Fmathworld.wolfram.com%2FKnightGraph.html&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span></span>
+</li>
+<li id="cite&#95;note-Simon01a-19"><span class="mw-cite-backlink">^ <a href="#cite_ref-Simon01a_19-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-Simon01a_19-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFSimon2013" class="citation cs2">Simon, Dan (2013), <a rel="nofollow" class="external text" href="https://books.google.com/books?id=gwUwIEPqk30C&amp;pg=PA449"><i>Evolutionary Optimization Algorithms</i></a>, John Wiley &amp; Sons, pp.&#160;<span class="nowrap">449–</span>450, <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/9781118659502" title="Special:BookSources/9781118659502"><bdi>9781118659502</bdi></a>, <q>The knight's tour problem is a classic combinatorial optimization problem. ... The cardinality <i>N<sub>x</sub></i> of <i>x</i> (the size of the search space) is over 3.3×10<sup>13</sup> (Löbbing and Wegener, 1995). We would not want to try to solve this problem using brute force, but by using human insight and ingenuity we can solve the knight's tour without much difficulty. We see that the cardinality of a combinatorial optimization problem is not necessarily indicative of its difficulty.</q></cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Evolutionary+Optimization+Algorithms&amp;rft.pages=449-450&amp;rft.pub=John+Wiley+%26+Sons&amp;rft.date=2013&amp;rft.isbn=9781118659502&amp;rft.aulast=Simon&amp;rft.aufirst=Dan&amp;rft&#95;id=https%3A%2F%2Fbooks.google.com%2Fbooks%3Fid%3DgwUwIEPqk30C%26pg%3DPA449&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-20"><span class="mw-cite-backlink"><b><a href="#cite_ref-20">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFParberry1997" class="citation journal cs1">Parberry, Ian (1997). <a rel="nofollow" class="external text" href="https://core.ac.uk/download/pdf/81964499.pdf">"An Efficient Algorithm for the Knight's Tour Problem"</a> <span class="cs1-format">(PDF)</span>. <i>Discrete Applied Mathematics</i>. <b>73</b> (3): <span class="nowrap">251–</span>260. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://doi.org/10.1016%2FS0166-218X%2896%2900010-8">10.1016/S0166-218X(96)00010-8</a></span>. <a rel="nofollow" class="external text" href="https://ghostarchive.org/archive/20221009/https://core.ac.uk/download/pdf/81964499.pdf">Archived</a> <span class="cs1-format">(PDF)</span> from the original on 2022-10-09.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Discrete+Applied+Mathematics&amp;rft.atitle=An+Efficient+Algorithm+for+the+Knight%27s+Tour+Problem&amp;rft.volume=73&amp;rft.issue=3&amp;rft.pages=251-260&amp;rft.date=1997&amp;rft&#95;id=info%3Adoi%2F10.1016%2FS0166-218X%2896%2900010-8&amp;rft.aulast=Parberry&amp;rft.aufirst=Ian&amp;rft&#95;id=https%3A%2F%2Fcore.ac.uk%2Fdownload%2Fpdf%2F81964499.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-pohl-21"><span class="mw-cite-backlink">^ <a href="#cite_ref-pohl_21-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-pohl_21-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFPohl1967" class="citation journal cs1">Pohl, Ira (July 1967). "A method for finding Hamilton paths and Knight's tours". <i>Communications of the ACM</i>. <b>10</b> (7): <span class="nowrap">446–</span>449. <a href="/wiki/CiteSeerX_(identifier)" class="mw-redirect" title="CiteSeerX (identifier)">CiteSeerX</a>&#160;<span class="id-lock-free" title="Freely accessible"><a rel="nofollow" class="external text" href="https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.412.8410">10.1.1.412.8410</a></span>. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1145%2F363427.363463">10.1145/363427.363463</a>. <a href="/wiki/S2CID_(identifier)" class="mw-redirect" title="S2CID (identifier)">S2CID</a>&#160;<a rel="nofollow" class="external text" href="https://api.semanticscholar.org/CorpusID:14100648">14100648</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=Communications+of+the+ACM&amp;rft.atitle=A+method+for+finding+Hamilton+paths+and+Knight%27s+tours&amp;rft.volume=10&amp;rft.issue=7&amp;rft.pages=446-449&amp;rft.date=1967-07&amp;rft&#95;id=https%3A%2F%2Fciteseerx.ist.psu.edu%2Fviewdoc%2Fsummary%3Fdoi%3D10.1.1.412.8410%23id-name%3DCiteSeerX&amp;rft&#95;id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A14100648%23id-name%3DS2CID&amp;rft&#95;id=info%3Adoi%2F10.1145%2F363427.363463&amp;rft.aulast=Pohl&amp;rft.aufirst=Ira&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-22"><span class="mw-cite-backlink"><b><a href="#cite_ref-22">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFSquirrelCull,&#95;P.1996" class="citation web cs1">Squirrel, Douglas; Cull, P. (1996). <a rel="nofollow" class="external text" href="https://github.com/douglassquirrel/warnsdorff/blob/master/5_Squirrel96.pdf?raw=true">"A Warnsdorff-Rule Algorithm for Knight's Tours on Square Boards"</a> <span class="cs1-format">(PDF)</span>. <i><a href="/wiki/GitHub" title="GitHub">GitHub</a></i><span class="reference-accessdate">. Retrieved <span class="nowrap">2011-08-21</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=unknown&amp;rft.jtitle=GitHub&amp;rft.atitle=A+Warnsdorff-Rule+Algorithm+for+Knight%27s+Tours+on+Square+Boards&amp;rft.date=1996&amp;rft.aulast=Squirrel&amp;rft.aufirst=Douglas&amp;rft.au=Cull%2C+P.&amp;rft&#95;id=https%3A%2F%2Fgithub.com%2Fdouglassquirrel%2Fwarnsdorff%2Fblob%2Fmaster%2F5&#95;Squirrel96.pdf%3Fraw%3Dtrue&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-Van&#95;Horn&#95;et.&#95;al-23"><span class="mw-cite-backlink"><b><a href="#cite_ref-Van_Horn_et._al_23-0">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFVan&#95;HornOlij,&#95;RichardSleegers,&#95;JoeriVan&#95;den&#95;Berg,&#95;Daan2018" class="citation conference cs1">Van Horn, Gijs; Olij, Richard; Sleegers, Joeri; Van den Berg, Daan (2018). <a rel="nofollow" class="external text" href="https://pure.uva.nl/ws/files/30312375/_2018_Van_Horn_et_al_A_Predictive_Data_Analytic.pdf"><i>A Predictive Data Analytic for the Hardness of Hamiltonian Cycle Problem Instances</i></a> <span class="cs1-format">(PDF)</span>. DATA ANALYTICS 2018: The Seventh International Conference on Data Analytics. Athens, greece: <a href="/w/index.php?title=Xpert_Publishing_Services&amp;action=edit&amp;redlink=1" class="new" title="Xpert Publishing Services (page does not exist)">XPS</a>. pp.&#160;<span class="nowrap">91–</span>96. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-1-61208-681-1" title="Special:BookSources/978-1-61208-681-1"><bdi>978-1-61208-681-1</bdi></a><span class="reference-accessdate">. Retrieved <span class="nowrap">2018-11-27</span></span>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=conference&amp;rft.btitle=A+Predictive+Data+Analytic+for+the+Hardness+of+Hamiltonian+Cycle+Problem+Instances&amp;rft.place=Athens%2C+greece&amp;rft.pages=91-96&amp;rft.pub=XPS&amp;rft.date=2018&amp;rft.isbn=978-1-61208-681-1&amp;rft.aulast=Van+Horn&amp;rft.aufirst=Gijs&amp;rft.au=Olij%2C+Richard&amp;rft.au=Sleegers%2C+Joeri&amp;rft.au=Van+den+Berg%2C+Daan&amp;rft&#95;id=https%3A%2F%2Fpure.uva.nl%2Fws%2Ffiles%2F30312375%2F&#95;2018&#95;Van&#95;Horn&#95;et&#95;al&#95;A&#95;Predictive&#95;Data&#95;Analytic.pdf&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-alwan-waters-24"><span class="mw-cite-backlink">^ <a href="#cite_ref-alwan-waters_24-0"><sup><i><b>a</b></i></sup></a> <a href="#cite_ref-alwan-waters_24-1"><sup><i><b>b</b></i></sup></a></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFAlwanWaters,&#95;K.1992" class="citation conference cs1">Alwan, Karla; Waters, K. (1992). <i>Finding Re-entrant Knight's Tours on N-by-M Boards</i>. ACM Southeast Regional Conference. New York, New York: <a href="/wiki/Association_for_Computing_Machinery" title="Association for Computing Machinery">ACM</a>. pp.&#160;<span class="nowrap">377–</span>382. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1145%2F503720.503806">10.1145/503720.503806</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=conference&amp;rft.btitle=Finding+Re-entrant+Knight%27s+Tours+on+N-by-M+Boards&amp;rft.place=New+York%2C+New+York&amp;rft.pages=377-382&amp;rft.pub=ACM&amp;rft.date=1992&amp;rft&#95;id=info%3Adoi%2F10.1145%2F503720.503806&amp;rft.aulast=Alwan&amp;rft.aufirst=Karla&amp;rft.au=Waters%2C+K.&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-25"><span class="mw-cite-backlink"><b><a href="#cite_ref-25">^</a></b></span> <span class="reference-text"><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFDally1984" class="citation book cs1">Dally, Simon, ed. (1984). <i>Century/Acorn User Book of Computer Puzzles</i>. Century Communications. <a href="/wiki/ISBN_(identifier)" class="mw-redirect" title="ISBN (identifier)">ISBN</a>&#160;<a href="/wiki/Special:BookSources/978-0712605410" title="Special:BookSources/978-0712605410"><bdi>978-0712605410</bdi></a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&amp;rft.genre=book&amp;rft.btitle=Century%2FAcorn+User+Book+of+Computer+Puzzles&amp;rft.pub=Century+Communications&amp;rft.date=1984&amp;rft.isbn=978-0712605410&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></span>
+</li>
+<li id="cite&#95;note-26"><span class="mw-cite-backlink"><b><a href="#cite_ref-26">^</a></b></span> <span class="reference-text">Y. Takefuji, K. C. Lee. "Neural network computing for knight's tour problems." <i>Neurocomputing</i>, 4(5):249–254, 1992.</span>
+</li>
+</ol></div>
+<div class="mw-heading mw-heading2"><h2 id="External_links">External links</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Knight%27s_tour&amp;action=edit&amp;section=12" title="Edit section: External links"><span>edit</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li><style data-mw-deduplicate="TemplateStyles:r1316373843">@media screen{html.skin-theme-clientpref-night .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .sister-inline-image img[src*="Wiktionary-logo-en-v2.svg"]{filter:invert(1)brightness(55%)contrast(250%)hue-rotate(180deg)}}</style><span class="noviewer sister-inline-image" typeof="mw:File"><a href="/wiki/File:Commons-logo.svg" class="mw-file-description"><img alt="Wikimedia Commons logo" src="//upload.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/20px-Commons-logo.svg.png" decoding="async" width="12" height="16" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/40px-Commons-logo.svg.png 2x" data-file-width="1024" data-file-height="1376" /></a></span> Media related to <a href="https://commons.wikimedia.org/wiki/Category:Knight%27s_Tours" class="extiw" title="commons:Category:Knight&#39;s Tours">Knight's Tours</a> at Wikimedia Commons</li>
+<li><abbr title="On-Line Encyclopedia of Integer Sequences">OEIS</abbr> <a rel="nofollow" class="external text" href="https://oeis.org/A001230">sequence&#x20;A001230&#x20;(Number of undirected closed knight's tours on a 2n X 2n chessboard)</a></li>
+<li><abbr title="On-Line Encyclopedia of Integer Sequences">OEIS</abbr> <a rel="nofollow" class="external text" href="https://oeis.org/A390833">sequence&#x20;A390833&#x20;(Number of undirected Hamiltonian paths on the k X n knight graph)</a></li>
+<li><a rel="nofollow" class="external text" href="https://books.google.com/books?id=w5FZAAAAYAAJ&amp;q=h.+c.+von+warnsdorf">H. C. von Warnsdorf 1823 in Google Books</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.mayhematics.com/t/1n.htm">Introduction to Knight's tours by George Jelliss</a></li>
+<li><a rel="nofollow" class="external text" href="http://www.mayhematics.com/t/t.htm">Knight Tour Notes by George Jelliss</a></li>
+<li><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r1333433106" /><cite id="CITEREFPhilip2013" class="citation journal cs1">Philip, Anish (2013). "A Generalized Pseudo-Knight?s Tour Algorithm for Encryption of an Image". <i>IEEE Potentials</i>. <b>32</b> (6): <span class="nowrap">10–</span>16. <a href="/wiki/Bibcode_(identifier)" class="mw-redirect" title="Bibcode (identifier)">Bibcode</a>:<a rel="nofollow" class="external text" href="https://ui.adsabs.harvard.edu/abs/2013IPot...32f..10P">2013IPot...32f..10P</a>. <a href="/wiki/Doi_(identifier)" class="mw-redirect" title="Doi (identifier)">doi</a>:<a rel="nofollow" class="external text" href="https://doi.org/10.1109%2FMPOT.2012.2219651">10.1109/MPOT.2012.2219651</a>. <a href="/wiki/S2CID_(identifier)" class="mw-redirect" title="S2CID (identifier)">S2CID</a>&#160;<a rel="nofollow" class="external text" href="https://api.semanticscholar.org/CorpusID:39213422">39213422</a>.</cite><span title="ctx&#95;ver=Z39.88-2004&amp;rft&#95;val&#95;fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.jtitle=IEEE+Potentials&amp;rft.atitle=A+Generalized+Pseudo-Knight%3Fs+Tour+Algorithm+for+Encryption+of+an+Image&amp;rft.volume=32&amp;rft.issue=6&amp;rft.pages=10-16&amp;rft.date=2013&amp;rft&#95;id=https%3A%2F%2Fapi.semanticscholar.org%2FCorpusID%3A39213422%23id-name%3DS2CID&amp;rft&#95;id=info%3Adoi%2F10.1109%2FMPOT.2012.2219651&amp;rft&#95;id=info%3Abibcode%2F2013IPot...32f..10P&amp;rft.aulast=Philip&amp;rft.aufirst=Anish&amp;rfr&#95;id=info%3Asid%2Fen.wikipedia.org%3AKnight%27s+tour" class="Z3988"></span></li></ul>
+<!-- 
+NewPP limit report
+Parsed by mw‐web.eqiad.main‐59dd6676c9‐92dnv
+Cached time: 20260402171307
+Cache expiry: 2592000
+Cache expiry source: Module:Citation/CS1 (os.date(%Y))
+Reduced expiry: false
+Complications: [vary‐revision‐sha1, prevent‐selective‐update, show‐toc]
+CPU time usage: 0.626 seconds
+Real time usage: 0.826 seconds
+Preprocessor visited node count: 2100/1000000
+Revision size: 22510/2097152 bytes
+Post‐expand include size: 58711/2097152 bytes
+Template argument size: 1413/2097152 bytes
+Highest expansion depth: 11/100
+Expensive parser function count: 1/500
+Unstrip recursion depth: 1/20
+Unstrip post‐expand size: 93429/5000000 bytes
+Lua time usage: 0.398/10.000 seconds
+Lua memory usage: 16749892/52428800 bytes
+Number of Wikibase entities loaded: 1/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  649.811      1 -total
+ 39.38%  255.890      1 Template:Reflist
+ 24.22%  157.402      3 Template:Lang
+ 14.58%   94.767      1 Template:Short_description
+ 14.04%   91.210      1 Template:Cite_thesis
+  9.45%   61.399      2 Template:Pagetype
+  7.52%   48.850      1 Template:Val
+  6.35%   41.277      8 Template:Cite_journal
+  4.98%   32.343      6 Template:Cite_book
+  4.53%   29.454      1 Template:Commons_category-inline
+-->
+
+<!-- Saved in parser cache with key enwiki:pcache:38501:|#|:idhash:canonical and timestamp 20260402171307 and revision id 1328352437. Rendering was triggered because: page_view
+ -->
+</div><noscript><img src="https://en.wikipedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&amp;type=1x1&amp;usesul3=1" alt="" width="1" height="1" style="border: none; position: absolute;"></noscript>
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://en.wikipedia.org/w/index.php?title=Knight%27s_tour&amp;oldid=1328352437">https://en.wikipedia.org/w/index.php?title=Knight%27s_tour&amp;oldid=1328352437</a>"</div></div>
+					<div id="catlinks" class="catlinks" data-mw-interface=""><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Help:Category" title="Help:Category">Categories</a>: <ul><li><a href="/wiki/Category:Chess_problems" title="Category:Chess problems">Chess problems</a></li><li><a href="/wiki/Category:Graph_algorithms" title="Category:Graph algorithms">Graph algorithms</a></li><li><a href="/wiki/Category:Hamiltonian_paths_and_cycles" title="Category:Hamiltonian paths and cycles">Hamiltonian paths and cycles</a></li><li><a href="/wiki/Category:Mathematical_chess_problems" title="Category:Mathematical chess problems">Mathematical chess problems</a></li><li><a href="/wiki/Category:Mathematical_problems" title="Category:Mathematical problems">Mathematical problems</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:Articles_with_short_description" title="Category:Articles with short description">Articles with short description</a></li><li><a href="/wiki/Category:Short_description_is_different_from_Wikidata" title="Category:Short description is different from Wikidata">Short description is different from Wikidata</a></li><li><a href="/wiki/Category:Articles_containing_Sanskrit-language_text" title="Category:Articles containing Sanskrit-language text">Articles containing Sanskrit-language text</a></li><li><a href="/wiki/Category:Commons_category_link_is_on_Wikidata" title="Category:Commons category link is on Wikidata">Commons category link is on Wikidata</a></li></ul></div></div>
+				</div>
+			</main>
+			
+		</div>
+		<div class="mw-footer-container">
+			
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 19 December 2025, at 10:17<span class="anonymous-show">&#160;(UTC)</span>.</li>
+	<li id="footer-info-copyright">Text is available under the <a href="/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License" title="Wikipedia:Text of the Creative Commons Attribution-ShareAlike 4.0 International License">Creative Commons Attribution-ShareAlike 4.0 License</a>;
+additional terms may apply. By using this site, you agree to the <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use" class="extiw" title="foundation:Special:MyLanguage/Policy:Terms of Use">Terms of Use</a> and <a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy" class="extiw" title="foundation:Special:MyLanguage/Policy:Privacy policy">Privacy Policy</a>. Wikipedia® is a registered trademark of the <a rel="nofollow" class="external text" href="https://wikimediafoundation.org/">Wikimedia Foundation, Inc.</a>, a non-profit organization.</li>
+</ul>
+
+	<ul id="footer-places">
+	<li id="footer-places-privacy"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Privacy policy</a></li>
+	<li id="footer-places-about"><a href="/wiki/Wikipedia:About">About Wikipedia</a></li>
+	<li id="footer-places-disclaimers"><a href="/wiki/Wikipedia:General_disclaimer">Disclaimers</a></li>
+	<li id="footer-places-contact"><a href="//en.wikipedia.org/wiki/Wikipedia:Contact_us">Contact Wikipedia</a></li>
+	<li id="footer-places-legal-safety-contacts"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Legal:Wikimedia_Foundation_Legal_and_Safety_Contact_Information">Legal &amp; safety contacts</a></li>
+	<li id="footer-places-wm-codeofconduct"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct">Code of Conduct</a></li>
+	<li id="footer-places-developers"><a href="https://developer.wikimedia.org">Developers</a></li>
+	<li id="footer-places-statslink"><a href="https://stats.wikimedia.org/#/en.wikipedia.org">Statistics</a></li>
+	<li id="footer-places-cookiestatement"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement">Cookie statement</a></li>
+	<li id="footer-places-mobileview"><a href="//en.wikipedia.org/w/index.php?title=Knight%27s_tour&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-copyrightico"><a href="https://www.wikimedia.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/static/images/footer/wikimedia-button.svg" width="84" height="29"><img src="/static/images/footer/wikimedia.svg" width="25" height="25" alt="Wikimedia Foundation" lang="en" loading="lazy"></picture></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/w/resources/assets/poweredby_mediawiki.svg" width="88" height="31"><img src="/w/resources/assets/mediawiki_compact.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a></li>
+</ul>
+
+</footer>
+
+		</div>
+	</div> 
+</div> 
+<div class="vector-header-container vector-sticky-header-container no-font-mode-scale">
+	<div id="vector-sticky-header" class="vector-sticky-header">
+		<div class="vector-sticky-header-start">
+			<div class="vector-sticky-header-icon-start vector-button-flush-left" aria-hidden="true">
+				<button class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-sticky-header-search-toggle" tabindex="-1" data-event-name="ui.vector-sticky-search-form.icon"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+			</button>
+		</div>
+			
+		<div role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box">
+			<div class="vector-typeahead-search-container">
+				<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail">
+					<form action="/w/index.php" id="vector-sticky-search-form" class="cdx-search-input cdx-search-input--has-end-button">
+						<div  class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+							<div class="cdx-text-input cdx-text-input--has-start-icon">
+								<input
+									class="cdx-text-input__input mw-searchInput" autocomplete="off"
+									
+									type="search" name="search" placeholder="Search Wikipedia">
+								<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+							</div>
+							<input type="hidden" name="title" value="Special:Search">
+						</div>
+						<button class="cdx-button cdx-search-input__end-button">Search</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-context-bar">
+				<nav aria-label="Contents" class="vector-toc-landmark">
+						
+					<div id="vector-sticky-header-toc" class="vector-dropdown mw-portlet mw-portlet-sticky-header-toc vector-sticky-header-toc vector-button-flush-left"  >
+						<input type="checkbox" id="vector-sticky-header-toc-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-sticky-header-toc" class="vector-dropdown-checkbox "  aria-label="Toggle the table of contents"  >
+						<label id="vector-sticky-header-toc-label" for="vector-sticky-header-toc-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-listBullet mw-ui-icon-wikimedia-listBullet"></span>
+
+<span class="vector-dropdown-label-text">Toggle the table of contents</span>
+						</label>
+						<div class="vector-dropdown-content">
+					
+						<div id="vector-sticky-header-toc-unpinned-container" class="vector-unpinned-container">
+						</div>
+					
+						</div>
+					</div>
+			</nav>
+				<div class="vector-sticky-header-context-bar-primary" aria-hidden="true" ><span class="mw-page-title-main">Knight's tour</span></div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-end" aria-hidden="true">
+			<div class="vector-sticky-header-icons">
+				<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-talk-sticky-header" tabindex="-1" data-event-name="talk-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-subject-sticky-header" tabindex="-1" data-event-name="subject-sticky-header"><span class="vector-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-history-sticky-header" tabindex="-1" data-event-name="history-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-history mw-ui-icon-wikimedia-wikimedia-history"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only mw-watchlink" id="ca-watchstar-sticky-header" tabindex="-1" data-event-name="watch-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-star mw-ui-icon-wikimedia-wikimedia-star"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-edit-sticky-header" tabindex="-1" data-event-name="wikitext-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-wikiText mw-ui-icon-wikimedia-wikimedia-wikiText"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-ve-edit-sticky-header" tabindex="-1" data-event-name="ve-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-edit mw-ui-icon-wikimedia-wikimedia-edit"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-viewsource-sticky-header" tabindex="-1" data-event-name="ve-edit-protected-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-editLock mw-ui-icon-wikimedia-wikimedia-editLock"></span>
+
+<span></span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-buttons">
+				<button class="cdx-button cdx-button--weight-quiet mw-interlanguage-selector" id="p-lang-btn-sticky-header" tabindex="-1" data-event-name="ui.dropdown-p-lang-btn-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-language mw-ui-icon-wikimedia-wikimedia-language"></span>
+
+<span>33 languages</span>
+			</button>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive" id="ca-addsection-sticky-header" tabindex="-1" data-event-name="addsection-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbleAdd-progressive mw-ui-icon-wikimedia-speechBubbleAdd-progressive"></span>
+
+<span>Add topic</span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-icon-end">
+				<div class="vector-user-links">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+	<ul>
+		
+	</ul>
+</div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"mw-web.eqiad.main-788455d9bc-shgcr","wgBackendResponseTime":264,"wgPageParseReport":{"limitreport":{"cputime":"0.626","walltime":"0.826","ppvisitednodes":{"value":2100,"limit":1000000},"revisionsize":{"value":22510,"limit":2097152},"postexpandincludesize":{"value":58711,"limit":2097152},"templateargumentsize":{"value":1413,"limit":2097152},"expansiondepth":{"value":11,"limit":100},"expensivefunctioncount":{"value":1,"limit":500},"unstrip-depth":{"value":1,"limit":20},"unstrip-size":{"value":93429,"limit":5000000},"entityaccesscount":{"value":1,"limit":500},"timingprofile":["100.00%  649.811      1 -total"," 39.38%  255.890      1 Template:Reflist"," 24.22%  157.402      3 Template:Lang"," 14.58%   94.767      1 Template:Short_description"," 14.04%   91.210      1 Template:Cite_thesis","  9.45%   61.399      2 Template:Pagetype","  7.52%   48.850      1 Template:Val","  6.35%   41.277      8 Template:Cite_journal","  4.98%   32.343      6 Template:Cite_book","  4.53%   29.454      1 Template:Commons_category-inline"]},"scribunto":{"limitreport-timeusage":{"value":"0.398","limit":"10.000"},"limitreport-memusage":{"value":16749892,"limit":52428800}},"cachereport":{"origin":"mw-web.eqiad.main-59dd6676c9-92dnv","timestamp":"20260402171307","ttl":2592000,"transientcontent":false,"expiry-source":"Module:Citation/CS1 (os.date(%Y))"}}});});</script>
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"Article","name":"Knight's tour","url":"https:\/\/en.wikipedia.org\/wiki\/Knight%27s_tour","sameAs":"http:\/\/www.wikidata.org\/entity\/Q12524","mainEntity":"http:\/\/www.wikidata.org\/entity\/Q12524","author":{"@type":"Organization","name":"Contributors to Wikimedia projects"},"publisher":{"@type":"Organization","name":"Wikimedia Foundation, Inc.","logo":{"@type":"ImageObject","url":"https:\/\/www.wikimedia.org\/static\/images\/wmf-hor-googpub.png"}},"datePublished":"2002-02-10T02:55:28Z","dateModified":"2025-12-19T10:17:52Z","image":"https:\/\/upload.wikimedia.org\/wikipedia\/commons\/d\/da\/Knight%27s_tour_anim_2.gif","headline":"sequence of moves of a knight on a chessboard to visit each square exactly once"}</script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+account account
+action actions
+add add
+addition addition
+additional additional
+adjacent adjacent
+agree agree
+algorithm algorithm
+alignment alignment
+allowable allowable
+also also
+among among
+appearance appearance
+application applications
+apply apply
+article article articles
+attribution attribution
+august august
+available available
+biology biology
+category categories
+change change changes
+character character characters
+checker checkers
+cite cite
+classical classical
+code code
+common commons
+community community
+computer computer
+conduct conduct
+consider considered
+consist consisting
+contact contact contacts
+content content contents
+contribute contribute
+control control
+cookie cookie
+correct corrected
+could could
+create create
+creative creative
+current current
+damerau damerau
+definition definition
+deletion deletions
+description description
+detection detection
+developer developers
+different different
+differs differs
+disclaimer disclaimers
+distance distance
+dna dna
+donate donate
+download download
+dynamic dynamic
+edit edit edited
+encyclopedia encyclopedia
+english english
+error error errors
+event events
+export export
+february february
+file file
+foundation foundation
+four four
+fraud fraud
+frederick frederick
+free free
+general general
+get get
+help help
+hidden hidden
+hide hide
+history history
+http https
+human human
+improve improve
+inc inc
+include including
+index index
+informally informally
+information information
+insertion insertions
+investigation investigation
+item item
+jump jump
+language languages
+last last
+learn learn
+legal legal
+levenshtein levenshtein
+license license
+link link links
+log log
+main main
+may may
+measure measure measuring
+menu menu
+metric metric metrics
+minimum minimum
+misspelling misspellings
+mobile mobile
+motivation motivation
+move move
+name named
+navigation navigation
+non non
+number number
+oldid oldid
+one one
+operation operation operations
+optimal optimal
+org org
+organization organization
+original original
+page page pages
+paper paper
+pdf pdf
+permanent permanent
+personal personal
+php php
+policy policy
+polski polski
+portal portal
+print print
+printable printable
+privacy privacy
+profit profit
+program programming
+project projects
+protein protein
+random random
+read read
+reading reading
+recent recent
+reference references
+register registered
+related related
+require required
+result result
+retrieval retrieval
+retrieve retrieved
+safety safety
+science science
+search search
+see see seen
+seminal seminal
+sequence sequences
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+single single
+site site
+special special
+spell spell spelling
+srpski srpski
+state stated
+statement statement statements
+statistic statistics
+string string
+subsection subsection
+substitution substitutions
+system system
+table table
+talk talk
+term terms
+text text
+theory theory
+three three
+title title
+toggle toggle
+tool tools
+top top
+topic topic
+trademark trademark
+transposition transposition transpositions
+two two
+type types
+unsourced unsourced
+upload upload
+url url
+us uses
+use use using
+utc utc
+variation variation
+version version
+view view
+vladimir vladimir
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+word word words

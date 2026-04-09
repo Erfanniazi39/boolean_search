@@ -1,0 +1,1777 @@
+aap aap
+aardal aardal
+aarts aarts
+ability ability
+able able
+absolute absolute
+ac acs
+accepted accepted
+accord according
+account account
+accuracy accuracy
+accurately accurately
+achieve achieve achieved
+achieves achieves
+acknowledge acknowledging
+acm acm
+action actions
+actual actual
+actually actually
+adamatzky adamatzky
+adapt adapting
+adapts adapts
+add add added adding
+addison addison
+addition addition
+additional additional
+address address
+adept adept
+adjacent adjacent
+adjusts adjusts
+adleman adleman
+administration administration
+advance advance advances
+advanced advanced
+affect affect affecting
+agent agents
+agree agree
+ahead ahead
+airfare airfares
+al als
+alatartsev alatartsev
+alessandro alessandro
+alexander alexander
+alexei alexei
+alexey alexey
+alexia alexia
+algorithm algorithm algorithms
+algorithmic algorithmic
+align aligned
+alissa alissa
+allender allender
+allgemeinen allgemeinen
+allow allow allowed
+allows allows
+almost almost
+along along
+alpha alpha
+already already
+also also
+alten alten
+alternatively alternatively
+always always
+ambainis ambainis
+amedeo amedeo
+america america
+american american
+amoeboid amoeboid
+among among
+amount amount
+amsterdam amsterdam
+analogous analogous
+analysis analysis
+analyst analyst
+anatoliy anatoliy
+anders anders
+andrei andrei
+andrew andrew
+andris andris
+angeles angeles
+animal animal
+ann ann
+annals annals
+anneal annealing
+annual annual
+another another
+ant ant ants
+antonia antonia
+anyway anyway
+anzahl anzahl
+apart apart
+apparent apparent
+appear appear appears
+appearance appearance
+applegate applegate
+application application applications
+apply applied apply
+approach approach approaches
+approximable approximable
+approximate approximate approximated approximating
+approximately approximately
+approximates approximates
+approximation approximation approximations
+april april
+apx apx
+arbitrary arbitrary
+arc arc
+archive archived
+area areas
+arguably arguably
+arlotto arlotto
+arora arora
+arrange arranged
+array array
+arrival arrival
+arrive arrived
+art art
+article article articles
+artificial artificial
+arxiv arxiv
+asks asks
+associate associated
+association association
+ast ast
+astronomer astronomers
+astronomy astronomy
+asturianu asturianu
+asymmetric asymmetric
+asymptotic asymptotic
+atsp atsp
+attack attack
+attempt attempt
+attention attention
+attract attracted
+attribution attribution
+aubry aubry
+auch auch
+aufgabe aufgabe
+august august
+augustine augustine
+ausgangspunkt ausgangspunkt
+author authors
+authority authority
+automate automated
+automaton automata
+available available
+average average
+avoid avoiding
+avoidance avoidance
+award awarded
+away away
+babin babin
+bad bad worst
+bahasa bahasa
+balodis balodis
+bandyopadhyay bandyopadhyay
+banyan banyans
+base based
+basic basic
+bean bean
+beardwood beardwood
+become became become
+becomes becomes
+bee bees
+begin begin
+behavior behavior
+behaviour behaviour
+bekannt bekannt
+bell bell
+bellman bellman
+belong belong
+belongs belongs
+benchmark benchmark benchmarks
+benchmarking benchmarking
+berman berman
+bertsimas bertsimas
+best best
+beta beta
+bezeichnen bezeichnen
+bibcode bibcode
+big big
+biggs biggs
+bigl bigl
+bigr bigr
+biosystems biosystems
+bitonic bitonic
+bixby bixby
+blathras blathras
+blob blob
+block block
+board board
+book book
+bosch bosch
+boston boston
+botenproblem botenproblem
+bottleneck bottleneck
+bottom bottom
+bound bound bounded bounds
+boundary boundary
+branch branch branches
+brett brett
+brian brian
+bridge bridges
+british british
+bro bro
+brute brute
+build build
+bumblebee bumblebees
+bus bus buses
+business business
+butavicius butavicius
+cahiers cahiers
+call called
+cambridge cambridge
+canadian canadian
+cannot cannot
+carnegie carnegie
+case case cases
+category categories category
+century century
+certain certain
+chain chain
+challenge challenge
+change change changed changes
+charge charged
+charles charles
+cheaper cheaper
+cheapest cheapest
+chemistry chemistry
+chicago chicago
+child children
+chinese chinese
+choice choice
+choose choose
+chooses chooses
+chosen chosen
+chris chris
+christine christine
+christofides christofides
+christos christos
+chronicle chronicle
+chu chu
+circle circles
+circuit circuit circuits
+citation citation
+cite cite cited
+citeseerx citeseerx
+city cities city
+clarendon clarendon
+class class classes
+classic classic
+classical classical
+clifford clifford
+close close
+closest closest
+cm cms
+code code
+cognition cognition
+cognitive cognitive
+cogsys cogsys
+collect collecting
+collection collection
+collective collective
+collectively collectively
+colon colon
+colony colonies colony
+column columns
+combination combinations
+combinatorial combinatorial
+combine combined combines combining
+come come comes
+commis commis
+commission commissions
+common common commons
+commonly commonly
+community community
+compare compared comparing
+comparison comparisons
+complete complete completed
+completely completely
+completeness completeness
+complex complex
+complexity complexity
+complication complications
+compound compounding
+comput comput
+computation computation computations
+computational computational
+computationally computationally
+compute compute computed computing
+computer computer computers
+concept concept
+concerned concerned
+concorde concorde
+concurrent concurrent
+condition condition conditions
+conduct conduct
+conference conference
+configuration configuration
+congestion congestion
+connect connect connected connecting
+connection connection
+connects connects
+conscientiousness conscientiousness
+consecutively consecutively
+consequence consequence
+consider considered
+considerable considerable
+considerably considerably
+consideration consideration considerations
+considers considers
+consistent consistent
+consists consists
+constant constant
+constrain constrained
+constraint constraint constraints
+constrict constricting
+construct constructing
+construction construction
+constructive constructive
+contact contact contacts
+contain contained containing
+contains contains
+content content contents
+continue continue continues
+contribute contribute
+contribution contributions
+control control
+convergence convergence
+conversion conversion
+convert convert
+convex convex
+cook cook
+cookie cookie
+coordinate coordinate coordinates
+copy copies
+cormen cormen
+corner corner
+corporation corporation
+correct correct
+correspond corresponding
+corresponds corresponds
+cost cost costs
+could could
+counterexample counterexample
+counting counting
+course course
+cover cover covering
+cpu cpu
+crane crane
+create create created creating
+creative creative
+cross cross crossing
+crossing crossings
+culture culture
+current current
+currently currently
+curve curve
+customer customers
+cut cut cuts cutting
+cycle cycle cycles
+daniel daniel
+dann dann
+dansk dansk
+dantzig dantzig
+data data
+database databases
+date dates
+david david
+deal deals
+debbie debbie
+decade decades
+december december
+decide decide
+decision decision
+decompose decomposing
+decrease decrease decreases
+define define
+defines defines
+definition definition
+degree degree
+delbert delbert
+delete delete deleting
+deliver deliver
+delta delta
+dem dem
+demonstrate demonstrated
+demonstration demonstrations
+den den
+deneault deneault
+denote denote denoted
+department department
+departure departure
+deposit deposited depositing deposits
+der der
+deren deren
+derive derived
+described described
+description description
+design design
+despite despite
+detailed detailed
+determine determine determined
+deterministic deterministic
+deutsch deutsch
+developed developed
+developer developers
+devise devised devising
+devote devoted
+dfj dfj
+diagonal diagonals
+die die
+diese diese
+diesem diesem
+diesis dieses
+differ differ
+difference differences
+different different
+differently differently
+difficult difficult
+difficulty difficulty
+dimension dimensions
+dimitris dimitris
+din din
+direct direct directed
+direction direction directions
+directly directly
+director director
+disallowed disallowed
+disappear disappear
+disc disc
+disclaimer disclaimers
+discovery discovery
+discrete discrete
+discretized discretized
+discussion discussion
+disjoint disjoint disjointed
+displaystyle displaystyle
+distance distance distances
+distinct distinct
+distribute distributed
+distribution distribution distributions
+dmy dmy
+dna dna
+do done
+doi doi
+domination domination
+domino domino
+donate donate
+dorigo dorigo
+dot dot dots
+dotsc dotsc
+double double doubling
+douglas douglas
+download download
+dozen dozens
+draw drawing
+drill drill drills
+drilling drilling
+drive drive
+drop drop
+dry dry
+due due
+dummy dummy
+duncan duncan
+duplicate duplicated duplicates
+durch durch
+dynamic dynamic dynamics
+early earliest early
+ease ease
+easily easily
+easy easier
+eccc eccc
+ed eds
+edge edge edges
+edit edit edited
+edward edward
+effect effect effects
+effectively effectively
+efficiency efficiency
+efficient efficient
+efficiently efficiently
+einem einem
+eines eines
+either either
+ejor ejor
+elimination elimination
+elitist elitist
+elsevier elsevier
+elusive elusive
+embed embedded
+emergent emergent
+empirically empirically
+emulate emulating
+enables enables
+encode encoded
+encounter encountered
+encyclopedia encyclopedia
+end end
+endlich endlich
+endpoint endpoint endpoints
+enforce enforce
+enforces enforces
+english english
+enough enough
+ensure ensure
+ensures ensures
+entitle entitled
+entropy entropy
+equal equal equals
+equality equalities
+equation equations
+equivalent equivalent
+erfolgs erfolgs
+ergodic ergodic
+erhalten erhalten
+eric eric
+erst erst
+espinoza espinoza
+estimate estimate
+etc etc
+euclidean euclidean
+eulerian eulerian
+eureka eureka
+europe europe
+european european
+euskara euskara
+eva eva
+evaporation evaporation
+evelyn evelyn
+even even
+event events
+every every
+evidence evidence
+evident evident
+evolutionary evolutionary
+exact exact
+exactly exactly
+examine examined
+example example examples
+excellent excellent
+exchange exchange
+exclusion exclusion
+execute executed
+exist exist
+exists exists
+expect expected
+experiment experiment experiments
+experimental experimental
+explanation explanation
+explicitly explicitly
+exploit exploit
+exploration exploration
+explore explore
+exponential exponential
+exponentially exponentially
+export export
+express express expressed
+extend extended
+extension extensions
+external external
+extra extra
+extremal extremal
+extremely extremely
+fact fact
+factor factor
+factorial factorial
+fail fail
+fall falls
+family family
+far far
+farther farther
+fashion fashion
+fast fast
+favor favoring favors
+february february
+fee fees
+feeder feeder feeders
+feredoes feredoes
+few fewer
+fiechter fiechter
+fietcher fietcher
+figural figural
+file file
+final final
+find find finding finds
+finden finden
+finish finishing
+finite finite
+finitely finitely
+first first
+fix fix fixed
+flight flight
+flood flood
+fly fly flying
+follow follow following follows
+food food
+forall forall
+force force
+form form forming forms
+formation formation
+formula formula
+formulate formulated
+formulation formulation formulations
+found found
+foundation foundation foundations
+four four
+frac frac
+fraction fraction
+frage frage
+fragment fragment fragments
+frank frank
+fred fred
+free free
+freeman freeman
+fulkerson fulkerson
+full full
+function function functions
+future future
+galego galego
+gambardella gambardella
+game game
+garey garey
+geere geere
+gegebenen gegebenen
+gehen gehen
+gene gene
+general general
+generalization generalization generalizations
+generalize generalized
+generally generally
+generate generate generated generating
+generation generation
+genetic genetic
+geometric geometric
+geometrical geometrical
+geometry geometry
+george george
+geq geq
+gerad gerad
+gerhard gerhard
+german german
+germany germany
+get get gets
+ghost ghost
+gibson gibson
+gilbert gilbert
+github github
+give gave give given gives
+global global
+gnd gnd
+go goes going
+goemans goemans
+goldberg goldberg
+good good
+google google
+gouveia gouveia
+government government
+goycoolea goycoolea
+graduate graduate
+graph graph graphs
+graphical graphical
+great great greater
+greatly greatly
+greedy greedy
+gregory gregory
+group group groups
+grow grow
+growth growth
+gtrsim gtrsim
+guarantee guarantees
+guaranteed guaranteed
+guide guide
+guillotine guillotine
+gulliver gulliver
+gutin gutin
+gutina gutina
+half half halves
+hall hall
+halton halton
+hamilton hamilton
+hamiltonian hamiltonian
+hammersley hammersley
+handbook handbook
+handlungsreisende handlungsreisende
+happy happy
+hard hard
+hardness hardness
+harvard harvard
+hassin hassin
+hassler hassler
+hat hat
+heard heard
+heidelberg heidelberg
+heitmann heitmann
+held held
+heliyon heliyon
+help help helps
+helsgaun helsgaun
+helsinki helsinki
+hence hence
+heuristic heuristic heuristics
+heuristically heuristically
+hidden hidden
+hide hide
+hierarchy hierarchy
+high high
+hire hired
+history history
+hold holds
+hole holes
+home home
+honey honey
+hop hop hoped
+hope hope
+however however
+hrvatski hrvatski
+http https
+hughes hughes
+hull hull
+human human humans
+hungarian hungarian
+hypothesis hypothesis
+hypothesize hypothesize
+ibm ibm
+icaps icaps
+icosian icosian
+idea idea ideas
+identify identified
+ieee ieee
+ijoc ijoc
+immediately immediately
+implementation implementations
+implication implications
+implies implies
+importance importance
+important important
+impose impose imposed
+impractical impractical
+improve improve improved improving
+improvement improvement improvements
+inapproximability inapproximability
+inc inc
+include include includes
+inclusion inclusion
+incoming incoming
+incorporate incorporated
+increase increase increases
+increasingly increasingly
+independent independent
+independently independently
+index index
+indicate indicate
+indispensable indispensable
+individual individual
+indonesia indonesia
+industrial industrial
+inefficient inefficient
+inequality inequalities inequality
+information information
+informs informs
+infty infty
+initial initial
+initially initially
+inmaculada inmaculada
+input input inputs
+insert inserts
+insertion insertion
+inside inside
+insight insights
+inspection inspection
+instance instance instances
+instead instead
+institute institute
+integer integer integers
+intelligence intelligence
+intensively intensively
+inter inter
+intercity intercity
+interest interest
+intermediate intermediate
+international international
+interpretation interpretation
+interview interview
+intractability intractability
+intractable intractable
+introduce introduced
+introduction introduction
+intuitively intuitively
+inversely inversely
+involves involves
+iraids iraids
+iris iris
+irish irish
+isbn isbn
+israel israel
+issn issn
+issue issue
+ist ist
+italiano italiano
+item item
+iteration iteration iterations
+iteratively iteratively
+jakub jakub
+james james
+january january
+jcss jcss
+jedem jedem
+jeff jeff
+jens jens
+jillian jillian
+job job
+johan johan
+john john
+johnson johnson
+jon jon
+jones jones
+jonker jonker
+joseph joseph
+journal journal
+jstor jstor
+juan juan
+julia julia
+july july
+jump jump
+june june
+kahng kahng
+kan kan
+kaplan kaplan
+karl karl
+karloff karloff
+karp karp
+karpinski karpinski
+kaspars kaspars
+keep keeps
+keld keld
+kelly kelly
+kernighan kernighan
+kilometre kilometres
+kirkman kirkman
+kjeldgaard kjeldgaard
+knife knife
+know know known
+kokainis kokainis
+kosaraju kosaraju
+kyritsis kyritsis
+lab lab labs
+label label labels
+laboratory laboratory
+lamb lamb
+lampis lampis
+language language languages
+lanzone lanzone
+laporte laporte
+laportey laportey
+large large larger largest
+largely largely
+larson larson
+last last
+late late
+later later
+lawler lawler
+lay lay laying lays
+layout layout layouts
+ldots ldots
+lead leads led
+leaf leaves
+learn learn learning
+least least
+leave leaving
+lecture lecture
+lee lee
+left left
+legal legal
+leiserson leiserson
+length length lengths
+lenstra lenstra
+leonard leonard
+leq leq
+less less
+let let lets
+letter letters
+level level
+lewenstein lewenstein
+lewis lewis
+library library
+license license
+lie lies
+liefert liefert
+like like
+lim lim
+limit limit limits
+limited limited
+lin lin
+line lines
+linear linear
+liner liner
+link link linked linking links
+lisa lisa
+list list listed lists
+lloyd lloyd
+local local
+locally locally
+locate located
+location locations
+log log
+logistics logistics
+london london
+long long longest
+longer longer
+look looking looks
+loop loop
+los los
+low low lower
+ltd ltd
+luca luca
+luis luis
+lux lux
+lyle lyle
+macgregor macgregor
+machine machine
+machinery machinery
+machining machining
+magyar magyar
+main main
+maint maint
+make made make makes making
+man man
+manage managed
+management management
+manhattan manhattan
+mannila mannila
+manufacture manufacture
+manufacturing manufacturing
+many many
+map map
+march march
+marco marco
+marcos marcos
+marcus marcus
+marek marek
+marginals marginals
+maria maria
+mark mark
+markos markos
+markov markov
+martin martins
+martine martine
+match match matches matching
+matchings matchings
+materialize materialize
+math math
+mathbb mathbb
+mathematical mathematical
+mathematically mathematically
+mathematician mathematician mathematicians
+mathematics mathematics
+mathematika mathematika
+matrix matrix
+matter matter
+matthew matthew
+max max
+maximise maximising
+maximization maximization
+maximum maximum
+may may
+mayo mayo
+mcgeoch mcgeoch
+mcloone mcloone
+measure measure measures
+mechanism mechanisms
+medium media
+medvedev medvedev
+megan megan
+mellon mellon
+memory memory
+menger menger
+mention mentioned mentions
+menu menu
+merely merely
+merge merging
+merrill merrill
+messenger messenger
+metaphor metaphors
+method method methods
+metric metric metrics
+mhz mhz
+michael michael
+michel michel
+microarray microarray
+microchip microchip microchips
+midway midway
+might might
+mihalis mihalis
+miller miller
+million millions
+min min
+minimal minimal
+minimization minimization
+minimize minimize minimizing
+minimizes minimizes
+minimum minimum
+misnomer misnomer
+mit mit
+mitchell mitchell
+mitersen mitersen
+mixed mixed
+mobile mobile
+model model modeled modelled modelling models
+modern modern
+modify modified
+molecular molecular
+mona mona
+monge monge
+monica monica
+monotone monotone
+monotonically monotonically
+monthly monthly
+montreal montreal
+moor moor
+morell morell
+morphology morphology
+motorway motorways
+move move moves moving
+movement movements
+movie movie
+mst mst
+mt mts
+mtz mtz
+much much
+multi multi
+multigraphs multigraphs
+multilevel multilevel
+multiple multiple
+must must
+mutation mutation
+mutually mutually
+name named
+narrow narrow
+national national
+natural natural
+navigation navigation
+near near nearest
+nearby nearby
+nearly nearly
+nectar nectar
+nederland nederlands
+need need needed
+negative negative
+neighborhood neighborhoods
+neighbour neighbour neighbours
+nemhauser nemhauser
+neq neq
+nest nest
+net net
+network network networks
+never never
+nevertheless nevertheless
+new new
+next next
+nicht nicht
+node node nodes
+non non
+noon noon
+norsk norsk
+notable notable
+notably notably
+note note notes
+november november
+npo npo
+number number numbers
+numerical numerical
+obeys obeys
+objective objective
+observation observations
+observe observed observing
+observes observes
+obstacle obstacle
+obtain obtained
+obvious obvious
+oclc oclc
+oct oct
+october october
+odd odd
+odoni odoni
+offer offer offered
+office office
+often often
+ola ola
+old old
+oldid oldid
+one one
+operate operate
+operation operations
+operational operational
+operator operator operators
+opportunity opportunity
+opposite opposite
+opre opre
+opt opt opting
+optimal optimal
+optimality optimality
+optimisation optimisation
+optimization optimization optimizations
+optimize optimize optimized
+option option
+order order ordered ordering
+org org
+organization organization
+origin origin origins
+original original
+originate originated
+orl orl
+ormerod ormerod
+orponen orponen
+orsa orsa
+ortmeier ortmeier
+others others
+otherwise otherwise
+outgo outgoing
+outline outline
+oxford oxford
+paarweise paarweise
+padberg padberg
+page page pages
+pair pair pairs
+pairwise pairwise
+pal pal
+papadimitriou papadimitriou
+paper paper papers
+parallel parallel
+parameter parameter
+parity parity
+park park
+part part parts
+particular particular
+pas pass
+pass passes
+passing passing
+patent patent
+path path paths
+pattern patterns
+pcb pcb
+pdf pdf
+pea peas
+pedersen pedersen
+people people
+perception perception
+perfect perfect
+perform perform performed
+performance performance
+performs performs
+perhaps perhaps
+perimeter perimeter
+permanent permanent
+permutation permutations
+permutationen permutationen
+personal personal
+personality personality
+perturb perturb
+peter peter
+pheromone pheromone pheromones
+philadelphia philadelphia
+philip philip
+philosophical philosophical
+php php
+phrase phrase
+physarum physarum
+physic physics
+pick picking
+picker picker
+pigeon pigeon pigeons
+piotr piotr
+pittsburgh pittsburgh
+place placed
+plan plan
+planar planar
+plane plane planes
+planning planning
+plow plow
+pmc pmc
+pmid pmid
+point point points
+policy policy
+politician politician
+pollen pollen
+polski polski
+polycephalum polycephalum
+polygon polygon
+polygonal polygonal
+polygonalization polygonalization
+polyhedral polyhedral
+polynomial polynomial
+polytope polytope
+popular popular
+portal portal
+positive positive
+possess possess
+possibility possibilities
+possible possible
+possibly possibly
+postboten postboten
+postman postman
+power power
+powerful powerful
+practical practical
+practice practice
+praxis praxis
+precede preceding
+precedence precedence
+precisely precisely
+predictor predictors
+preference preference
+prentice prentice
+presence presence
+present presented
+preserve preserving
+press press
+price prices
+primate primates
+princeton princeton
+princetonup princetonup
+print print printed
+printable printable
+privacy privacy
+prize prize prizes
+probabilistic probabilistic
+probabilistically probabilistically
+probability probability
+problem problem problems
+proc proc
+proceeding proceedings
+process process processes
+processing processing
+processor processor processors
+produce produce produces
+product products
+profit profit
+program program programming programs
+progress progress
+progressive progressive
+project project projects
+proof proof
+proper proper
+property properties
+proportional proportional
+propose proposed
+provably provably
+prove prove proved proving
+proven proven
+provide provides
+proximity proximity
+pspace pspace
+psychological psychological
+psychology psychology
+psychophysics psychophysics
+ptas ptas
+publication publication
+publish published
+punkt punkt
+punkte punkte
+punnen punnen
+purchase purchase
+purchaser purchaser
+purchasing purchasing
+purely purely
+purest purest
+pursuit pursuit
+push push
+puzzle puzzle
+qquad qquad
+quality quality
+quantum quantum
+question question
+quick quick
+quickly quickly
+quintas quintas
+quite quite
+radical radicals
+rand rand
+random random
+randomize randomized
+randomly randomly
+range range ranges
+rao rao
+ratio ratio
+rational rational
+ray ray
+reach reached
+read read
+reading reading
+real real
+reasonable reasonable
+reasonably reasonably
+reassemble reassemble
+recent recent
+recognize recognized
+recombination recombination
+reconnect reconnect
+reconnects reconnects
+record record
+recreational recreational
+rectifiable rectifiable
+rectilinear rectilinear
+red red
+reda reda
+redirect redirected
+reduce reduced
+reduction reductions
+refer referred referring
+reference references
+reflect reflecting
+regel regel
+regeln regeln
+register registered
+regular regular
+reinelt reinelt
+reinforce reinforced
+reisenden reisenden
+related related
+relation relation relations
+relatively relatively
+reliable reliable
+remain remained remaining
+remains remains
+reminiscent reminiscent
+removal removal
+remove remove removed removes removing
+repeat repeated
+repercussion repercussions
+replace replaced replacing
+replaces replaces
+report report
+represent represent represented represents
+requiem requiem
+require require required requires requiring
+requirement requirement
+research research
+researcher researcher researchers
+resolution resolution
+resource resources
+responsible responsible
+restrict restricted restricting
+restriction restriction
+restrictive restrictive
+result result resulting results
+retool retooling
+retrieve retrieved
+return return returned returning returns
+review review
+rice rice
+richard richard
+right right
+rightarrow rightarrow
+rinaldi rinaldi
+ring ring
+rinnooy rinnooy
+river river
+rivest rivest
+road road roads
+robert robert
+robinson robinson
+robot robot
+robotic robotic
+robust robust
+ronald ronald
+rooij rooij
+room room
+root roots
+rosenkrantz rosenkrantz
+rothberg rothberg
+roughly roughly
+round round rounded
+rout routing
+route route routes
+row row rows
+rowan rowan
+roy roy
+rubinstein rubinstein
+rule rule rules
+run running runs
+russian russian
+safety safety
+salazar salazar
+salesman salesman salesmen
+salesperson salesperson
+sample sample
+sanjeev sanjeev
+santa santa
+satisfy satisfy satisfying
+scale scale
+scenario scenario
+schactman schactman
+schedule scheduling
+scheme scheme schemes
+schmied schmied
+school school
+schrijver schrijver
+sci sci
+science science sciences
+scientific scientific
+scientist scientist
+search search searching
+second second
+see see
+seek seeking seeks
+seem seem seems
+sein sein
+seinen seinen
+select select
+selmer selmer
+semiconductor semiconductor
+seminal seminal
+send send
+sends sends
+sense sense
+september september
+sequence sequences sequencing
+sequential sequential
+serdyukov serdyukov
+sergey sergey
+set set sets
+setting settings
+seven seven
+several several
+shafrir shafrir
+shahab shahab
+sharealike sharealike
+shen shen
+shipping shipping
+shmoys shmoys
+short short
+shortcut shortcut shortcuts
+shorten shortened
+shorter shorter
+shortest shortest
+show show showed shown
+shrink shrink shrinking
+siam siam
+sidebar sidebar
+sigact sigact
+simeq simeq
+similar similar
+similarity similarity
+similarly similarly
+simple simple
+simpler simpler
+simplifies simplifies
+simulated simulated
+simulation simulation
+simultaneously simultaneously
+since since
+sind sind
+single single
+sistemy sistemy
+site site
+size size sizes
+skip skips
+slack slack
+slice slices
+slightly slightly
+slip slip
+slow slower
+small small smaller
+smith smith
+snow snow
+society society
+soda soda
+solder soldering
+soll soll
+solle solle
+solution solution solutions
+solvable solvable
+solve solve solved solving
+solver solver
+solves solves
+sometimes sometimes
+somewhat somewhat
+son sons
+sophisticated sophisticated
+source sources
+space space
+span spanning
+spanner spanners
+spatial spatial
+special special
+specially specially
+specie species
+specific specific
+specify specified
+speculate speculated
+speedup speedups
+spell spelling
+spent spent
+springer springer
+sqrt sqrt
+square square
+srpski srpski
+srpskohrvatski srpskohrvatski
+stacker stacker
+standard standard
+star star
+start start starting starts
+state state states
+statement statement
+stationary stationary
+statistic statistics
+stearns stearns
+steele steele
+stefan stefan
+stege stege
+stein stein
+steiner steiner
+steinerberger steinerberger
+step step steps
+stephen stephen
+stets stets
+still still
+stitch stitch stitched
+stoc stoc
+stock stock
+storage storage
+story story
+street street streets
+strict strict
+string string
+strong stronger
+study studied studies study studying
+sub sub
+subclass subclass
+subdivision subdivisions
+subgenre subgenre
+subject subject
+suboptimal suboptimal
+subproblems subproblems
+subsection subsection
+subset subset subsets
+subsetneq subsetneq
+substantial substantial
+subtour subtour
+subtours subtours
+subway subway
+success success
+successive successive
+sufficient sufficient
+sufficiently sufficiently
+suggest suggest suggested
+suggests suggests
+sum sum sums
+suomi suomi
+superpolynomially superpolynomially
+superstring superstrings
+supnick supnick
+supply supplied
+suppose suppose
+sure sure
+surely surely
+survey survey
+svenska svenska
+svensson svensson
+sviridenko sviridenko
+swarm swarm
+swat swat
+sweden sweden
+switch switching
+switzerland switzerland
+symbolic symbolic
+symmetric symmetric
+symmetry symmetry
+symp symp
+symposium symposia symposium
+system system systems
+table table
+tabu tabu
+take take takes taking took
+talk talk
+tardos tardos
+tarnawski tarnawski
+task task
+team team
+technical technical
+technique technique techniques
+telescope telescope
+template template
+ten tens
+term term terms
+text text
+tfrac tfrac
+theorem theorem
+theoretical theoretical
+theory theories theory
+therefore therefore
+therese therese
+theta theta
+thick thick
+thing things
+thirtieth thirtieth
+thomas thomas
+though though
+thought thought
+thousand thousands
+three three
+thus thus
+till till
+time time times
+timothy timothy
+tiny tiny
+title title titled
+together together
+toggle toggle
+tolga tolga
+ton ton
+tool tool tools
+top top
+topic topic
+total total
+touchstone touchstone
+tour tour tours
+town towns
+track track
+trademark trademark
+traditional traditional
+traffic traffic
+trail trail
+transfer transfer
+transform transformed transforming
+transit transit
+translation translation
+transportation transportation
+transpose transpose
+traub traub
+travel travel traveling travelling
+traveler travelers
+traveller traveller
+treatment treatment
+tree tree trees
+trial trials
+triangle triangle
+trip trip
+trivial trivial
+true true
+try tried try
+tsp tsp
+tsplib tsplib
+tsps tsps
+tube tube
+tucker tucker
+tun tun
+turn turn
+twice twice
+two two
+type type types
+typically typically
+ulrike ulrike
+unclear unclear
+uncountably uncountably
+und und
+understand understanding
+undirected undirected
+unfruitful unfruitful
+uniform uniform
+union union
+unit units
+united united
+university university
+unter unter
+unvisited unvisited
+unweighted unweighted
+update updating
+upload upload
+upper upper
+upravlyaemye upravlyaemye
+urban urban
+url url
+use use used using
+useful useful
+usual usual
+usw usw
+utc utc
+valenzuela valenzuela
+value value values
+van van
+varela varela
+varepsilon varepsilon
+variable variable variables
+variant variant variants
+variation variation variations
+varied varied
+various various
+vary vary varying
+vasiliki vasiliki
+vehicle vehicle
+velednitsky velednitsky
+vera vera
+verbindenden verbindenden
+version version
+versuche versuche
+vertex vertex vertices
+via via
+vickers vickers
+viele viele
+vielen vielen
+vienna vienna
+view view viewed
+vihrovs vihrovs
+violate violated violating
+violation violations
+virginia virginia
+virtual virtual
+visible visible
+visit visit visited visiting visits
+visualization visualization
+visually visually
+vol vol
+volgenant volgenant
+volume volume
+vom vom
+von von
+voyageur voyageur
+vygen vygen
+walk walks
+walshaw walshaw
+want want
+warehouse warehouse
+waterloo waterloo
+way way
+wayback wayback
+weaker weaker
+webarchive webarchive
+weg weg
+weight weight weighted weights
+weighty weightiest
+weil weil
+weismantel weismantel
+weixiong weixiong
+welche welche
+well better well
+wesley wesley
+whereas whereas
+whether whether
+whitney whitney
+whose whose
+widely widely
+width width
+wie wie
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+wiley wiley
+wilkinson wilkinson
+william william
+wilson wilson
+window windows
+wir wir
+wire wired
+within within
+without without
+woeginger woeginger
+wolfram wolfram
+work work works
+world world
+would would
+write written wrote
+yale yale
+yannakakis yannakakis
+year years
+yeo yeo
+yeob yeob
+yield yield yielded yields
+york york
+youtube youtube
+yun yun
+yves yves
+zemlin zemlin
+zhang zhang
+zum zum
+zverovich zverovich
+zverovitch zverovitch

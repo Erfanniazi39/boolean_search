@@ -1,0 +1,265 @@
+account account
+action actions
+add add adding
+additional additional
+agree agree
+algorithm algorithm algorithms
+algorithmic algorithmic
+also also
+alternative alternatives
+always always
+appearance appearance
+application applications
+apply apply
+approach approach
+archival archival
+arrangement arrangement arrangements
+article article articles
+attack attack
+attribute attributed
+attribution attribution
+available available
+backtracking backtracking
+baseline baseline
+basic basic
+benchmarking benchmarking
+book books
+brute brute
+call called
+candidate candidate candidates
+case case
+category categories
+challenged challenged
+change changes
+check check checking
+chessboard chessboard
+citation citations
+cite cite
+code code
+combinatorial combinatorial
+common commons
+community community
+computer computer
+conduct conduct
+confuse confused
+consequence consequences
+consists consists
+contact contact contacts
+content content contents
+contribute contribute
+cookie cookie
+cost costs
+create create
+creative creative
+critical critical
+cryptography cryptography
+current current
+dansk dansk
+deprecate deprecated
+description description
+deutsch deutsch
+developer developers
+different different
+disambiguation disambiguation
+discard discarded
+discipline disciplines
+disclaimer disclaimers
+divide divides
+divisor divisors
+donate donate
+doubt doubt
+download download
+edit edit edited
+eight eight
+encyclopedia encyclopedia
+english english
+entry entries
+enumerate enumerate enumerated
+error errors
+event events
+examine examine
+example example
+exhaustive exhaustive
+exists exists
+explicitly explicitly
+explosion explosion
+export export
+february february
+file file
+find find finding finds
+force force
+foundation foundation
+free free
+general general
+generate generate
+get get
+grow grow
+help help
+heuristic heuristics
+hidden hidden
+hide hide
+history history
+http https
+implement implement implementing
+implementation implementation
+important important
+improve improve
+inc inc
+increase increases
+indeed indeed
+index index
+information information
+integer integers
+italiano italiano
+item item
+iteration iteration
+jstor jstor
+july july
+jump jump
+ken ken
+know known
+language languages
+large large
+last last
+latter latter
+learn learn
+legal legal
+license license
+limited limited
+linear linear
+link link links
+log log
+lombard lombard
+main main
+maint maint
+manageable manageable
+many many
+material material
+mathematical mathematical
+may may
+menu menu
+message message
+metaheuristic metaheuristic
+metaheuristics metaheuristics
+method method methods
+mobile mobile
+move move
+name named
+namely namely
+natural natural
+navigation navigation
+need needing needs
+news news
+newspaper newspapers
+non non
+number number
+oldid oldid
+org org
+organization organization
+page page pages
+paradigm paradigm
+pdf pdf
+permanent permanent
+personal personal
+php php
+piece piece pieces
+please please
+policy policy
+polski polski
+portal portal
+possible possible
+practical practical
+print print
+printable printable
+privacy privacy
+problem problem problems
+processing processing
+profit profit
+program programming
+project projects
+proportional proportional
+prove prove
+puzzle puzzle
+queen queen queens
+quickly quickly
+random random
+read read
+recent recent
+reduce reduce
+reference references
+register registered
+related related
+reliable reliable
+remainder remainder
+remove remove removed
+reorder reordering
+retrieve retrieved
+safety safety
+satisfies satisfies
+scholar scholar
+science science
+search search searches
+see see
+sequentially sequentially
+serious serious
+service service
+set set sets
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+similarly similarly
+simple simple
+simplest simplest
+simplicity simplicity
+site site
+size size
+solution solution solutions
+solve solving
+source sources
+space space
+special special
+specific specific
+speed speed speeding
+square square
+srpski srpski
+statement statement
+statistic statistics
+subsection subsection
+systematically systematically
+table table
+talk talk
+technique technique
+template template
+tends tends
+term terms
+test test
+text text
+textbook textbook
+theorem theorem
+therefore therefore
+thompson thompson
+title title
+toggle toggle
+tool tools
+top top
+topic topic
+trademark trademark
+typically typically
+unsourced unsourced
+upload upload
+url url
+use use used using
+useful useful
+utc utc
+verification verification
+version version
+view view viewed
+wayback wayback
+webarchive webarchive
+whether whether
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+without without
+would would

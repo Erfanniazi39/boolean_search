@@ -1,0 +1,239 @@
+acceptable acceptable
+account account
+action actions
+add add
+additional additional
+agree agree
+algorithm algorithm algorithms
+along along
+american american
+appearance appearance
+application applications
+apply apply
+april april
+archive archived
+article article articles
+attribution attribution
+available available
+bahasa bahasa
+bury buried bury
+cable cable
+case cases
+category categories category
+certain certain
+change changes
+cite cite
+classic classic
+code code
+common commons
+community community
+company company
+complete complete
+component components
+conduct conduct
+connect connected connecting
+connects connects
+constrain constrained
+contact contact contacts
+contain containing
+content content contents
+contraction contraction
+contribute contribute
+cookie cookie
+copy copy
+cost cost
+create create
+creative creative
+currency currency
+current current
+cut cut
+cycle cycle cycles
+cymraeg cymraeg
+decision decision
+deeper deeper
+dense dense
+description description
+deutsch deutsch
+developer developers
+different different
+disclaimer disclaimers
+distribute distributed
+donate donate
+download download
+edge edge edges
+edit edit edited
+encyclopedia encyclopedia
+english english
+esperanto esperanto
+event events
+every every
+example example
+expensive expensive
+export export
+external external
+faster faster
+file file
+forest forest
+foundation foundation
+fractional fractional
+free free
+general general
+generally generally
+geometry geometry
+get get
+graph graph graphs
+help help
+hidden hidden
+hide hide
+history history
+house house houses
+hrvatski hrvatski
+http https
+import imported
+inc inc
+index index
+indonesia indonesia
+inequality inequality
+information information
+integer integer
+italiano italiano
+item item
+jump jump
+label labeled
+language languages
+large larger
+last last
+lay lay laying
+learn learn
+least least
+legal legal
+length length lengths
+license license
+linear linear
+link link links
+location location
+log log
+longer longer
+low lowest
+magyar magyar
+main main
+maint maint
+many many
+march march
+may may
+menu menu
+might might
+minimum minimum
+miss missing
+mobile mobile
+move move
+mst mst
+multiplicity multiplicity
+navigation navigation
+necessarily necessarily
+nederland nederlands
+neighborhood neighborhood
+new new
+non non
+normal normal
+obey obey
+oldid oldid
+one one
+optimal optimal
+org org
+organization organization
+page page pages
+parallel parallel
+path path paths
+pdf pdf
+permanent permanent
+personal personal
+php php
+planar planar
+point points
+policy policy
+polski polski
+polynomial polynomial
+portal portal
+possible possible
+print print
+printable printable
+privacy privacy
+problem problems
+profit profit
+project projects
+property properties property
+proportional proportional
+publisher publisher
+random random
+read read
+reading reading
+recent recent
+reference references
+register registered
+related related
+represent represented representing
+require require
+requirement requirement
+retrieve retrieved
+road roads
+roughly roughly
+rule rules
+safety safety
+search search
+several several
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+simple simple
+site site
+small small
+span spanning
+special special
+srpski srpski
+statement statement
+statistic statistics
+still still
+subgraph subgraph
+subsection subsection
+subset subset
+sum sum
+svenska svenska
+table table
+talk talk
+telecommunication telecommunications
+term terms
+text text
+time time
+title title
+together together
+toggle toggle
+tool tools
+top top
+topic topic
+total total
+trademark trademark
+tree tree trees
+triangle triangle
+try trying
+undirected undirected
+union union
+uniqueness uniqueness
+unit unit
+upload upload
+url url
+use use using
+utc utc
+variant variant variants
+version version
+vertex vertices
+view view
+weight weight weighted weights
+whose whose
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
+without without
+would would
+write written

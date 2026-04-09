@@ -1,0 +1,188 @@
+account account
+action actions
+add add
+additional additional
+agree agree
+algorithm algorithms
+also also
+animation animation
+appearance appearance
+apply apply
+article article articles
+attribution attribution
+available available
+bahasa bahasa
+begin beginning
+board board boards
+brute brute
+category categories category
+change changes
+chess chess
+chessboard chessboard chessboards
+cite cite
+close closed
+code code
+common common commons
+community community
+computer computer computers
+conduct conduct
+conquer conquer
+contact contact contacts
+contain containing
+content content contents
+contribute contribute
+cookie cookie
+could could
+create create creating
+creative creative
+current current
+cycle cycles
+dansk dansk
+december december
+description description
+deutsch deutsch
+developer developers
+different different
+disclaimer disclaimers
+divide divide
+donate donate
+download download
+edit edit edited
+encyclopedia encyclopedia
+end ends
+english english
+entrant entrant
+event events
+every every
+exactly exactly
+existence existence
+export export
+external external
+file file
+find find finding
+follow following
+force force
+foundation foundation
+free free
+general general
+get get
+give given
+graph graph
+hamiltonian hamiltonian
+help help
+hidden hidden
+hide hide
+history history
+http https
+immediately immediately
+inc inc
+index index
+indonesia indonesia
+information information
+involve involve
+irregular irregular
+italiano italiano
+item item
+jump jump
+knight knight
+language language languages
+last last
+latina latina
+learn learn
+legal legal
+license license
+link link links
+log log
+magyar magyar
+main main
+mathematical mathematical
+may may
+menu menu
+mobile mobile
+move move moves
+navigation navigation
+nederland nederlands
+network network
+neural neural
+non non
+note notes
+number number
+oldid oldid
+one one
+open open
+org org
+organization organization
+otherwise otherwise
+page page pages
+path path paths
+pdf pdf
+permanent permanent
+personal personal
+php php
+policy policy
+polski polski
+portal portal
+print print
+printable printable
+privacy privacy
+problem problem problems
+profit profit
+program program
+project projects
+random random
+read read
+recent recent
+rectangular rectangular
+register registered
+related related
+retrieve retrieved
+rule rule
+safety safety
+sanskrit sanskrit
+science science
+search search
+see see
+sequence sequence
+set set
+sharealike sharealike
+short short
+shorten shortened
+sidebar sidebar
+simple simple
+site site
+size sizes
+solution solutions
+special special
+square square
+srpski srpski
+statement statement
+statistic statistics
+student students
+subsection subsection
+suomi suomi
+table table
+talk talk
+term terms
+text text
+theory theory
+title title
+toggle toggle
+tool tools
+top top
+topic topic
+tour tour tours
+trademark trademark
+upload upload
+url url
+use use using
+usual usual
+utc utc
+variation variations
+version version
+view view
+visit visits
+warnsdorf warnsdorf
+well well
+wikidata wikidata
+wikimedia wikimedia
+wikipedia wikipedia
